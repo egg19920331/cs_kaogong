@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="湘考雷达 · 湘字印章">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c98a"/>
+      <stop offset="1" stop-color="#a97f34"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect x="30" y="30" width="452" height="452" rx="72" fill="none" stroke="#182024" stroke-width="4" opacity=".28"/>
+    <rect x="42" y="42" width="428" height="428" rx="62" fill="none" stroke="#182024" stroke-width="2" opacity=".16"/>
+    <text x="256" y="342" text-anchor="middle" font-family="Noto Serif CJK SC, Source Han Serif SC, Songti SC, serif" font-size="268" font-weight="700" fill="#182024">湘</text>
+    <g fill="#182024" opacity=".55">
+      <rect x="96" y="96" width="14" height="14" rx="3"/>
+      <rect x="402" y="96" width="14" height="14" rx="3"/>
+      <rect x="96" y="402" width="14" height="14" rx="3"/>
+      <rect x="402" y="402" width="14" height="14" rx="3"/>
+    </g>
+    <text x="256" y="420" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="27" letter-spacing="9" fill="#182024" opacity=".72">CSGK RADAR</text>
+  </g>
+  <rect x="3" y="3" width="506" height="506" rx="109" fill="none" stroke="#7a5a22" stroke-width="4" opacity=".45"/>
+</svg>

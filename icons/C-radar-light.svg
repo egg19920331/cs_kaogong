@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="湘考雷达 · 浅底雷达">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdfdfb"/>
+      <stop offset="1" stop-color="#eeeae0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a97f34" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#d3b26a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <g fill="none" stroke="#182024">
+      <circle cx="256" cy="256" r="176" stroke-width="7" opacity=".22"/>
+      <circle cx="256" cy="256" r="116" stroke-width="5" opacity=".14"/>
+      <circle cx="256" cy="256" r="56" stroke-width="5" opacity=".10"/>
+    </g>
+    <g stroke="#182024" stroke-width="3" opacity=".10">
+      <line x1="80" y1="256" x2="432" y2="256"/>
+      <line x1="256" y1="80" x2="256" y2="432"/>
+    </g>
+    <path d="M256 256 L256 80 A176 176 0 0 1 421 313 Z" fill="url(#sweep)"/>
+    <line x1="256" y1="256" x2="256" y2="80" stroke="#a97f34" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="352" cy="170" r="17" fill="#a97f34"/>
+    <circle cx="352" cy="170" r="6" fill="#fdfdfb"/>
+    <circle cx="158" cy="332" r="12" fill="#d3b26a"/>
+    <circle cx="320" cy="374" r="10" fill="#d3b26a" opacity=".8"/>
+    <circle cx="256" cy="256" r="27" fill="#182024"/>
+    <circle cx="256" cy="256" r="9" fill="#e3c583"/>
+  </g>
+  <rect x="3" y="3" width="506" height="506" rx="109" fill="none" stroke="#a97f34" stroke-width="4" opacity=".5"/>
+</svg>

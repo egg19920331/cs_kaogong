@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="湘考雷达 · 雷达扫描">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2a2f"/>
+      <stop offset="1" stop-color="#111a1e"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3c583" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#d3b26a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#e3c583" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#e3c583" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="r"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <circle cx="256" cy="256" r="230" fill="url(#glow)"/>
+    <g fill="none" stroke="#d3b26a">
+      <circle cx="256" cy="256" r="176" stroke-width="7" opacity=".42"/>
+      <circle cx="256" cy="256" r="116" stroke-width="5" opacity=".30"/>
+      <circle cx="256" cy="256" r="56" stroke-width="5" opacity=".24"/>
+    </g>
+    <g stroke="#d3b26a" stroke-width="3" opacity=".18">
+      <line x1="80" y1="256" x2="432" y2="256"/>
+      <line x1="256" y1="80" x2="256" y2="432"/>
+    </g>
+    <path d="M256 256 L256 80 A176 176 0 0 1 421 313 Z" fill="url(#sweep)"/>
+    <line x1="256" y1="256" x2="256" y2="80" stroke="#e3c583" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="352" cy="170" r="17" fill="#e3c583"/>
+    <circle cx="352" cy="170" r="6" fill="#fff8e8"/>
+    <circle cx="158" cy="332" r="12" fill="#d3b26a" opacity=".9"/>
+    <circle cx="320" cy="374" r="10" fill="#d3b26a" opacity=".72"/>
+    <circle cx="256" cy="256" r="27" fill="#111a1e" stroke="#e3c583" stroke-width="6"/>
+    <circle cx="256" cy="256" r="9" fill="#e3c583"/>
+  </g>
+  <rect x="3" y="3" width="506" height="506" rx="109" fill="none" stroke="#d3b26a" stroke-width="4" opacity=".38"/>
+</svg>

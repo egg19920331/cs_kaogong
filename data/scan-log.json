@@ -1,0 +1,181 @@
+[
+  {
+    "time": "2026-11-28 01:01:30 +0800",
+    "mode": "daily",
+    "targets": 12,
+    "ok": 7,
+    "failed": 5,
+    "newCandidates": 62,
+    "results": [
+      {
+        "name": "湖南省人社厅 · 事业单位招聘",
+        "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+        "ok": true,
+        "candidates": 20,
+        "new": 20
+      },
+      {
+        "name": "长沙市人社局 · 事业单位招考",
+        "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+        "ok": true,
+        "candidates": 21,
+        "new": 21
+      },
+      {
+        "name": "湖南省人民政府 · 考录招聘信息",
+        "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+        "ok": false,
+        "reason": "HTTP 200 (142 bytes)"
+      },
+      {
+        "name": "长沙市人民政府 · 部门人力招考",
+        "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "红星网",
+        "url": "https://www.hxw.gov.cn/",
+        "ok": true,
+        "candidates": 11,
+        "new": 11
+      },
+      {
+        "name": "国家公务员局",
+        "url": "http://www.scs.gov.cn/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "湖南中公教育网",
+        "url": "https://hn.offcn.com/",
+        "ok": true,
+        "candidates": 40,
+        "new": 10
+      },
+      {
+        "name": "易考吧",
+        "url": "https://www.etest8.com/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/",
+        "ok": false,
+        "reason": "HTTP 403 (110 bytes)"
+      },
+      {
+        "name": "知乎 · 湖南省考讨论",
+        "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "小红书 · 湖南省考",
+        "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "微博 · 湖南省考话题",
+        "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      }
+    ]
+  },
+  {
+    "time": "2026-11-28 16:46:04 +0800",
+    "mode": "daily",
+    "targets": 12,
+    "ok": 8,
+    "failed": 4,
+    "newCandidates": 38,
+    "results": [
+      {
+        "name": "湖南省人社厅 · 事业单位招聘",
+        "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+        "ok": true,
+        "candidates": 20,
+        "new": 0
+      },
+      {
+        "name": "长沙市人社局 · 事业单位招考",
+        "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+        "ok": true,
+        "candidates": 21,
+        "new": 0
+      },
+      {
+        "name": "湖南省人民政府 · 考录招聘信息",
+        "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+        "ok": false,
+        "reason": "HTTP 200 (142 bytes)"
+      },
+      {
+        "name": "长沙市人民政府 · 部门人力招考",
+        "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "红星网",
+        "url": "https://www.hxw.gov.cn/",
+        "ok": true,
+        "candidates": 11,
+        "new": 0
+      },
+      {
+        "name": "国家公务员局",
+        "url": "http://www.scs.gov.cn/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "湖南中公教育网",
+        "url": "https://hn.offcn.com/",
+        "ok": true,
+        "candidates": 40,
+        "new": 0
+      },
+      {
+        "name": "易考吧",
+        "url": "https://www.etest8.com/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/",
+        "ok": true,
+        "candidates": 40,
+        "new": 38
+      },
+      {
+        "name": "知乎 · 湖南省考讨论",
+        "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "小红书 · 湖南省考",
+        "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "微博 · 湖南省考话题",
+        "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      }
+    ]
+  }
+]

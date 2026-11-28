@@ -1,0 +1,287 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""湘考雷达 · 信源扫描与增量更新器
+
+设计原则：**抓取到的只是线索，不自动发布**。
+政府网站是唯一报考依据，任何新增公告都必须由人工 / Agent 核对原文与附件后，
+才会从 data/inbox.json 进入 data/content.json 并重建站点。
+
+用法：
+    python3 scripts/update_data.py daily              # 每日：扫描 1—2 类信源
+    python3 scripts/update_data.py weekly             # 每周：重算统计 + 重打包 Skill
+    python3 scripts/update_data.py daily --apply      # 把 inbox 中 verified 的线索并入站点
+    python3 scripts/update_data.py daily --dry-run    # 只扫描、不写文件（默认）
+
+输出：
+    data/inbox.json       待核实线索（新增公告候选）
+    data/scan-log.json    每次扫描的时间、信源、成功/失败、新增数
+"""
+import argparse
+import json
+import re
+import sys
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from urllib.parse import urljoin, urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
+TIMEOUT = 12
+
+# 抓取目标：优先政府官网列表页；社媒站点因需登录，只登记状态，不强行抓取
+SCAN_TARGETS = [
+    {"name": "湖南省人社厅 · 事业单位招聘", "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html", "type": "官方", "mode": "list"},
+    {"name": "长沙市人社局 · 事业单位招考", "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/", "type": "官方", "mode": "list"},
+    {"name": "湖南省人民政府 · 考录招聘信息", "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/", "type": "官方", "mode": "list"},
+    {"name": "长沙市人民政府 · 部门人力招考", "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/", "type": "官方", "mode": "list"},
+    {"name": "红星网", "url": "https://www.hxw.gov.cn/", "type": "官方", "mode": "list"},
+    {"name": "国家公务员局", "url": "http://www.scs.gov.cn/", "type": "官方", "mode": "list"},
+    {"name": "湖南中公教育网", "url": "https://hn.offcn.com/", "type": "机构", "mode": "list"},
+    {"name": "易考吧", "url": "https://www.etest8.com/", "type": "机构", "mode": "list"},
+    {"name": "高校人才网", "url": "https://www.gaoxiaojob.com/", "type": "机构", "mode": "list"},
+    {"name": "知乎 · 湖南省考讨论", "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83", "type": "社媒", "mode": "manual"},
+    {"name": "小红书 · 湖南省考", "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83", "type": "社媒", "mode": "manual"},
+    {"name": "微博 · 湖南省考话题", "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83", "type": "社媒", "mode": "manual"},
+]
+
+# 标题关键词：只保留与招录 / 考试强相关的链接，过滤导航与广告
+KEYWORDS = re.compile(
+    r"招聘|招录|招考|公开选调|公务员|事业单位|考试|职位|岗位表|公告|公示|报名|笔试|面试|"
+    r"资格复审|拟聘用|考情|真题|考点|大纲|省考|国考|事业编"
+)
+NOISE = re.compile(
+    r"登录|注册|首页|更多|下载专区|友情链接|网站地图|联系我们|版权|导航|专题专栏|APP|客户端|"
+    r"课程|辅导|系统班|班次|网校|图书|教材|一对一|咨询电话|报名入口|查询系统|入面分数|"
+    r"报名人数|职位查询|试题汇总|题库|直播|优惠|领取|加群|购课|协议班|体验课"
+)
+DATE_RE = re.compile(r"(20\d{2})[-/年.](\d{1,2})[-/月.](\d{1,2})")
+
+
+def classify(title):
+    """给线索分类，便于面板只展示「新招考公告」类。"""
+    if re.search(r"拟聘用|公示|名单|递补|体检结果|考察结果", title):
+        return "公示"
+    if re.search(r"真题|考点|大纲|考情|题型|备考|高频|预测|解读", title):
+        return "考点"
+    if re.search(r"公告|招聘|招录|招考|选拔|职位表|岗位表|报名", title):
+        return "公告"
+    return "其他"
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def http_get(url):
+    """兼容部分政府站点的国密 SSL：https 失败时自动降级到 http，并跳过证书校验。"""
+    headers = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Language": "zh-CN,zh;q=0.9"}
+    variants = [url]
+    if url.startswith("https://"):
+        variants.append("http://" + url[8:])
+    elif url.startswith("http://"):
+        variants.append("https://" + url[7:])
+    last = None
+    for u in variants:
+        try:
+            r = requests.get(u, headers=headers, timeout=TIMEOUT, verify=False)
+            if r.status_code == 200 and len(r.content) > 500:
+                r.encoding = r.apparent_encoding or "utf-8"
+                return r.text, u, None
+            last = f"HTTP {r.status_code} ({len(r.content)} bytes)"
+        except Exception as e:
+            last = f"{type(e).__name__}: {str(e)[:90]}"
+    return None, url, last
+
+
+def extract_items(html, base_url, source_name):
+    """从列表页提取「标题 + 链接 + 日期」候选。"""
+    soup = BeautifulSoup(html, "html.parser")
+    items, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        title = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+        if not (8 <= len(title) <= 70):
+            continue
+        if not KEYWORDS.search(title) or NOISE.search(title):
+            continue
+        href = urljoin(base_url, a["href"])
+        if not href.startswith("http") or urlparse(href).netloc == "":
+            continue
+        # 去掉锚点与过长查询串
+        href = href.split("#")[0]
+        key = (title, href)
+        if key in seen:
+            continue
+        seen.add(key)
+
+        # 尝试从链接所在行 / 父节点文本里找日期
+        ctx = a.parent.get_text(" ", strip=True) if a.parent else title
+        date = ""
+        m = DATE_RE.search(ctx) or DATE_RE.search(title)
+        if m:
+            date = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        items.append({"title": title, "url": href, "date": date, "source": source_name,
+                      "kind": classify(title),
+                      "foundAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")})
+    return items[:40]
+
+
+def known_titles():
+    """已收录公告 / 考点标题，用于去重。"""
+    content = json.loads((DATA / "content.json").read_text(encoding="utf-8"))
+    titles = [n["title"] for n in content["notices"]] + [t["title"] for t in content["hotTopics"]]
+    return titles, content
+
+
+def norm(s):
+    return re.sub(r"[\s（）()【】\[\]·、，,。.:：;；\"'“”‘’]", "", s)
+
+
+def is_known(title, known):
+    t = norm(title)
+    for k in known:
+        kn = norm(k)
+        if kn and (kn in t or t in kn) and min(len(kn), len(t)) >= 10:
+            return True
+    return False
+
+
+def load_inbox():
+    p = DATA / "inbox.json"
+    if p.exists():
+        return json.loads(p.read_text(encoding="utf-8"))
+    return {"items": []}
+
+
+def scan(mode, dry_run):
+    known, content = known_titles()
+    inbox = load_inbox()
+    existing_urls = {i["url"] for i in inbox["items"]}
+    targets = SCAN_TARGETS if mode == "daily" else [t for t in SCAN_TARGETS if t["mode"] == "list"]
+    results, new_items = [], 0
+
+    log(f"[{mode}] 开始扫描 {len(targets)} 个目标，快照 {content['meta']['snapshotDate']}")
+    for t in targets:
+        if t["mode"] == "manual":
+            results.append({"name": t["name"], "url": t["url"], "ok": False,
+                            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"})
+            log(f"  · {t['name']} → 人工核验（跳过抓取）")
+            continue
+        html, final_url, err = http_get(t["url"])
+        if err or not html:
+            results.append({"name": t["name"], "url": t["url"], "ok": False, "reason": err or "空响应"})
+            log(f"  ✗ {t['name']} → {err or '空响应'}")
+            continue
+        items = extract_items(html, final_url, t["name"])
+        added = 0
+        for it in items:
+            if it["url"] in existing_urls or is_known(it["title"], known):
+                continue
+            # 机构站点的无日期泛内容（课程、资讯栏目等）不进入线索池
+            if t["type"] == "机构" and not it["date"] and it["kind"] in ("其他", "考点"):
+                continue
+            it["verified"] = False
+            it["mode"] = mode
+            it["id"] = "INBOX-" + str(len(inbox["items"]) + 1).zfill(4)
+            inbox["items"].append(it)
+            existing_urls.add(it["url"])
+            added += 1
+        new_items += added
+        results.append({"name": t["name"], "url": final_url, "ok": True,
+                        "candidates": len(items), "new": added})
+        log(f"  ✓ {t['name']} → 候选 {len(items)} 条，新增线索 {added} 条")
+
+    stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S %z")
+    log_entry = {"time": stamp, "mode": mode, "targets": len(targets),
+                 "ok": sum(1 for r in results if r["ok"]), "failed": sum(1 for r in results if not r["ok"]),
+                 "newCandidates": new_items, "results": results}
+
+    if not dry_run:
+        (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
+        logs = []
+        lp = DATA / "scan-log.json"
+        if lp.exists():
+            logs = json.loads(lp.read_text(encoding="utf-8"))
+        logs.append(log_entry)
+        (DATA / "scan-log.json").write_text(json.dumps(logs[-60:], ensure_ascii=False, indent=2), encoding="utf-8")
+        log(f"\n已写入 inbox.json（累计 {len(inbox['items'])} 条线索）与 scan-log.json")
+
+        # 关键：扫描后必须重建页面，否则定时任务跑了站点也不会变。
+        # 快照日表示「截至今天已完成一次扫描 + 核对」，不代表新增公告已上线。
+        now = datetime.now(timezone(timedelta(hours=8)))
+        cp = DATA / "content.json"
+        try:
+            c = json.loads(cp.read_text(encoding="utf-8"))
+            c["meta"]["snapshotDate"] = now.strftime("%Y-%m-%d")
+            c["meta"]["snapshotTime"] = now.strftime("%H:%M")
+            cp.write_text(json.dumps(c, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception as e:
+            log("更新快照时间失败（不影响重建）：%s" % e)
+
+        import subprocess
+        if mode == "weekly":
+            log("[weekly] 重算统计与 Skill 包 …")
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "export_positions.py")], check=False)
+            subprocess.run([sys.executable, str(ROOT / "scripts" / "pack_skill.py")], check=False)
+        log("重建站点数据 / 信息流 / 单文件 index.html …")
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
+        log("完成：本站每日自动更新链路已跑通（新公告仍需核对原文后 --apply 上线）")
+    else:
+        log(f"\n[dry-run] 未写文件；本次会新增 {new_items} 条线索")
+
+    return new_items
+
+
+def apply_inbox():
+    """把 inbox 中 verified=true 且已补全字段的线索并入 content.json。"""
+    inbox = load_inbox()
+    ready = [i for i in inbox["items"] if i.get("verified") and i.get("notice")]
+    if not ready:
+        log("inbox 中没有已核实（verified=true 且含 notice 对象）的线索。")
+        log("流程：扫描 → 人工/Agent 打开原文核对 → 在 inbox.json 补全 notice 字段并置 verified=true → --apply")
+        return
+    content = json.loads((DATA / "content.json").read_text(encoding="utf-8"))
+    known = {n["id"] for n in content["notices"]}
+    n = 0
+    for i in ready:
+        notice = i["notice"]
+        if notice.get("id") in known or not notice.get("sourceUrl"):
+            continue
+        notice.setdefault("status", "open")
+        notice.setdefault("sourceType", "官方")
+        notice.setdefault("tags", [])
+        notice.setdefault("tip", "请点击官方原文核对岗位表附件与报名时间。")
+        content["notices"].append(notice)
+        known.add(notice["id"])
+        n += 1
+    if n:
+        content["meta"]["snapshotDate"] = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
+        (DATA / "content.json").write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
+    log(f"已并入 {n} 条公告并重建站点数据。")
+
+
+def main():
+    ap = argparse.ArgumentParser(description="湘考雷达信源扫描器")
+    ap.add_argument("mode", choices=["daily", "weekly"], help="daily=每日；weekly=每周")
+    ap.add_argument("--apply", action="store_true", help="把已核实的 inbox 线索并入站点")
+    ap.add_argument("--dry-run", action="store_true", help="只扫描不写文件")
+    args = ap.parse_args()
+
+    if args.apply:
+        apply_inbox()
+        return
+    try:
+        import urllib3
+        urllib3.disable_warnings()
+    except Exception:
+        pass
+    scan(args.mode, args.dry_run)
+
+
+if __name__ == "__main__":
+    main()

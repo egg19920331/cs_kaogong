@@ -1,0 +1,7141 @@
+{
+  "generatedAt": "2026-11-28 20:43:13",
+  "snapshotDate": "2026-11-28",
+  "total": 142,
+  "byType": {
+    "position": 22,
+    "notice": 15,
+    "alert": 5,
+    "insight": 5,
+    "knowledge": 6,
+    "skill": 1,
+    "scan": 71,
+    "topic": 17
+  },
+  "byDate": {
+    "2026-11-28": 98,
+    "2026-11-27": 1,
+    "2026-11-25": 3,
+    "2026-11-24": 1,
+    "2026-11-22": 1,
+    "2026-11-21": 1,
+    "2026-11-20": 1,
+    "2026-11-18": 1,
+    "2026-11-15": 1,
+    "2026-11-10": 2,
+    "2026-11-03": 2,
+    "2026-11-02": 1,
+    "2026-10-13": 1,
+    "2026-07-17": 1,
+    "2026-06-15": 1,
+    "2026-05-13": 1,
+    "2026-04-16": 1,
+    "2026-03-14": 2,
+    "2026-02-20": 2,
+    "2026-02-10": 1,
+    "2026-02-04": 4,
+    "2026-01-13": 15
+  },
+  "lastScan": {
+    "time": "2026-11-28 16:46:04 +0800",
+    "mode": "daily",
+    "targets": 12,
+    "ok": 8,
+    "failed": 4,
+    "newCandidates": 38,
+    "results": [
+      {
+        "name": "湖南省人社厅 · 事业单位招聘",
+        "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+        "ok": true,
+        "candidates": 20,
+        "new": 0
+      },
+      {
+        "name": "长沙市人社局 · 事业单位招考",
+        "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+        "ok": true,
+        "candidates": 21,
+        "new": 0
+      },
+      {
+        "name": "湖南省人民政府 · 考录招聘信息",
+        "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+        "ok": false,
+        "reason": "HTTP 200 (142 bytes)"
+      },
+      {
+        "name": "长沙市人民政府 · 部门人力招考",
+        "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "红星网",
+        "url": "https://www.hxw.gov.cn/",
+        "ok": true,
+        "candidates": 11,
+        "new": 0
+      },
+      {
+        "name": "国家公务员局",
+        "url": "http://www.scs.gov.cn/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "湖南中公教育网",
+        "url": "https://hn.offcn.com/",
+        "ok": true,
+        "candidates": 40,
+        "new": 0
+      },
+      {
+        "name": "易考吧",
+        "url": "https://www.etest8.com/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0
+      },
+      {
+        "name": "高校人才网",
+        "url": "https://www.gaoxiaojob.com/",
+        "ok": true,
+        "candidates": 40,
+        "new": 38
+      },
+      {
+        "name": "知乎 · 湖南省考讨论",
+        "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "小红书 · 湖南省考",
+        "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "微博 · 湖南省考话题",
+        "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      }
+    ]
+  },
+  "updateLog": [
+    {
+      "time": "2026-11-28 16:46:04 +0800",
+      "mode": "daily",
+      "targets": 12,
+      "ok": 8,
+      "failed": 4,
+      "newCandidates": 38,
+      "results": [
+        {
+          "name": "湖南省人社厅 · 事业单位招聘",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+          "ok": true,
+          "candidates": 20,
+          "new": 0
+        },
+        {
+          "name": "长沙市人社局 · 事业单位招考",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+          "ok": true,
+          "candidates": 21,
+          "new": 0
+        },
+        {
+          "name": "湖南省人民政府 · 考录招聘信息",
+          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+          "ok": false,
+          "reason": "HTTP 200 (142 bytes)"
+        },
+        {
+          "name": "长沙市人民政府 · 部门人力招考",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0
+        },
+        {
+          "name": "红星网",
+          "url": "https://www.hxw.gov.cn/",
+          "ok": true,
+          "candidates": 11,
+          "new": 0
+        },
+        {
+          "name": "国家公务员局",
+          "url": "http://www.scs.gov.cn/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0
+        },
+        {
+          "name": "湖南中公教育网",
+          "url": "https://hn.offcn.com/",
+          "ok": true,
+          "candidates": 40,
+          "new": 0
+        },
+        {
+          "name": "易考吧",
+          "url": "https://www.etest8.com/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0
+        },
+        {
+          "name": "高校人才网",
+          "url": "https://www.gaoxiaojob.com/",
+          "ok": true,
+          "candidates": 40,
+          "new": 38
+        },
+        {
+          "name": "知乎 · 湖南省考讨论",
+          "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+          "ok": false,
+          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+        },
+        {
+          "name": "小红书 · 湖南省考",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+          "ok": false,
+          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+        },
+        {
+          "name": "微博 · 湖南省考话题",
+          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+          "ok": false,
+          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+        }
+      ]
+    },
+    {
+      "time": "2026-11-28 01:01:30 +0800",
+      "mode": "daily",
+      "targets": 12,
+      "ok": 7,
+      "failed": 5,
+      "newCandidates": 62,
+      "results": [
+        {
+          "name": "湖南省人社厅 · 事业单位招聘",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+          "ok": true,
+          "candidates": 20,
+          "new": 20
+        },
+        {
+          "name": "长沙市人社局 · 事业单位招考",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+          "ok": true,
+          "candidates": 21,
+          "new": 21
+        },
+        {
+          "name": "湖南省人民政府 · 考录招聘信息",
+          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+          "ok": false,
+          "reason": "HTTP 200 (142 bytes)"
+        },
+        {
+          "name": "长沙市人民政府 · 部门人力招考",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0
+        },
+        {
+          "name": "红星网",
+          "url": "https://www.hxw.gov.cn/",
+          "ok": true,
+          "candidates": 11,
+          "new": 11
+        },
+        {
+          "name": "国家公务员局",
+          "url": "http://www.scs.gov.cn/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0
+        },
+        {
+          "name": "湖南中公教育网",
+          "url": "https://hn.offcn.com/",
+          "ok": true,
+          "candidates": 40,
+          "new": 10
+        },
+        {
+          "name": "易考吧",
+          "url": "https://www.etest8.com/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0
+        },
+        {
+          "name": "高校人才网",
+          "url": "https://www.gaoxiaojob.com/",
+          "ok": false,
+          "reason": "HTTP 403 (110 bytes)"
+        },
+        {
+          "name": "知乎 · 湖南省考讨论",
+          "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+          "ok": false,
+          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+        },
+        {
+          "name": "小红书 · 湖南省考",
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+          "ok": false,
+          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+        },
+        {
+          "name": "微博 · 湖南省考话题",
+          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+          "ok": false,
+          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+        }
+      ]
+    }
+  ],
+  "newToday": 79,
+  "typeLabels": {
+    "notice": "招考公告",
+    "position": "岗位速递",
+    "topic": "热议考点",
+    "scan": "信源捕获",
+    "insight": "数据洞察",
+    "knowledge": "知识结构",
+    "alert": "时间节点",
+    "skill": "Skill 更新"
+  },
+  "items": [
+    {
+      "id": "P-CAIJING-2026-001",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "湖南财政经济学院 · 专任教师（计算机类 · 同批 9 岗）",
+      "summary": "招录 17 人。专业要求：0201 理论经济学 / 0202 应用经济学 / 0701 数学 / 0714 统计学 / 0812 计算机科学与技术 / 0835 软件工程；学历学位：博士研究生 / 博士研究生；年龄：38周岁及以下；笔试科目：无笔试，直接考核（学术评议 50% + 试讲 50%）。 该单位本批另有 8 个同类岗位（专任教师2、专任教师3、专任教师4、专任教师5…），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：1、试用期满，获得职称后可聘用至相应专技岗位等级；2、限高校毕业生。；身份要求：限高校毕业生；基层经历：不限；服务年限：不限；开考比例：不设开考比例；咨询：咨询电话：0731-88811756 / 举报：0731-88811107",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南财政经济学院2026年第二批专任教师公开招聘岗位表（湖南省人社厅附件）",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 94,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "事业单位",
+        "长沙",
+        "博士研究生",
+        "正在报名"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "17 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "9 个"
+        },
+        {
+          "label": "专业",
+          "value": "0201 理论经济学 / 0202 应用经济学 / 0701 数学 / 0714 …"
+        },
+        {
+          "label": "学历学位",
+          "value": "博士研究生 / 博士研究生"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试科目",
+          "value": "无笔试，直接考核（学术评议 50% + 试讲 50%）"
+        }
+      ],
+      "status": "open",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "CAIJING-2026-001"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-YUELU-2026-011",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "岳麓山工业创新中心 · 教学科研岗PI（计算机类 · 同批 2 岗）",
+      "summary": "招录 15 人。专业要求：0702 物理学 / 0703 化学 / 0710 生物学 / 0801 力学 / 0802 机械工程 / 0805 材料科学与工程 / 0808 电气工程 / 0809 电子科学与技术 / 0810 信息与通信工程 / 0812 计算机科学与技术 / 0814 土木工程 / 0817 化学工程与技术；学历学位：博士研究生 / 博士研究生；年龄：38周岁及以下；笔试科目：无笔试，直接考核（专家评议）。 该单位本批另有 1 个同类岗位（教学科研岗PI），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：1、试用期满，获得职称后可聘用至相应专技岗位等级；2、该岗位主要从事“4x4”现代化产业体系相关领域教学、科研工作。；身份要求：不限；基层经历：不限；服务年限：不限；开考比例：不设开考比例；咨询：咨询电话：0731-88823451 / 举报：0731-88821680",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "岳麓山工业创新中心2026年公开招聘岗位表（湖南省人社厅附件）",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 94,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "事业单位",
+        "长沙",
+        "博士研究生",
+        "正在报名"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "15 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "0702 物理学 / 0703 化学 / 0710 生物学 / 0801 力学 /…"
+        },
+        {
+          "label": "学历学位",
+          "value": "博士研究生 / 博士研究生"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试科目",
+          "value": "无笔试，直接考核（专家评议）"
+        }
+      ],
+      "status": "open",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "YUELU-2026-011"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-NVZI-2026-013",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "湖南女子学院 · 专任教师（其他专业 · 同批 2 岗）",
+      "summary": "招录 2 人。专业要求：010101 马克思主义哲学 / 010108 科学技术哲学 / 0301 法学 / 030501 马克思主义基本原理 / 030505 思想政治教育 / 0307 中共党史党建学；学历学位：博士研究生 / 博士研究生；年龄：38周岁及以下；笔试科目：无笔试，直接考核（学术评议 50% + 试讲 50%）。 该单位本批另有 1 个同类岗位（专任教师），完整清单见岗位库。",
+      "why": "专业口径「其他专业」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：1、试用期满，获得职称后可聘用至相应专技岗位等级； 2、具有2年及以上教学工作经历年龄可放宽至40周岁及以下；具有副高级及以上职称者，年龄可放宽至45周岁及以下；3、要求中共党员（含预备党员）。；身份要求：不限；基层经历：2年及以上岗位相关工作经历可放宽年龄；服务年限：不限；开考比例：不设开考比例；咨询：咨询电话：0731-82901497 / 举报：0731-82772216",
+      "know": "公共科目全模块、岗位表标注的专业科目 / 实操、政治理论与湖南省情",
+      "source": "湖南女子学院2026年第三批公开招聘岗位表（湖南省人社厅附件）",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 94,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "其他专业",
+        "事业单位",
+        "长沙",
+        "博士研究生",
+        "正在报名"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "2 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "010101 马克思主义哲学 / 010108 科学技术哲学 / 0301 法学 …"
+        },
+        {
+          "label": "学历学位",
+          "value": "博士研究生 / 博士研究生"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试科目",
+          "value": "无笔试，直接考核（学术评议 50% + 试讲 50%）"
+        }
+      ],
+      "status": "open",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "NVZI-2026-013"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-HMLC-2026-001",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "湖南现代物流职业技术学院 · 物流工程技术专任教师（A类）（计算机类）",
+      "summary": "招录 1 人。专业要求：机械工程、电气工程、电子科学与技术、信息与通信工程、控制科学与工程、计算机科学与技术、交通运输工程、网络空间安全；学历学位：博士研究生 / 博士；年龄：40周岁及以下；笔试科目：A类岗位：直接考核（试讲 / 学术评议），无笔试。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：试用期满、获得职称后可聘用至相应专技岗位等级；须提交个人学术成果材料；身份要求：应届与往届均可；基层经历：不限；服务年限：不限；开考比例：不设开考比例；咨询：邮箱 26165521@qq.com（组织人事部）",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南现代物流职业技术学院2026年公开招聘公告",
+      "sourceUrl": "https://www.hmlc.edu.cn/info/1020/20241.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 94,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "事业单位",
+        "长沙",
+        "博士研究生",
+        "正在报名"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "1 个"
+        },
+        {
+          "label": "专业",
+          "value": "机械工程、电气工程、电子科学与技术、信息与通信工程、控制科学与工程、计算机科学与技…"
+        },
+        {
+          "label": "学历学位",
+          "value": "博士研究生 / 博士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试科目",
+          "value": "A类岗位：直接考核（试讲 / 学术评议），无笔试"
+        }
+      ],
+      "status": "open",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "HMLC-2026-001"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-CSU-LIB-001",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "中南大学图书馆 · 资源建设岗（信息管理类）",
+      "summary": "招录 1 人。专业要求：本科为图书情报与档案管理类、计算机类；或研究生为图书情报、信息资源管理、计算机科学与技术；学历学位：本科及以上（本科统招并获学士） / 学士及以上；年龄：38周岁以下（1988-11-01 及以后出生）；笔试科目：笔试 + 面试（时间另行通知）。",
+      "why": "专业口径「信息管理类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：资源采访与招投标、资产登记建账、资源内容揭示与描述、读者答疑与故障处理、资源数据及利用数据统计分析、协助阅读推广；实行劳务派遣；身份要求：不限；基层经历：学习与工作经历连续完整；服务年限：不限；开考比例：不限；咨询：邮箱 f-lib@csu.edu.cn",
+      "know": "图书情报与档案管理基础、信息资源管理、元数据与资源描述、科技查新、专利分析与战略情报、数据统计分析与利用数据评估、办公软件与信息系统故障处理、公文写作与文书处理",
+      "source": "中南大学人事处招聘公告",
+      "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 94,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "信息管理类",
+        "编外/派遣",
+        "长沙",
+        "本科及以上（本科统招并获学士）",
+        "即将截止"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "1 个"
+        },
+        {
+          "label": "专业",
+          "value": "本科为图书情报与档案管理类、计算机类；或研究生为图书情报、信息资源管理、计算机科学…"
+        },
+        {
+          "label": "学历学位",
+          "value": "本科及以上（本科统招并获学士） / 学士及以上"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "笔试科目",
+          "value": "笔试 + 面试（时间另行通知）"
+        }
+      ],
+      "status": "closing",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "CSU-LIB-001"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-CSU-LIB-002",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "中南大学图书馆 · 检索查新与专利服务岗（信息管理类）",
+      "summary": "招录 1 人。专业要求：理工医或图书情报与档案管理类；有查新及专利分析工作经验或专利服务资格证书优先；学历学位：硕士研究生及以上 / 硕士及以上；年龄：38周岁以下；笔试科目：笔试 + 面试。",
+      "why": "专业口径「信息管理类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：开展战略情报分析、知识产权分析、科技查新、专题检索服务；需较好的文字表达与文书处理能力；身份要求：不限；基层经历：学习与工作经历连续完整；服务年限：不限；开考比例：不限；咨询：邮箱 f-lib@csu.edu.cn",
+      "know": "图书情报与档案管理基础、信息资源管理、元数据与资源描述、科技查新、专利分析与战略情报、数据统计分析与利用数据评估、办公软件与信息系统故障处理、公文写作与文书处理",
+      "source": "中南大学人事处招聘公告",
+      "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 94,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "信息管理类",
+        "编外/派遣",
+        "长沙",
+        "硕士研究生及以上",
+        "即将截止"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "1 个"
+        },
+        {
+          "label": "专业",
+          "value": "理工医或图书情报与档案管理类；有查新及专利分析工作经验或专利服务资格证书优先"
+        },
+        {
+          "label": "学历学位",
+          "value": "硕士研究生及以上 / 硕士及以上"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "笔试科目",
+          "value": "笔试 + 面试"
+        }
+      ],
+      "status": "closing",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "CSU-LIB-002"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "N-gwy-2027-hunan",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "湖南省 2027 年考试录用公务员（公告待发布）",
+      "summary": "近两年湖南省考公告固定在 1 月中下旬（2026 年为 1 月 13 日），报名约 7 天，笔试 3 月中旬与多省联考同步。2026 年共 7080 个职位、招录 10198 人，其中计算机 / 信息相关口径 888 个职位、1303 人，长沙 + 省直 112 个职位。建议 2026 年 11—12 月完成专业目录比对与岗位初筛，不必等公告再开始复习。",
+      "why": "参考 2026 年：电子信息和计算机类为最高频专业口径（511 次），长沙考区 59 个核心计算机类职位",
+      "tip": "现在到公告发布是「不依赖公告」的抢跑窗口：先按 2026 职位表核对自己的专业代码能否命中「电子信息和计算机类」，再锁定 3—5 个备选岗位与咨询电话。",
+      "know": "",
+      "source": "湖南中公教育（近 5 年时间规律前瞻）/ 红星网 / 湖南人事考试网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356364.html",
+      "sourceType": "官方 + 机构预判",
+      "sourceCount": 3,
+      "score": 91,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "预告 / 待发布",
+        "计算机类可报",
+        "省考",
+        "预告",
+        "计算机类",
+        "最多岗位"
+      ],
+      "kpis": [
+        {
+          "label": "报名截止",
+          "value": "预计 2027-02 上旬"
+        },
+        {
+          "label": "笔试时间",
+          "value": "预计 2027-03 中旬（多省联考）"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测 + 申论（省市卷 / 县乡卷 / 行政执法卷）；…"
+        },
+        {
+          "label": "报名方式",
+          "value": "公告发布后登录湖南人事考试网（www.hunanpea…"
+        }
+      ],
+      "status": "upcoming",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "gwy-2027-hunan"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-sydw-2027-liankao",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "2027 年上半年湖南省事业单位公开招聘分类考试（联考，待发布）",
+      "summary": "湖南事业单位已与全国联考接轨并保留省内多批次集中招聘。笔试为《职业能力倾向测验》（90 分钟 / 150 分）+《综合应用能力》（120 分钟 / 150 分），两科连续作答中途不休息，按 A—E 五类分别命题。计算机 / 信息类岗位多对应 C 类，综应含科技文献阅读、论证评价、科技实务（数据处理 + 图表）、材料作文。",
+      "why": "C 类（自然科学专技类）覆盖计算机、工程、统计、实验等岗位；部分专技岗加试专业笔试或实操",
+      "tip": "别把联考和单招混为一谈：单招常考《公共基础知识》+ 写作 / 专业知识，联考才是职测 + 综应。报考前先看岗位表标注的考试类别。",
+      "know": "",
+      "source": "湖南省人民政府《事业单位公开招聘分类考试公共科目笔试考试大纲（2026 年版）》",
+      "sourceUrl": "https://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202602/33915310/files/a5e9234936d84118a4acc13ed067dfd6.pdf",
+      "sourceType": "官方大纲 + 机构预判",
+      "sourceCount": 3,
+      "score": 91,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "预告 / 待发布",
+        "计算机类可报",
+        "事业单位",
+        "联考",
+        "职测综应",
+        "C 类"
+      ],
+      "kpis": [
+        {
+          "label": "报名截止",
+          "value": "预计 2027-03"
+        },
+        {
+          "label": "笔试时间",
+          "value": "预计 2027-03 下旬（08:30-12:00 两科连考）"
+        },
+        {
+          "label": "笔试科目",
+          "value": "职测（常识 / 言语 / 数量 / 判断 / 资料）+…"
+        },
+        {
+          "label": "报名方式",
+          "value": "公告发布后在省人社厅 / 市州人社局官网及人事考试网报…"
+        }
+      ],
+      "status": "upcoming",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "sydw-2027-liankao"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "C-gk27",
+      "type": "alert",
+      "typeLabel": "时间节点",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "2027 国考公共科目笔试（2026-11-29）",
+      "summary": "湖南地区 584 职位 / 1174 人，报名已结束",
+      "why": "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。",
+      "tip": "",
+      "know": "",
+      "source": "各招录机关官方公告汇总",
+      "sourceUrl": "",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 86,
+      "heatLabel": "紧急度",
+      "tags": [
+        "倒计时",
+        "关键节点"
+      ],
+      "kpis": [
+        {
+          "label": "节点日期",
+          "value": "2026-11-29"
+        },
+        {
+          "label": "距今",
+          "value": "1 天"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "notices"
+      },
+      "detailLabel": "查看相关公告"
+    },
+    {
+      "id": "C-csu",
+      "type": "alert",
+      "typeLabel": "时间节点",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "中南大学图书馆报名截止（2026-11-30）",
+      "summary": "含信息管理 / 计算机类岗位",
+      "why": "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。",
+      "tip": "",
+      "know": "",
+      "source": "各招录机关官方公告汇总",
+      "sourceUrl": "",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 86,
+      "heatLabel": "紧急度",
+      "tags": [
+        "倒计时",
+        "关键节点"
+      ],
+      "kpis": [
+        {
+          "label": "节点日期",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "距今",
+          "value": "2 天"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "notices"
+      },
+      "detailLabel": "查看相关公告"
+    },
+    {
+      "id": "C-yearEnd",
+      "type": "alert",
+      "typeLabel": "时间节点",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "3 家省直单位报名截止（2026-12-31）",
+      "summary": "财政经济学院 / 岳麓山工业创新中心 / 现代物流职院",
+      "why": "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。",
+      "tip": "",
+      "know": "",
+      "source": "各招录机关官方公告汇总",
+      "sourceUrl": "",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 86,
+      "heatLabel": "紧急度",
+      "tags": [
+        "倒计时",
+        "关键节点"
+      ],
+      "kpis": [
+        {
+          "label": "节点日期",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "距今",
+          "value": "33 天"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "notices"
+      },
+      "detailLabel": "查看相关公告"
+    },
+    {
+      "id": "C-gwy27",
+      "type": "alert",
+      "typeLabel": "时间节点",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "2027 湖南省考公告（预计）（2027-01-15）",
+      "summary": "近两年固定在 1 月中下旬，笔试 3 月中旬",
+      "why": "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。",
+      "tip": "",
+      "know": "",
+      "source": "各招录机关官方公告汇总",
+      "sourceUrl": "",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 86,
+      "heatLabel": "紧急度",
+      "tags": [
+        "倒计时",
+        "关键节点"
+      ],
+      "kpis": [
+        {
+          "label": "节点日期",
+          "value": "2027-01-15"
+        },
+        {
+          "label": "距今",
+          "value": "48 天"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "notices"
+      },
+      "detailLabel": "查看相关公告"
+    },
+    {
+      "id": "C-sydw27",
+      "type": "alert",
+      "typeLabel": "时间节点",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "2027 上半年事业单位联考笔试（预计）（2027-03-27）",
+      "summary": "职测 08:30-10:00 + 综应 10:00-12:00",
+      "why": "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。",
+      "tip": "",
+      "know": "",
+      "source": "各招录机关官方公告汇总",
+      "sourceUrl": "",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 86,
+      "heatLabel": "紧急度",
+      "tags": [
+        "倒计时",
+        "关键节点"
+      ],
+      "kpis": [
+        {
+          "label": "节点日期",
+          "value": "2027-03-27"
+        },
+        {
+          "label": "距今",
+          "value": "119 天"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "notices"
+      },
+      "detailLabel": "查看相关公告"
+    },
+    {
+      "id": "I-01",
+      "type": "insight",
+      "typeLabel": "数据洞察",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "2026 湖南省考职位表全量解析：7080 个职位 / 10198 人",
+      "summary": "从红星网官方 xlsx 逐行解析 6 张工作表（省直、市州、法院、检察院、公安、执法队伍），合计 7080 个职位、招录 10198 人。",
+      "why": "基于近 3 年岗位要求与官方职位表统计，用于判断「该补哪块知识、报哪类岗」。",
+      "tip": "到「知识结构」板块查看按卷种权重切分的六大知识域与三阶段复习路径。",
+      "know": "",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件，7080 个职位全量解析）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 85,
+      "heatLabel": "参考价值",
+      "tags": [
+        "全量解析",
+        "近 3 年",
+        "职位表"
+      ],
+      "kpis": [
+        {
+          "label": "总职位",
+          "value": "7080"
+        },
+        {
+          "label": "总招录",
+          "value": "10198 人"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看知识结构"
+    },
+    {
+      "id": "I-02",
+      "type": "insight",
+      "typeLabel": "数据洞察",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "计算机 / 信息类可报职位 888 个，招录 1303 人",
+      "summary": "按专业要求字段匹配电子信息和计算机类、计算机科学与技术、软件工程、信息安全、数据科学、人工智能等口径，命中 888 个职位、1303 人。",
+      "why": "基于近 3 年岗位要求与官方职位表统计，用于判断「该补哪块知识、报哪类岗」。",
+      "tip": "到「知识结构」板块查看按卷种权重切分的六大知识域与三阶段复习路径。",
+      "know": "",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件，7080 个职位全量解析）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 83,
+      "heatLabel": "参考价值",
+      "tags": [
+        "全量解析",
+        "近 3 年",
+        "职位表"
+      ],
+      "kpis": [
+        {
+          "label": "IT 职位",
+          "value": "888"
+        },
+        {
+          "label": "IT 招录",
+          "value": "1303 人"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看知识结构"
+    },
+    {
+      "id": "I-03",
+      "type": "insight",
+      "typeLabel": "数据洞察",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "长沙 + 省直 IT 岗 112 个 / 159 人，本科可报占绝对多数",
+      "summary": "按考区筛选长沙与省直，叠加 IT 专业口径得到 112 个职位、159 人；学历分布：本科 801、研究生 81、专科 6。",
+      "why": "基于近 3 年岗位要求与官方职位表统计，用于判断「该补哪块知识、报哪类岗」。",
+      "tip": "到「知识结构」板块查看按卷种权重切分的六大知识域与三阶段复习路径。",
+      "know": "",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件，7080 个职位全量解析）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 81,
+      "heatLabel": "参考价值",
+      "tags": [
+        "全量解析",
+        "近 3 年",
+        "职位表"
+      ],
+      "kpis": [
+        {
+          "label": "长沙+省直",
+          "value": "112 职位"
+        },
+        {
+          "label": "本科可报",
+          "value": "801 职位"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看知识结构"
+    },
+    {
+      "id": "P-GK27-NFRA-001",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "国家金融监督管理总局湖南监管局（汉寿监管支局） · 科技部门一级主任科员及以下（计算机类）",
+      "summary": "招录 1 人。专业要求：本科：计算机类（计算机科学与技术、软件工程、网络工程、信息安全、智能科学与技术、电子与计算机工程、数据科学与大数据技术、网络空间安全、保密技术）；研究生：信息与通信工程、控制科学与工程、计算机科学与技术、软件工程、网络空间安全、电子信息；学历学位：本科及以上 / 与最高学历相对应的学位；年龄：38周岁以下；笔试科目：行测、申论（市地级及以下）、金融监管计算机类专业科目。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：主要从事金融信息科技风险监管、电子设备软硬件管理及信息系统运行维护；报名时须同时填写专业名称与专业代码；身份要求：限应届高校毕业生；基层经历：无限制；服务年限：不限；开考比例：3:1；咨询：0731-82830698 / 0731-82830426",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "2027年度国考职位表（国家公务员局）",
+      "sourceUrl": "https://www.gwyzwb.com/2027/17108.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "湖南·常德汉寿",
+        "本科及以上",
+        "即将笔试"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "1 个"
+        },
+        {
+          "label": "专业",
+          "value": "本科：计算机类（计算机科学与技术、软件工程、网络工程、信息安全、智能科学与技术、电…"
+        },
+        {
+          "label": "学历学位",
+          "value": "本科及以上 / 与最高学历相对应的学位"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-10-24"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（市地级及以下）、金融监管计算机类专业科目"
+        }
+      ],
+      "status": "exam-soon",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GK27-NFRA-001"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GK27-PBC-001",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "中国人民银行湖南省分行（益阳市分行安化营业管理部） · 综合业务部门一级主任科员及以下（计算机类）",
+      "summary": "招录 1 人。专业要求：电子信息类（0807）、计算机类（0809）；学历学位：仅限本科 / 学士；年龄：38周岁以下；笔试科目：行测、申论（市地级及以下）。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：主要从事金融科技建设和管理、综合管理等工作；各学历阶段均需取得相应学历学位；专业条件以最高学历对应专业为准；身份要求：限应届高校毕业生；基层经历：无限制；服务年限：不限；开考比例：3:1；咨询：0731-84301504 / 0731-84301573",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "2027年度国考职位表（国家公务员局）",
+      "sourceUrl": "https://baokao.offcn.com/index.php/zwcx/zw/261005949.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "湖南·益阳安化",
+        "仅限本科",
+        "即将笔试"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "1 个"
+        },
+        {
+          "label": "专业",
+          "value": "电子信息类（0807）、计算机类（0809）"
+        },
+        {
+          "label": "学历学位",
+          "value": "仅限本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-10-24"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（市地级及以下）"
+        }
+      ],
+      "status": "exam-soon",
+      "isNew": true,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GK27-PBC-001"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "K-kd-3",
+      "type": "knowledge",
+      "typeLabel": "知识结构",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "○ 言语理解与公文写作（公务员卷权重 24% / 事业单位卷 20%）",
+      "summary": "行测分值与题量占比最高的模块之一（言语 40 题）；申论 / 综应的应用文与格式规范决定主观题下限。",
+      "why": "对应岗位：文字综合、综合管理、办公室、政务服务、网信与舆情岗位",
+      "tip": "必背专题：逻辑填空：政策语境近义实词辨析、片段阅读：中心理解与主旨提炼、语句排序：代词 + 时间词捆绑、高频成语与政务标准化表述",
+      "know": "",
+      "source": "2024—2026 湖南省考 / 事业单位联考大纲与真题结构",
+      "sourceUrl": "",
+      "sourceType": "真题/大纲",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "权重分",
+      "tags": [
+        "逻辑填空：政策语境近义实词辨析",
+        "片段阅读：中心理解与主旨提炼",
+        "语句排序：代词 + 时间词捆绑",
+        "每周更新"
+      ],
+      "kpis": [
+        {
+          "label": "公务员卷",
+          "value": "24%"
+        },
+        {
+          "label": "事业单位卷",
+          "value": "20%"
+        },
+        {
+          "label": "依据",
+          "value": "2026 湖南省考题型分布；2025—2026 申…"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "SK-1",
+      "type": "skill",
+      "typeLabel": "Skill 更新",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "答疑 Skill changsha-gongkao-qa v1.0.0 已更新（11 个触发词 / 8 项能力 / 9 个参考文件）",
+      "summary": "把本站的信源、岗位要求、知识结构与近 3 年真题考点打包成一个可安装的 Agent Skill。安装到自己的 agent 后，可直接问「我计算机本科能报哪些长沙岗位」「行政执法卷怎么准备」「2026 行测考了什么」等问题。",
+      "why": "每周一 09:00 扫描近 3 年真题、大纲与考情信源，增量更新 references/ 并提升版本号。",
+      "tip": "安装方式：下载 zip → 解压到 agent 的 skills 目录（如 ~/.codebuddy/skills/ 或项目 .codebuddy/skills/）→ 重启 / 刷新 agent → 用触发词提问",
+      "know": "",
+      "source": "本站整理 · 真题 / 大纲 / 官方职位表",
+      "sourceUrl": "",
+      "sourceType": "本站",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "更新分",
+      "tags": [
+        "可下载",
+        "每周更新",
+        "Agent Skill"
+      ],
+      "kpis": [
+        {
+          "label": "版本",
+          "value": "v1.0.0"
+        },
+        {
+          "label": "触发词",
+          "value": "11 个"
+        },
+        {
+          "label": "参考文件",
+          "value": "9 个"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "skill"
+      },
+      "detailLabel": "下载 Skill 包"
+    },
+    {
+      "id": "I-04",
+      "type": "insight",
+      "typeLabel": "数据洞察",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "笔试卷种分布：县乡卷 415、行政执法卷 188、省市卷 80",
+      "summary": "IT 类岗位的笔试科目分布决定复习侧重：县乡卷 415 个；行政执法卷 188 个；行政执法卷）、公安专业科目 141 个；省市卷 80 个。",
+      "why": "基于近 3 年岗位要求与官方职位表统计，用于判断「该补哪块知识、报哪类岗」。",
+      "tip": "到「知识结构」板块查看按卷种权重切分的六大知识域与三阶段复习路径。",
+      "know": "",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件，7080 个职位全量解析）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 79,
+      "heatLabel": "参考价值",
+      "tags": [
+        "全量解析",
+        "近 3 年",
+        "职位表"
+      ],
+      "kpis": [
+        {
+          "label": "主要卷种",
+          "value": "县乡卷 / 行政执法卷"
+        },
+        {
+          "label": "加试",
+          "value": "公安专业科目、财经专业知识"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看知识结构"
+    },
+    {
+      "id": "K-kd-1",
+      "type": "knowledge",
+      "typeLabel": "知识结构",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "◆ 政治理论与政策时政（公务员卷权重 18% / 事业单位卷 18%）",
+      "summary": "2025 年起独立成模块（国考固定 20 题），湖南省考 2026 真题第一部分即为政治理论。命题已从「背定义」转向「政策落地与场景理解」。",
+      "why": "对应岗位：几乎所有岗位；计算机类岗位常与「数字政府、算力网、数据要素」结合出题",
+      "tip": "必背专题：十五五规划与 2026 中央经济工作会议、中国式现代化与高质量发展、新质生产力、中央一号文件与乡村全面振兴",
+      "know": "",
+      "source": "2024—2026 湖南省考 / 事业单位联考大纲与真题结构",
+      "sourceUrl": "",
+      "sourceType": "真题/大纲",
+      "sourceCount": 1,
+      "score": 78,
+      "heatLabel": "权重分",
+      "tags": [
+        "十五五规划与 2026 中央经济工作会议",
+        "中国式现代化与高质量发展",
+        "新质生产力",
+        "每周更新"
+      ],
+      "kpis": [
+        {
+          "label": "公务员卷",
+          "value": "18%"
+        },
+        {
+          "label": "事业单位卷",
+          "value": "18%"
+        },
+        {
+          "label": "依据",
+          "value": "2026 湖南行测真题第 1—3 题；2027 国…"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "K-kd-4",
+      "type": "knowledge",
+      "typeLabel": "知识结构",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "△ 数理统计与资料分析（公务员卷权重 20% / 事业单位卷 16%）",
+      "summary": "提分性价比最高的模块，且是计算机 / 数据类岗位专业加试与科技实务题的能力底座。",
+      "why": "对应岗位：统计局调查总队、审计、财政、数据管理、气象数据中心、C 类专技岗",
+      "tip": "必背专题：增长、比重、平均数、倍数、两期比重差与平均数增长率、间隔增长率 / 混合增速、截位直除、百化分、特征分数法",
+      "know": "",
+      "source": "2024—2026 湖南省考 / 事业单位联考大纲与真题结构",
+      "sourceUrl": "",
+      "sourceType": "真题/大纲",
+      "sourceCount": 1,
+      "score": 78,
+      "heatLabel": "权重分",
+      "tags": [
+        "增长、比重、平均数、倍数",
+        "两期比重差与平均数增长率",
+        "间隔增长率 / 混合增速",
+        "每周更新"
+      ],
+      "kpis": [
+        {
+          "label": "公务员卷",
+          "value": "20%"
+        },
+        {
+          "label": "事业单位卷",
+          "value": "16%"
+        },
+        {
+          "label": "依据",
+          "value": "官方职位表 51 个岗位加试财经专业知识；2026…"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "K-kd-5",
+      "type": "knowledge",
+      "typeLabel": "知识结构",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "▽ 判断推理与逻辑思维（公务员卷权重 18% / 事业单位卷 16%）",
+      "summary": "套路最稳定、最依赖错题复盘的模块；C 类综应的论证评价题与之同源。",
+      "why": "对应岗位：所有岗位；B / C 类专技岗尤重论证评价",
+      "tip": "必背专题：图形推理：位置、数量、属性、空间重构、定义判断：抓关键词与顺序、类比推理：逻辑关系 + 政策术语、逻辑判断：加强削弱、翻译推理、朴素逻辑",
+      "know": "",
+      "source": "2024—2026 湖南省考 / 事业单位联考大纲与真题结构",
+      "sourceUrl": "",
+      "sourceType": "真题/大纲",
+      "sourceCount": 1,
+      "score": 78,
+      "heatLabel": "权重分",
+      "tags": [
+        "图形推理：位置、数量、属性、空间重构",
+        "定义判断：抓关键词与顺序",
+        "类比推理：逻辑关系 + 政策术语",
+        "每周更新"
+      ],
+      "kpis": [
+        {
+          "label": "公务员卷",
+          "value": "18%"
+        },
+        {
+          "label": "事业单位卷",
+          "value": "16%"
+        },
+        {
+          "label": "依据",
+          "value": "2026 湖南省考判断推理 35 题；2026 版…"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "I-05",
+      "type": "insight",
+      "typeLabel": "数据洞察",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "专业词频 TOP：电子信息和计算机类 511 次居首",
+      "summary": "对 IT 类职位的专业要求字段切词统计：电子信息和计算机类 511、计算机科学与技术 122、会计学 113、财务管理 105、法学类 104、软件工程 96。",
+      "why": "基于近 3 年岗位要求与官方职位表统计，用于判断「该补哪块知识、报哪类岗」。",
+      "tip": "到「知识结构」板块查看按卷种权重切分的六大知识域与三阶段复习路径。",
+      "know": "",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件，7080 个职位全量解析）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 77,
+      "heatLabel": "参考价值",
+      "tags": [
+        "全量解析",
+        "近 3 年",
+        "职位表"
+      ],
+      "kpis": [
+        {
+          "label": "统计口径",
+          "value": "IT 相关职位专业要求"
+        },
+        {
+          "label": "样本",
+          "value": "2026 省考职位表"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看知识结构"
+    },
+    {
+      "id": "K-kd-2",
+      "type": "knowledge",
+      "typeLabel": "知识结构",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "◇ 法律与法治素养（公务员卷权重 12% / 事业单位卷 20%）",
+      "summary": "事业单位单招《公基》中法律占比最高；行政执法卷与法律专业科目岗位进一步加深。",
+      "why": "对应岗位：行政执法类、市场监管、公安、法官助理 / 检察官助理（加试法律专业知识）",
+      "tip": "必背专题：宪法与国家机构职权、民法典（民事行为能力、婚姻家庭、继承）、行政法与行政复议法（2025 新修）、行政处罚 / 许可 / 强制与救济途径",
+      "know": "",
+      "source": "2024—2026 湖南省考 / 事业单位联考大纲与真题结构",
+      "sourceUrl": "",
+      "sourceType": "真题/大纲",
+      "sourceCount": 1,
+      "score": 76,
+      "heatLabel": "权重分",
+      "tags": [
+        "宪法与国家机构职权",
+        "民法典（民事行为能力、婚姻家庭、继承）",
+        "行政法与行政复议法（2025 新修）",
+        "每周更新"
+      ],
+      "kpis": [
+        {
+          "label": "公务员卷",
+          "value": "12%"
+        },
+        {
+          "label": "事业单位卷",
+          "value": "20%"
+        },
+        {
+          "label": "依据",
+          "value": "2026 版事业单位分类考试大纲；易考吧湖南公基高…"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "K-kd-6",
+      "type": "knowledge",
+      "typeLabel": "知识结构",
+      "date": "2026-11-28",
+      "time": "",
+      "title": "□ 计算机与信息管理专业知识（公务员卷权重 8% / 事业单位卷 10%）",
+      "summary": "公共科目不直接考，但在专业加试、专业测评、实操与岗位职责中反复出现，是计算机类考生最容易忽略的「必备知识储备」。",
+      "why": "对应岗位：2026 省考 888 个 IT 口径职位；国考金融监管科技岗、人行金融科技岗；长沙市数据局、政务服务中心、气象数据中心、高校计算机学院",
+      "tip": "必背专题：计算机基础、操作系统、办公软件应用、数据库、数据统计分析、数据可视化、计算机网络与信息安全、数据安全管理、信息科技风险监管、系统运维与信息化项目建设",
+      "know": "",
+      "source": "2024—2026 湖南省考 / 事业单位联考大纲与真题结构",
+      "sourceUrl": "",
+      "sourceType": "真题/大纲",
+      "sourceCount": 1,
+      "score": 74,
+      "heatLabel": "权重分",
+      "tags": [
+        "计算机基础、操作系统、办公软件应用",
+        "数据库、数据统计分析、数据可视化",
+        "计算机网络与信息安全、数据安全管理",
+        "每周更新"
+      ],
+      "kpis": [
+        {
+          "label": "公务员卷",
+          "value": "8%"
+        },
+        {
+          "label": "事业单位卷",
+          "value": "10%"
+        },
+        {
+          "label": "依据",
+          "value": "2026 省考职位表专业词频（电子信息和计算机类 …"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "anchor",
+        "id": "knowledge"
+      },
+      "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "INBOX-0001",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南女子学院2026年第三批公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-27。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261127_34113442.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-27"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0002",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南城市学院2026年第二批公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-27。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261127_34113429.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-27"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0003",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "南华大学附属第二医院2026年公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-26。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261126_34112488.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-26"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0005",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "岳麓山工业创新中心2026年公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-25。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111901.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-25"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0006",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南财政经济学院2026年第二批专任教师公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-25。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111896.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-25"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0015",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南工艺美术职业大学2026年第二批公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-09。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261109_34098013.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-09"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0016",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南省地质院直属事业单位2026年高层次人才公开招聘部分岗位修改报名条件的公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-05。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261105_34096233.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-05"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0019",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南现代物流职业技术学院2026年公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-10-29。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/t20261029_34090988.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-10-29"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0020",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南体育职业学院2026年公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-10-29。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/t20261029_34090987.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-10-29"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "9 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0021",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "事业单位公开招聘（选调）考试",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0024",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙市“星斗”工程2027年教育类硕博人才选拔长沙商贸旅游职业技术学院考核公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-13。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "https://www.hncpu.com/info/1037/8378.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0025",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙市“星斗”工程2027年教育类硕博人才选拔长沙幼儿师范高等专科学校考核公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-13。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "https://www.csysgz.com/info/1323/18021.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0026",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙市“星斗”工程2027年教育类硕博人才选拔长沙学院考核公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-13。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "https://www.ccsu.cn/info/1046/229854.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0027",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙市“星斗”工程2027年教育类硕博人才选拔中共长沙市委党校考核公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-13。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "https://www.zgcsswdx.cn/info/27682.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0029",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙市“星斗”工程2027年教育类硕博人才选拔长沙工业学院考核公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-13。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "https://www.ccsut.edu.cn/html/38/20261113/2424.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0030",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙市“星斗”工程2027年教育类硕博人才选拔长沙职业技术学院考核公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-13。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "https://www.cszyedu.cn/info/1058/10017.htm",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-13"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0031",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "【转发】2027年军队文职人员公开招考公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-06。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "http://81rc.81.cn/sy/gzsd/16497837.html?t=1793790307708",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-06"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0032",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "【转发】2027年军队文职人员公开招考报考指南",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-06。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "http://81rc.81.cn/sy/gzdt_210283/16497835.html?t=1793801214813",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-06"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0035",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "关于取消长沙市“星斗”工程2027年综合类硕博人才选拔部分岗位计划的公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-04。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261103_12607995.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-04"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0041",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "2027年长沙市教育局所属事业单位公开招聘教育部直属师范大学公费师范毕业生公告",
+      "summary": "每日自动扫描在「长沙市人社局 · 事业单位招考」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-10-15。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "长沙市人社局 · 事业单位招考",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/t20261015_12590212.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "长沙市人社局"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-10-15"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0044",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南省2027年常规选调公告",
+      "summary": "每日自动扫描在「红星网」栏目捕获（该栏目本轮共 3 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "红星网",
+      "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936132.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "红星网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "3 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0045",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "2026年度湖南省省直机关公开遴选公务员集中面试公告",
+      "summary": "每日自动扫描在「红星网」栏目捕获（该栏目本轮共 3 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "红星网",
+      "sourceUrl": "https://www.hxw.gov.cn/content/2026/11/03/14948897.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "红星网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "3 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0046",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南省2027年定向选调公告",
+      "summary": "每日自动扫描在「红星网」栏目捕获（该栏目本轮共 3 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "红星网",
+      "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936134.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "红星网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:28"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "3 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0053",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "国家公务员招录公告",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/guojiagongwuyuan/zhaokaoxinxi/ksgg/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0054",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南省公务员招录公告",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/hunangongwuyuan/zhaokaoxinxi/ksgg/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0055",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南事业单位招聘公告汇总",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/shiyedanwei/zhaokaoxinxi/zpgg/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0056",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南教师招聘公告汇总",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/jiaoshi/zhaokaoxinxi/ksgg/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0057",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "长沙教师招聘信息",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/jiaoshi/zhaokaoxinxi/ksgg/changsha/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0058",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "株洲教师招聘信息",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/jiaoshi/zhaokaoxinxi/ksgg/zhuzhou/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0059",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南中公招聘公告群",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://www.zgsydw.com/zhuanti/h5_wx_redirect/?url=weixin://dl/business/?t=DOjPJNZoHfp",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0060",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "2026下半年湖南教师资格面试公告",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/jszg/zhaokaoxinxi/ksgg/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0061",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南医疗人才招聘公告",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/yiliaoweisheng/zhaokaoxinxi/zpgg/",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0062",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "01:01",
+      "title": "湖南地区央国企招聘公告查看",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获（该栏目本轮共 10 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/gqzp/?x",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 01:01:29"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "10 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0063",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "招聘会&引才活动",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://zhaopinhui.gaoxiaojob.com",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0064",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "双一流院校人才招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/272.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0065",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "本科院校人才招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/277.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0066",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "高职高专人才招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/273.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0067",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "党校（行政学院）人才招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/274.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0068",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "学科带头人、教授招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/238.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0069",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "校长、院长、系主任、中高层干部招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/239.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0070",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "教学科研人才招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/240.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0071",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "教辅、行政、实验、助理人员招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/241.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0072",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "中国科学院系统研究机构招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/247.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0073",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "人文社科研究机构招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/248.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0074",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "自然与应用科研机构招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/249.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0075",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "企业研发机构招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/250.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0076",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "机关与事业单位统一招考",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/253.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0077",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "机关与事业单位自主招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/254.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0078",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "职业学校、中专、技师学院招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/245.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0079",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "卫生系统统一招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/256.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0080",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "医疗单位自主招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/257.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0081",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "医卫院校（院系）招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/258.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0082",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "国有（政府）企业招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/260.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0083",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "中小创新型企业招聘",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/column/262.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0084",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "广东松山职业技术学院2027年高层次人才招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/449186.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0085",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "中国社会科学院大学哲学院黄威教授课题组2027年博士招录（文化哲学、文化理论与政策方向）",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/449181.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0086",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "中国科学院南京地质古生物研究所郄文昆课题组2026年非在编项目聘用人员（劳务派遣）招聘启事",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/448785.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0087",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "国防科技大学智能科学学院2026年招聘海内外学术新秀公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/436882.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0088",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "四川电影电视学院2026年招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/317253.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0089",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "沈阳城市学院2026年诚聘海内外优秀人才公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/381578.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0090",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "北京大学天然药物及仿生药物全国重点实验室2026年800兆核磁平台实验技术岗位招聘启事",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/448357.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0091",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "福耀科技大学教师招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/234529.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0092",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "合肥工业大学2026年学科博士后招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/447923.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0093",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 华中师范大学基础教育合作办学平台 2026年面向全国公开招聘高层次管理人员的公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/447262.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0094",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 淮北理工学院 2027年专任教师等招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/441981.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0095",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 阳光学院 2026年招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/company/detail/585.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0096",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 山东华宇工学院 2026年招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/company/detail/515.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0097",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 高技能！博士！有编！浙江工贸职业技术学院 2026年招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/431322.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0098",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 苏州工业职业技术学院 2026年面向社会长期招聘高层次人才公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/company/detail/943.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0099",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 苏州健雄职业技术学院 2026年长期公开招聘公告",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/company/detail/8564.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0100",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-28",
+      "time": "16:46",
+      "title": "热招 无锡科技职业学院 2026年公开招聘高层次人才公告（长期）",
+      "summary": "每日自动扫描在「高校人才网」栏目捕获（该栏目本轮共 38 条公告线索），公告发布日期 未标注。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/company/detail/9988.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "高校人才网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-11-28 16:46:04"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "38 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "N-nvzi-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-27",
+      "time": "",
+      "title": "湖南女子学院 2026 年第三批公开招聘（3 名）",
+      "summary": "2 个专任教师岗位共 3 人，博士研究生、38 周岁及以下，其中马克思主义学院岗位要求中共党员（含预备党员）。学校已组建「数智技术与女性发展」应用特色学科群与数字经济类专业集群，可作为后续批次计算机类岗位的关注线索。无笔试，学术评议 50% + 试讲 50%，两环节均设 70 分合格线。",
+      "why": "马克思主义哲学 / 法学 / 中共党史党建学；地质学 / 土木工程 / 园艺学 / 旅游管理（本批无计算机类岗位）",
+      "tip": "本批无计算机 / 信息管理岗位，但该校数字经济类专业集群值得加入每日扫描的关注名单。",
+      "know": "",
+      "source": "湖南省人力资源和社会保障厅（公告及岗位表附件）",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261127_34113442.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 97,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "正在报名",
+        "长沙",
+        "高校",
+        "博士",
+        "昨日发布"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "3 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "2 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试时间",
+          "value": "直接考核（学术评议 + 试讲）"
+        },
+        {
+          "label": "笔试科目",
+          "value": "无笔试；直接考核（学术评议 50% + 试讲 50%，…"
+        },
+        {
+          "label": "报名方式",
+          "value": "邮箱报名 rsc@hnwu.edu.cn，压缩包命名「…"
+        }
+      ],
+      "status": "open",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "nvzi-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-yuelu-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-25",
+      "time": "",
+      "title": "岳麓山工业创新中心 2026 年公开招聘（50 名）",
+      "summary": "3 个「教学科研岗 PI」共 50 人，全部为博士研究生、38 周岁及以下。01 岗（10 人）面向「人工智能+先进制造研究中心」，主要从事人工智能核心方向或「人工智能+」方向教学科研；02 岗（15 人）服务湖南「4×4」现代化产业体系；03 岗（25 人）限高校毕业生。无笔试，采取专家评议直接考核，合格线 70 分。",
+      "why": "0812 计算机科学与技术、0835 软件工程、0854 电子信息、0810 信息与通信工程、1405 智能科学与技术、0811 控制科学与工程",
+      "tip": "计算机类博士的重点机会：免笔试、不设开考比、50 个名额。需准备近五年代表性论文 / 项目 / 专利等业绩材料，学历学位证书须在 2026-12-31 前取得。",
+      "know": "",
+      "source": "湖南省人力资源和社会保障厅（公告及岗位表附件）",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111901.html",
+      "sourceType": "官方",
+      "sourceCount": 2,
+      "score": 99,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "正在报名",
+        "计算机类可报",
+        "长沙",
+        "事业单位",
+        "博士",
+        "人工智能"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "50 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "3 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试时间",
+          "value": "直接考核，时间另行通知"
+        },
+        {
+          "label": "笔试科目",
+          "value": "无笔试；直接考核（专家评议，百分制，合格线 70 分）"
+        },
+        {
+          "label": "报名方式",
+          "value": "邮箱报名 ycii@hnu.edu.cn，压缩包命名「…"
+        }
+      ],
+      "status": "open",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "yuelu-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-caijing-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-25",
+      "time": "",
+      "title": "湖南财政经济学院 2026 年第二批专任教师公开招聘（36 名）",
+      "summary": "9 个专任教师岗位共 36 人，均要求博士研究生、38 周岁及以下。与计算机类直接相关的有：专任教师 4（大数据与统计学院，1 人，计算机科学与技术 / 软件工程 / 电子信息）、专任教师 6（计算机与人工智能学院，2 人）；专任教师 1（经济学院、会计学院，17 人）专业目录亦含 0812 计算机科学与技术、0835 软件工程。无笔试，学术评议 50% + 试讲 50%，合格线 70 分。",
+      "why": "0812 计算机科学与技术、0835 软件工程、0854 电子信息；计算机与人工智能学院、大数据与统计学院、数字经济学院",
+      "tip": "试讲是关键环节，建议按「计算机专业核心课 + 课程设计 + 15 分钟教学演示」准备。中文论文需提供期刊封面、版权页及全文复印件。",
+      "know": "",
+      "source": "湖南省人力资源和社会保障厅（公告及岗位表附件）",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111896.html",
+      "sourceType": "官方",
+      "sourceCount": 2,
+      "score": 99,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "正在报名",
+        "计算机类可报",
+        "长沙",
+        "高校",
+        "博士",
+        "计算机"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "36 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "9 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试时间",
+          "value": "直接考核（学术评议 + 试讲）"
+        },
+        {
+          "label": "笔试科目",
+          "value": "无笔试；直接考核（学术评议 50% + 试讲 50%）"
+        },
+        {
+          "label": "报名方式",
+          "value": "现场报名：长沙市岳麓区湖南财政经济学院校本部办公楼 5…"
+        }
+      ],
+      "status": "open",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "caijing-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "T-ht-03",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-25",
+      "time": "",
+      "title": "2027 国考申论大作文预测：「小与大」/ 精细化管理",
+      "summary": "「致广大而尽精微」「强化精准思维」被多篇机构预测文列为 2027 国考申论核心论题，切入点为「十五五」规划中「推动城市治理智慧化精细化」；与基层治理、民生小事、微改造类材料高度兼容。",
+      "why": "高频要点：把群众身边小事办成暖心大事、以「小切口」激活基层治理「大效能」、微改造 / 小窗口 / 小村规、大处着眼、小处入手、精细化管理 → 高质量发展",
+      "tip": "准备一组可迁移的分论点与 6—8 个短案例（一网统管、政务一网通办、适老化改造、社区微更新），并练一篇 1000 字文章骨架。",
+      "know": "",
+      "source": "顶端新闻：2027 国考申论论题预测——小与大的关系",
+      "sourceUrl": "https://m.topnews.cn/news/1451D1ED47B84471",
+      "sourceType": "机构",
+      "sourceCount": 2,
+      "score": 90,
+      "heatLabel": "热议热度",
+      "tags": [
+        "申论预测",
+        "大作文",
+        "基层治理",
+        "申论",
+        "2027 国考（三类卷通用）"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "90 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "2 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "2027 国考（三类卷通用）"
+        },
+        {
+          "label": "关联年份",
+          "value": "2027 国考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-03"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-17",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-24",
+      "time": "",
+      "title": "考前一周节奏：做完一个模块立刻涂卡，回归错题本",
+      "summary": "2027 国考笔试就在 11 月 29 日，行测 120 分钟做 130 多题，平均每题不到 1 分钟，不可能「做完再涂卡」；考前一周回归错题与高频专题比啃新题更有效。",
+      "why": "高频要点：纸质准考证 + 身份证原件，电子证件无效、政治理论 + 常识 35 题约 15 分钟快过、资料分析 20 题约 25 分钟，判断推理 35 题约 30 分钟、留 8—10 分钟涂卡，分散到每个模块结束后、考前两三天只看错题本与高频专题",
+      "tip": "今晚把文具装进透明袋；最后两套模考固定答题顺序与取舍阈值（30 秒无思路即跳过）。",
+      "know": "",
+      "source": "上岸鸭：2027 国考考前注意事项与用时节奏",
+      "sourceUrl": "https://www.gwy.com/gjgwy/415365.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 72,
+      "heatLabel": "热议热度",
+      "tags": [
+        "考前",
+        "时间管理",
+        "明天笔试",
+        "应试策略",
+        "2027 国考（11-29）/ 2027 省考"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "72 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "2027 国考（11-29）/ 2027 省考"
+        },
+        {
+          "label": "关联年份",
+          "value": "2027 国考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-17"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-01",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-22",
+      "time": "",
+      "title": "政治理论独立成模块，2027 国考固定 20 题",
+      "summary": "2025 年国考改革后政治理论从常识判断中独立，2026、2027 连续沿用；三类试卷题目统一、题型稳定，是考前一周投入产出比最高的模块。2026 湖南省考真题同样把「政治理论」放在第一部分。",
+      "why": "高频要点：十五五规划开局部署、新质生产力、中国式现代化、共同富裕、中央一号文件与乡村全面振兴",
+      "tip": "按专题聚类而非流水式刷新闻；每天 15—30 分钟，用错题反推考点，建立「易错关键词本」，专门记被偷换、被颠倒的政策表述。",
+      "know": "",
+      "source": "上岸鸭公考：2027 国考 11 月 29 日笔试",
+      "sourceUrl": "https://www.gwy.com/gjgwy/415365.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 96,
+      "heatLabel": "热议热度",
+      "tags": [
+        "政治理论",
+        "必考",
+        "考前突击",
+        "行测",
+        "2027 国考 / 2027 省考"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "96 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "2027 国考 / 2027 省考"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 省考、2027 国考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-01"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "N-csu-lib-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-21",
+      "time": "",
+      "title": "中南大学图书馆 2026 年非事业编制工作人员招聘（2 名）",
+      "summary": "资源建设岗（1 人）接受本科为图书情报与档案管理类 / 计算机类，或研究生为图书情报、信息资源管理、计算机科学与技术；检索查新与专利服务岗（1 人）要求硕士及以上、理工医或图情档类。38 周岁以下，实行劳务派遣。",
+      "why": "图书情报与档案管理类、计算机类、信息资源管理、计算机科学与技术（信息管理类重点）",
+      "tip": "信息管理类考生 2 天内截止。资源建设岗日常含系统故障处理与数据统计分析，笔试可侧重计算机基础、办公软件、数据统计分析。",
+      "know": "",
+      "source": "中南大学人事处",
+      "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm",
+      "sourceType": "官方",
+      "sourceCount": 2,
+      "score": 98,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "即将截止",
+        "计算机类可报",
+        "长沙",
+        "信息管理类",
+        "图情档",
+        "即将截止"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "2 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "2 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "笔试时间",
+          "value": "笔试 + 面试，时间另行通知"
+        },
+        {
+          "label": "笔试科目",
+          "value": "笔试 + 面试（考核含笔试与面试，具体时间另行通知）"
+        },
+        {
+          "label": "报名方式",
+          "value": "2026-11-30 前将报名登记表、简历、学历学位证…"
+        }
+      ],
+      "status": "closing",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "csu-lib-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "T-ht-02",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-20",
+      "time": "",
+      "title": "「十五五」规划建议：算力网、6G、新型基础设施入题",
+      "summary": "2026 年 3 月 14 日湖南省考行测第 2 题直接考「十五五规划建议」表述（新型基础设施、全国一体化算力网、量子科技 / 生物制造 / 6G、法治经济信用经济、常住人口匹配的公共资源配置）。同一主题在 2027 国考大纲与考前预测中继续被列为首要专题。",
+      "why": "高频要点：适度超前建设新型基础设施、全国一体化算力网、量子科技 / 生物制造 / 第六代移动通信、市场化法治化国际化一流营商环境、健全与常住人口相匹配的公共资源配置机制",
+      "tip": "把「原文表述 → 常见偷换说法」做成对照表；计算机类考生尤其注意算力网、6G、数据基础设施相关表述，常识与申论都可能用到。",
+      "know": "",
+      "source": "星光公考：2026 湖南行测真题（考生回忆版）第 2 题",
+      "sourceUrl": "https://gwy.gkzhenti.cn/paper/1775360736858",
+      "sourceType": "真题",
+      "sourceCount": 3,
+      "score": 94,
+      "heatLabel": "热议热度",
+      "tags": [
+        "十五五",
+        "时政",
+        "已考真题",
+        "科技",
+        "行测 / 申论",
+        "2026 省考已考 / 2027 国考预测"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "94 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "2026 省考已考 / 2027 国考预测"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 省考、2027 国考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-02"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-04",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-18",
+      "time": "",
+      "title": "2027 国考申论六大素材板块与「下半年重磅会议」",
+      "summary": "考前 1 个月内机构预测高度收敛：高质量发展与新质生产力、扩大内需、民营经济、乡村振兴、基层治理、生态绿色、民生保障、文化自信、法治与安全。且 2027 国考申论为 180 分钟 5 题（小题 70 分、大作文 30 分），小题踩点准确度是保底关键。",
+      "why": "高频要点：科技自立自强 / 创新链产业链融合、县域商业体系与扩大内需、和美乡村与千万工程、一网统管、数字治理、基层减负、首违不罚 / 柔性执法 / 信用修复",
+      "tip": "按板块各积累 2 条金句 + 2 个案例；每周手写 2—3 道归纳概括 / 提出对策小题，对照采分点改。",
+      "know": "",
+      "source": "厦门华图：2027 国考申论热点素材 2026 下半年",
+      "sourceUrl": "https://xiamen.huatu.com/gkzwb/2022/zwsearch/search_el/zxinfo.php?aid=251334186",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 88,
+      "heatLabel": "热议热度",
+      "tags": [
+        "申论素材",
+        "热点",
+        "小题",
+        "申论",
+        "2027 国考 / 2027 省考"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "88 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "2027 国考 / 2027 省考"
+        },
+        {
+          "label": "关联年份",
+          "value": "2027 国考、2027 省考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-04"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-14",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-15",
+      "time": "",
+      "title": "选岗比刷題更关键：长沙岗位竞争可达 50:1、进面线 60—66 分",
+      "summary": "2026 湖南省考全省约 28:1，长沙岗位可达 50:1；「长沙 + 省直 + 不限专业 + 不限性别」被考生称为死亡组合。计算机类因专业限制较强，反而存在竞争洼地。",
+      "why": "高频要点：长沙进面线 60—66 分，省直偏高；地市 52—60 分、优先「限应届」「限专业」岗位，排除大量竞争者、专业对口可关注加试《财经 / 法律 / 计算机》的岗位、湘西、永州、邵阳等为分数洼地、重点核对备注栏：基层经历、服务期、户籍、资格证书",
+      "tip": "公告发布当天下载职位表，按「学历 / 专业 / 身份 / 政治面貌 / 地区」逐层筛选，列 3—5 个备选岗并打咨询电话确认模糊点。",
+      "know": "",
+      "source": "夜灯公考：2026 湖南省考备考全攻略（竞争比与进面线）",
+      "sourceUrl": "https://www.yedengedu.cn/geo/2026%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83%E8%A1%8C%E6%B5%8B%E7%94%B3%E8%AE%BA%E5%A4%87%E8%80%83%E5%85%A8%E6%94%BB%E7%95%A5%EF%BC%9A%E4%B8%AD%E9%83%A8%E5%B4%9B%E8%B5%B7%E6%88%98%E7%95%A5%E4%B8%8B%E7%9A%84%E5%A4%87%E8%80%83%E7%AD%96%E7%95%A5.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 76,
+      "heatLabel": "热议热度",
+      "tags": [
+        "选岗",
+        "竞争比",
+        "进面线",
+        "计算机类优势",
+        "选岗策略",
+        "湖南省考 / 长沙市事业单位"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "76 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南省考 / 长沙市事业单位"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 省考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-14"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-11",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-11-10",
+      "time": "",
+      "title": "计算机 / 信息管理类岗位的「专业知识储备」信号",
+      "summary": "从近 3 年岗位要求看，计算机类岗位不只在「专业目录」上设限，还在职责与加试中明确要求：信息科技风险监管、系统运维、数据治理、政务信息化、数据分析与图表、网络安全。这些正是备考容易忽略的「必备知识储备」。",
+      "why": "高频要点：计算机基础、操作系统、办公软件应用、数据库与数据统计分析、图表呈现、网络安全与数据安全、信息科技风险监管、数字政府：政务一网通办、跨省通办、一窗通办、数据赋能基层、信息化项目建设与系统运维常识",
+      "tip": "在复习行测 / 职测之外，用 1 周补一遍「计算机公共基础 + 政务数字化政策表述」，并针对目标岗位读 1 份官方职责说明。",
+      "know": "",
+      "source": "易考吧：长沙市 2026 事业单位（公基/综合知识）核心考点含计算机知识",
+      "sourceUrl": "https://www.etest8.com/zcps/everyday/14075614.html",
+      "sourceType": "机构",
+      "sourceCount": 4,
+      "score": 80,
+      "heatLabel": "热议热度",
+      "tags": [
+        "计算机类",
+        "岗位要求",
+        "专业加试",
+        "必备知识储备",
+        "专业知识",
+        "湖南事业单位 / 编外岗 / 国考科技岗"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "80 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "4 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南事业单位 / 编外岗 / 国考科技岗"
+        },
+        {
+          "label": "关联年份",
+          "value": "2024—2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-11"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "N-meteo-2027",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-10",
+      "time": "",
+      "title": "湖南省气象部门事业单位 2027 年度公开招聘应届毕业生公告（2701 号）",
+      "summary": "湖南省气象数据中心（省气象探测中心、省气象档案馆）数据管理岗 1 人，硕士研究生、应届生、不超过 38 周岁，需求专业为人工智能，事业编制。2027 届须于 2027-12-31 前取得学历学位证并报到。",
+      "why": "人工智能（数据管理岗）；按《气象部门人员招聘专业目录（2027 版）》认定",
+      "tip": "已截止但值得归档：气象、统计、档案类省直单位常设「数据管理 / 信息化」岗，专业口径以人工智能、计算机科学与技术为主，可设为下一年度重点监控对象。",
+      "know": "",
+      "source": "湖南省气象部门 2027 年度公开招聘公告（高校人才网职位页）",
+      "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2390617.html",
+      "sourceType": "官方公告转录",
+      "sourceCount": 1,
+      "score": 73,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "已截止",
+        "计算机类可报",
+        "长沙",
+        "事业编",
+        "人工智能",
+        "应届"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "1 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "1 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-11-16"
+        },
+        {
+          "label": "笔试时间",
+          "value": "详见公告"
+        },
+        {
+          "label": "笔试科目",
+          "value": "按气象部门统一招聘考试执行"
+        },
+        {
+          "label": "报名方式",
+          "value": "网上系统报名（已截止 2026-11-16）"
+        }
+      ],
+      "status": "closed",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "meteo-2027"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-hmlc-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-03",
+      "time": "",
+      "title": "湖南现代物流职业技术学院 2026 年公开招聘（13 名）",
+      "summary": "10 个专技岗位共 13 人，学历要求硕士研究生及以上（部分岗位博士）。A 类岗位邮箱报名至 2026-12-31、随到随招；B 类岗位网上报名已于 11-06 结束。物流工程技术专任教师岗明确接受计算机科学与技术、网络空间安全等专业，40 周岁及以下。",
+      "why": "计算机科学与技术、软件工程、网络空间安全、人工智能、信息与通信工程、控制科学与工程、集成电路科学与工程",
+      "tip": "A 类岗位需提交省级及以上获奖、项目、荣誉等业绩成果；出国留学人员须另交毕业论文与成绩单原件及中文翻译件。",
+      "know": "",
+      "source": "湖南现代物流职业技术学院官网 / 湖南省人社厅",
+      "sourceUrl": "https://www.hmlc.edu.cn/info/1020/20241.htm",
+      "sourceType": "官方",
+      "sourceCount": 3,
+      "score": 99,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "正在报名",
+        "计算机类可报",
+        "长沙",
+        "高职",
+        "硕士起",
+        "计算机"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "13 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "10 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-12-31"
+        },
+        {
+          "label": "笔试时间",
+          "value": "A 类直接考核；B 类岗位已结束"
+        },
+        {
+          "label": "笔试科目",
+          "value": "A 类：直接考核（试讲 / 学术评议），无笔试；B 类…"
+        },
+        {
+          "label": "报名方式",
+          "value": "A 类邮箱报名 26165521@qq.com，压缩包…"
+        }
+      ],
+      "status": "open",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "hmlc-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-hn-art-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-03",
+      "time": "",
+      "title": "湖南工艺美术职业大学 2026 年公开招聘（11 名）",
+      "summary": "省人社厅与学校官网同步发布，网上报名 11 月 2 日 0:00 至 11 月 10 日 24:00。公告对党员证明、专业研究方向认定、同意报考证明等报名材料要求写得较完整，可作为事业单位报名材料清单的参考模板。",
+      "why": "专技岗 10 个；以公告附件岗位表为准",
+      "tip": "建议照此公告整理一套常备报名材料扫描件（身份证、学历学位、报名表手写签名、党员证明、同意报考证明）。",
+      "know": "",
+      "source": "湖南省人民政府门户网站 / 湖南省人社厅",
+      "sourceUrl": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/t20261103_34093834.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 70,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "已截止",
+        "事业单位",
+        "报名材料",
+        "已截止"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "11 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "10 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-11-10"
+        },
+        {
+          "label": "笔试时间",
+          "value": "详见准考证"
+        },
+        {
+          "label": "笔试科目",
+          "value": "按岗位表执行"
+        },
+        {
+          "label": "报名方式",
+          "value": "学校人事招聘系统网上报名（已结束）"
+        }
+      ],
+      "status": "closed",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "hn-art-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-xzgjj-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-11-02",
+      "time": "",
+      "title": "2026 年湖南省直住房资金管理中心编外工作人员招聘（含计算机岗）",
+      "summary": "招聘计算机岗、法律岗各 1 人，采取笔试加面试方式。计算机岗职责为协助开展公积金业务系统运维、计算机软硬件维护、相关信息化项目建设等。公告在湖南省直住房资金中心网站（www.xzgjj.cn）发布，各环节信息不另行通知。",
+      "why": "计算机岗位 1 人（公积金业务系统运维、软硬件维护、信息化项目建设）",
+      "tip": "编外 / 派遣岗常被忽略但竞争相对小，且专业高度对口。建议把 www.xzgjj.cn 加入每日扫描名单。",
+      "know": "",
+      "source": "长沙本地宝（转载公告全文）/ 湖南省直住房资金中心",
+      "sourceUrl": "https://m.cs.bendibao.com/job/gongkao/exam163770.html",
+      "sourceType": "官方公告转录",
+      "sourceCount": 1,
+      "score": 73,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "已截止",
+        "计算机类可报",
+        "长沙",
+        "计算机岗",
+        "编外",
+        "已截止"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "2 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "2 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-11-06"
+        },
+        {
+          "label": "笔试时间",
+          "value": "笔试 + 面试"
+        },
+        {
+          "label": "笔试科目",
+          "value": "笔试 + 面试（具体内容以公告附件为准）"
+        },
+        {
+          "label": "报名方式",
+          "value": "网上报名（已截止 2026-11-06 17:00）"
+        }
+      ],
+      "status": "closed",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "xzgjj-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-gk-2027",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-10-13",
+      "time": "",
+      "title": "中央机关及其直属机构 2027 年度考试录用公务员（湖南地区）",
+      "summary": "湖南地区共 584 个职位、招录 1174 人，覆盖 14 个市州。国家税务总局湖南省税务局为招录大户（约 1000 人）；人民银行湖南省分行、长沙海关、国家金融监督管理总局湖南监管局、国家统计局湖南调查总队等设置计算机 / 电子信息类岗位。行政执法类占 88.8%，本科及以上可报 91.8%。",
+      "why": "计算机类、电子信息类、财政学类、法学类；科技部门 / 金融科技岗明确要求计算机类",
+      "tip": "明天笔试。计算机类考生重点复盘「政治理论 20 题 + 资料分析速算」，行政执法卷注意应用文格式；考前只回看错题本与高频专题。",
+      "know": "",
+      "source": "国家公务员局 2027 年度考录专题 / 湖南日报·新湖南（娄底市人民政府转载）",
+      "sourceUrl": "https://www.hnloudi.gov.cn/loudi/jdhy/hygq/202610/999870dbff894aa5bad5ddea7842c9f9.shtml",
+      "sourceType": "官方",
+      "sourceCount": 3,
+      "score": 99,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "即将笔试",
+        "计算机类可报",
+        "国考",
+        "计算机类",
+        "应届倾斜",
+        "即将笔试"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "1174 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "584 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-10-24"
+        },
+        {
+          "label": "笔试时间",
+          "value": "2026-11-29"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测（政治理论独立 20 题）、申论（副省级 / 市地…"
+        },
+        {
+          "label": "报名方式",
+          "value": "报名已结束（专题网站）；准考证打印 11-23 至 1…"
+        }
+      ],
+      "status": "exam-soon",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "gk-2027"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-cs-sydw-2026-1",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-07-17",
+      "time": "",
+      "title": "2026 年长沙市直事业单位第一批公开招聘（选调）工作人员（70 名）",
+      "summary": "面向社会公开招聘（选调）70 名事业单位工作人员，报名通过长沙市人事考试服务网，8 月 15 日笔试。公告附件含岗位一览表、报考指南、《事业单位公开招聘分类考试公共科目笔试考试大纲（2026 年版）》与学科专业目录汇编。",
+      "why": "《学科专业目录汇编》口径；A14、A15、A29—A34 岗位须先参加专业测评（合格线 80 分）",
+      "tip": "作为 2027 年长沙市直批次的预判样本：注意「先专业测评、后缴费确认」这一特殊流程，以及附件 6 考试大纲与附件 7 学科专业目录。",
+      "know": "",
+      "source": "长沙市人力资源和社会保障局",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/t20260717_12495848.html",
+      "sourceType": "官方",
+      "sourceCount": 2,
+      "score": 69,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "历史归档",
+        "计算机类可报",
+        "长沙市直",
+        "历史样本",
+        "岗位表",
+        "专业测评"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "70 人"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-07-27"
+        },
+        {
+          "label": "笔试时间",
+          "value": "2026-08-15"
+        },
+        {
+          "label": "笔试科目",
+          "value": "按岗位类别参加分类考试（职测 + 综应），部分岗位先专…"
+        },
+        {
+          "label": "报名方式",
+          "value": "长沙市人事考试服务网 https://csks.cs1…"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "cs-sydw-2026-1"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-cs-edu-2026-3",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-06-15",
+      "time": "",
+      "title": "2026 年长沙市教育局所属事业单位第三轮公开招聘教职工（164 名）",
+      "summary": "34 个所属事业单位招聘 164 名教职工，聘用人员列入事业单位编制。公告对年龄、应届生取证时间、工作经历计算、专业认定规则作出详细说明，是研究长沙市事业单位报考资格条件的典型样本。",
+      "why": "专任教师、校医、财务类；岗位专业以《学科专业目录汇编》为准",
+      "tip": "用于理解长沙事业单位「专业目录认定」「工作经历按每学期 6 个月计算」等细则，避免 2027 年报名时因材料不符被退回。",
+      "know": "",
+      "source": "长沙市人力资源和社会保障局",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/t20260615_12407879.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 66,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "历史归档",
+        "长沙",
+        "教师",
+        "历史样本",
+        "资格条件"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "164 人"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-07"
+        },
+        {
+          "label": "笔试时间",
+          "value": "详见公告"
+        },
+        {
+          "label": "笔试科目",
+          "value": "按岗位表执行（教师类 / 校医 / 财务）"
+        },
+        {
+          "label": "报名方式",
+          "value": "详见公告（长沙市人事考试服务网）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "cs-edu-2026-3"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "T-ht-15",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-05-13",
+      "time": "",
+      "title": "事业单位单招常考《公共基础知识》：法律 / 政治 / 公文 / 湖南省情",
+      "summary": "湖南事业单位以散考为主，大量地市 / 单位单招不参加联考，笔试为《公共基础知识》《写作》《专业知识》等。计算机类考生若只按联考复习会方向错配。",
+      "why": "高频要点：法律：宪法、民法典、行政法、新修行政复议法、政治：马哲三大规律、党史、新时代中国特色社会主义、公文：通知 / 报告 / 请示 / 函的格式与修改、湖南省情、湖湘文化、洞庭湖生态保护、计算机知识：基础、操作系统、办公软件（单招常单独设模块）",
+      "tip": "报名前先读公告确认是「联考分类」还是「单招公基」；单招另建一套法律 + 公文速记表。",
+      "know": "",
+      "source": "易考吧：长沙市 2026 事业单位（公基/综合知识）题型与核心考点",
+      "sourceUrl": "https://www.etest8.com/zcps/everyday/14075614.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 74,
+      "heatLabel": "热议热度",
+      "tags": [
+        "公基",
+        "单招",
+        "公文",
+        "方向别错",
+        "公基",
+        "长沙市 / 湖南各地市单招"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "74 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "长沙市 / 湖南各地市单招"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-15"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "N-cs-health-2026",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-04-16",
+      "time": "",
+      "title": "2026 年长沙市卫生健康委员会直属事业单位公开招聘工作人员",
+      "summary": "公告明确「专业要求为一级学科的，该一级学科所包含的二级学科均符合要求；为二级学科的仅该专业符合」，并说明长沙市第四医院编制备案制改革试点。相关信息在市人社局、市卫健委官网及「长沙卫健」公众号发布。",
+      "why": "专业要求按一级 / 二级学科区分；编制备案制试点",
+      "tip": "「一级学科 vs 二级学科」的专业认定规则，是计算机类考生核对岗位表时最容易踩坑的地方。",
+      "know": "",
+      "source": "长沙市人民政府门户网站",
+      "sourceUrl": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/t20260416_12361310.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 64,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "历史归档",
+        "长沙",
+        "卫健",
+        "历史样本",
+        "专业目录"
+      ],
+      "kpis": [
+        {
+          "label": "报名截止",
+          "value": "2026-04-26"
+        },
+        {
+          "label": "笔试时间",
+          "value": "详见公告"
+        },
+        {
+          "label": "笔试科目",
+          "value": "按岗位表执行"
+        },
+        {
+          "label": "报名方式",
+          "value": "长沙市人事考试服务网站（已结束）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "cs-health-2026"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "T-ht-05",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-03-14",
+      "time": "",
+      "title": "湖南省考申论三卷主题分化：县乡 / 省市 / 行政执法",
+      "summary": "2026 湖南省考申论三卷主题清晰分化且题型稳定（均为 4 题含文章写作），2027 省考大概率延续：县乡卷偏基层实操，省市卷偏宏观战略，行政执法卷偏法治场景。这直接决定素材积累方向。",
+      "why": "高频要点：县乡卷 2026：竹产业国际合作、乡村新职业、传统产业转型升级、基层振兴提质、省市卷 2026：人才队伍建设、企业发展核心要素、社区微旅游、轨道交通区域联通、行政执法卷 2026：优化营商环境、执法工作理念、外来物种入侵防控、产业良性竞争、题型：概括 + 分析 / 对策 + 贯彻 + 文章",
+      "tip": "按自己目标卷种建三套独立素材库；县乡卷练「村级方案 / 动员会讲话稿」，行政执法卷练「致市民公开信 / 执法案例评析」，避免格式降档。",
+      "know": "",
+      "source": "中公教育：2026 湖南公务员考试申论试题综合解读",
+      "sourceUrl": "https://www.offcn.com/shenlunpd/2026/0314/85476.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 87,
+      "heatLabel": "热议热度",
+      "tags": [
+        "湖南卷种",
+        "申论",
+        "真题",
+        "申论",
+        "湖南省考（2026 真题）"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "87 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南省考（2026 真题）"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 省考、2027 省考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-05"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-16",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-03-14",
+      "time": "",
+      "title": "公文与应用文：广播稿、公开信、村级方案、免罚清单贯彻",
+      "summary": "近 3 年湖南真题中，应用文 / 贯彻题稳定占 20—25 分，且文种每年轮换（广播稿、公开信、讲话稿、方案），格式与身份感是主要失分点。",
+      "why": "高频要点：2025 执法卷：乡广播站广播稿（不超过 500 字）、2025 县乡卷：以「激活乡村内生动力」为主题的议论文、2026 三卷均含「贯彻」题、格式漏写标题 / 称谓 / 落款 / 救济途径会降档、语言需贴合身份（对村民 / 对市民 / 对上级）",
+      "tip": "整理 8 类文种模板（标题、称谓、正文、落款、日期），每周手写 1 篇并对照格式清单自检。",
+      "know": "",
+      "source": "星光公考：2025 湖南申论（行政执法卷）真题（广播稿 / 古树名木大作文）",
+      "sourceUrl": "https://upload.xingguanggongkao.com/admin/20251015/68ef5acf99e89.pdf",
+      "sourceType": "真题",
+      "sourceCount": 3,
+      "score": 73,
+      "heatLabel": "热议热度",
+      "tags": [
+        "应用文",
+        "真题",
+        "格式",
+        "申论",
+        "申论 / 综应",
+        "国考 / 省考 / 事业单位 A 类"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "73 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "国考 / 省考 / 事业单位 A 类"
+        },
+        {
+          "label": "关联年份",
+          "value": "2024—2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-16"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-08",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-20",
+      "time": "",
+      "title": "资料分析四大必考公式：两期比重差 / 平均数增长率 / 间隔增长率 / 混合增速",
+      "summary": "三类考试共用同一套统计考点，且湖南材料常取材本省经济数据；上岸经验帖把「熟记百化分、截位直除、严格限时」列为拉高正确率的关键。",
+      "why": "高频要点：两期比重差（比较增长率即可判断，无需复杂计算）、平均数增长率、间隔增长率 / 混合增速、累计增速 ≠ 当月增速、单位陷阱：亿吨 vs 万吨",
+      "tip": "每天 2—3 套真题限时练，先读问题再读材料；综合题优先看 C、D 选项用排除法。",
+      "know": "",
+      "source": "易考吧：2026 湖南省考资料分析必考公式与速算",
+      "sourceUrl": "https://www.etest8.com/gjzc/fugao/14139655.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 84,
+      "heatLabel": "热议热度",
+      "tags": [
+        "资料分析",
+        "速算",
+        "高性价比",
+        "行测 / 职测",
+        "国考 / 省考 / 事业单位联考"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "84 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "国考 / 省考 / 事业单位联考"
+        },
+        {
+          "label": "关联年份",
+          "value": "2024—2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-08"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-12",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-20",
+      "time": "",
+      "title": "行政执法卷：首违不罚、柔性执法、信用修复与格式雷区",
+      "summary": "2027 国考湖南地区行政执法类岗位占 88.8%；湖南省考也单设行政执法卷。该卷种材料与文种高度固定，格式错误会直接降档。",
+      "why": "高频要点：法治政府、首违不罚清单、柔性执法、信用修复、执法案例归纳 / 执法瑕疵评析 / 免罚清单贯彻、致市民公开信、行政处罚决定书等文种、把「决定书」写成「通知」、漏写救济途径是常见雷区、2026 湖南执法卷还考了外来物种入侵防控、产业良性竞争",
+      "tip": "背熟 5 类应用文格式模板；对策题必须写清「谁来做、钱从哪来、何时完成」，避免空喊加强宣传。",
+      "know": "",
+      "source": "易考吧：2026 湖南省考行政执法卷热点与格式雷区",
+      "sourceUrl": "https://www.etest8.com/gjzc/fugao/14139655.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 79,
+      "heatLabel": "热议热度",
+      "tags": [
+        "行政执法卷",
+        "应用文",
+        "法治",
+        "申论",
+        "国考行政执法卷 / 湖南省考行政执法卷"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "79 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "国考行政执法卷 / 湖南省考行政执法卷"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 省考、2027 国考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-12"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-10",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-10",
+      "time": "",
+      "title": "事业单位联考 A/B/C 类差异：C 类考科技文献阅读与科技实务",
+      "summary": "官方 2026 版大纲明确 A—E 五类分卷；计算机 / 信息类专技岗通常落 C 类（部分为 A/B 类），综应题型与公务员申论差别很大，用错复习材料会大幅失分。",
+      "why": "高频要点：职测 90 分钟 150 分 / 综应 120 分钟 150 分，两科连考不休息、C 类：科技文献阅读、论证评价、科技实务（数据处理 + 图表绘制）、材料作文、C 类常识偏向大国重器、前沿科技成就、A 类：案例分析 + 公文写作；B 类：概念分析 / 校阅改错 / 论证评价、部分专技岗加试专业笔试或实操，成绩占面试总成绩 50%",
+      "tip": "先确认岗位表标注的考试类别；C 类专门练「读文献 → 提炼研究方法 → 找技术瓶颈」与数据图表题。",
+      "know": "",
+      "source": "湖南省人民政府：《事业单位公开招聘分类考试公共科目笔试考试大纲（2026 年版）》",
+      "sourceUrl": "https://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202602/33915310/files/a5e9234936d84118a4acc13ed067dfd6.pdf",
+      "sourceType": "官方",
+      "sourceCount": 3,
+      "score": 81,
+      "heatLabel": "热议热度",
+      "tags": [
+        "事业单位",
+        "C 类",
+        "官方大纲",
+        "计算机岗",
+        "综应 / 职测",
+        "湖南事业单位分类考试"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "81 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南事业单位分类考试"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 大纲"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-10"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-06",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-04",
+      "time": "",
+      "title": "湖南省情高频词：三高四新、4×4 产业体系、长株潭、岳麓山实验室",
+      "summary": "湖南省考与湖南事业单位的常识、言语、申论材料反复出现本土政策与省情；2026 年职位表中「电子信息和计算机类」岗位大量集中在数据局、政务服务中心、网信等与数字政府相关的单位。",
+      "why": "高频要点：「三高四新」美好蓝图、湖南「4×4」现代化产业体系、长株潭都市圈 / 湘江新区科创走廊、岳麓山实验室与种业创新、洞庭湖生态保护、湖湘文化与红色资源",
+      "tip": "精读《湖南日报》评论与「湖南发布」；把省情关键词做成 1 页速记卡，常识 5 分钟拿分，申论用作本土论据。",
+      "know": "",
+      "source": "华图：2026 湖南省考题型分布（省市卷高频主题）",
+      "sourceUrl": "https://m.huatu.com/2026/0204/2849563.html",
+      "sourceType": "机构",
+      "sourceCount": 4,
+      "score": 86,
+      "heatLabel": "热议热度",
+      "tags": [
+        "湖南省情",
+        "常识",
+        "本土热点",
+        "常识 / 申论",
+        "湖南省考 / 湖南事业单位"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "86 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "4 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南省考 / 湖南事业单位"
+        },
+        {
+          "label": "关联年份",
+          "value": "2024—2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-06"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-07",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-04",
+      "time": "",
+      "title": "2026 湖南省考行测题型分布：120 题 / 120 分钟",
+      "summary": "题量结构决定时间分配。湖南省考 2026 版为政治理论 10 + 常识 10 + 言语 40 + 数量 10 + 判断 35 + 资料 15，言语与判断合计占比最高，资料分析提分性价比最高。",
+      "why": "高频要点：言语 40（选词 20 / 片段 14 / 语句 6）、判断推理 35（图形 5 / 定义 10 / 类比 10 / 逻辑 10）、资料分析 15（3 篇 × 5 题）、数量关系 10（仅数学运算，不考数字推理）、政治理论 10 + 常识 10",
+      "tip": "按「做完一个模块立刻涂卡」固定节奏；资料分析目标正确率 ≥ 80%，数量关系只做基础题型、难题果断取舍。",
+      "know": "",
+      "source": "华图：2026 年湖南省考题型分布、题量与分值",
+      "sourceUrl": "https://m.huatu.com/2026/0204/2849563.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 85,
+      "heatLabel": "热议热度",
+      "tags": [
+        "题型分布",
+        "时间分配",
+        "行测",
+        "行测",
+        "湖南省考 / 国考"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "85 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南省考 / 国考"
+        },
+        {
+          "label": "关联年份",
+          "value": "2026 省考"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-07"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-09",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-04",
+      "time": "",
+      "title": "判断推理：加强削弱约占逻辑判断一半，图形主攻位置 / 数量 / 对称",
+      "summary": "湖南判断推理套路稳定；定义判断常出现「党政机关公文」混排，类比推理偏好政策术语（放管服），逻辑判断以加强削弱为主。",
+      "why": "高频要点：图形推理：位置变化、数量对称、空间折纸盒、逻辑判断：加强削弱、翻译推理、朴素逻辑、定义判断：先划关键词再对顺序、类比推理：政策术语 / 逻辑关系",
+      "tip": "整理错题本，标注「踩坑的思维漏洞」而非只记答案；每周复盘一次，不钻偏难怪题。",
+      "know": "",
+      "source": "华图：2026 湖南省考判断推理考点",
+      "sourceUrl": "https://m.huatu.com/2026/0204/2849563.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 82,
+      "heatLabel": "热议热度",
+      "tags": [
+        "判断推理",
+        "逻辑",
+        "错题复盘",
+        "行测 / 职测",
+        "湖南省考 / 事业单位联考"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "82 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南省考 / 事业单位联考"
+        },
+        {
+          "label": "关联年份",
+          "value": "2024—2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-09"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "T-ht-13",
+      "type": "topic",
+      "typeLabel": "热议考点",
+      "date": "2026-02-04",
+      "time": "",
+      "title": "言语理解：政策语境逻辑填空 + 湖湘文化文段",
+      "summary": "湖南言语题常融入「三高四新」「长株潭一体化」「湘商回归」等本土表述，逻辑填空偏好政策语境下的近义实词辨析，片段阅读「中心理解」几乎必考。",
+      "why": "高频要点：「彰显 / 体现 / 折射」等政策语境辨析、片段阅读中心理解（每年约 9 题）、语句排序「代词 + 时间词」捆绑、看见「因此」别秒选，留意「可能」等程度词、《人民日报》《湖南日报》评论做挖空训练",
+      "tip": "每天 2 篇评论做 90 秒限时挖空；高频成语与实词辨析整理成册反复记。",
+      "know": "",
+      "source": "易考吧：2026 湖南省考言语高频考点与易错点",
+      "sourceUrl": "https://m.etest8.com/gwyuan/hunan/jcrmjc/14139741.html",
+      "sourceType": "机构",
+      "sourceCount": 3,
+      "score": 77,
+      "heatLabel": "热议热度",
+      "tags": [
+        "言语理解",
+        "政策语境",
+        "湖湘文化",
+        "行测 / 职测",
+        "湖南省考 / 湖南事业单位"
+      ],
+      "kpis": [
+        {
+          "label": "热度",
+          "value": "77 / 100"
+        },
+        {
+          "label": "聚合信源",
+          "value": "3 个"
+        },
+        {
+          "label": "适用考试",
+          "value": "湖南省考 / 湖南事业单位"
+        },
+        {
+          "label": "关联年份",
+          "value": "2024—2026"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "topic",
+        "id": "ht-13"
+      },
+      "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "P-GWY26-湖南省津市监狱-027",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "湖南省津市监狱 · 监狱民警（计算机类 · 同批 3 岗）",
+      "summary": "招录 1 人。专业要求：计算机科学与技术，保密技术，密码科学与技术， 通信工程，数字媒体技术，网络工程；学历学位：大学本科 / 不限；年龄：30周岁；笔试科目：行测、申论（行政执法卷）。 该单位本批另有 2 个同类岗位（监狱民警51、监狱民警52），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：无；身份要求：不限；基层经历：不限；服务年限：不限；开考比例：3:1；咨询：0736-4298010 / 0731-84592766",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "省直",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "3 个"
+        },
+        {
+          "label": "专业",
+          "value": "计算机科学与技术，保密技术，密码科学与技术， 通信工程，数字媒体技术，网络工程"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 不限"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（行政执法卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-湖南省津市监狱-027"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-湖南省无线电监测-002",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "湖南省无线电监测站 · 无线电监测（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：电子科学与技术，电磁场与微波技术，信息与通信工程，通信与信息系统，信号与信息处理，通信系统与信息安全，新一代电子信息技术（含量子技术等）硕士，通信工程（含宽带网络、移动通信等）硕士；学历学位：研究生 / 硕士；年龄：38周岁；笔试科目：行测、申论（省市卷）。 该单位本批另有 1 个同类岗位（无线电监测2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：需经常背负监测设备在户外开展干扰排查和安全保障，夜间、山顶、楼顶工作场景较多；身份要求：不限；基层经历：2年以上；服务年限：5年；开考比例：5:1；咨询：073184587006 / 073184587018",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "省直",
+        "研究生",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "电子科学与技术，电磁场与微波技术，信息与通信工程，通信与信息系统，信号与信息处理，…"
+        },
+        {
+          "label": "学历学位",
+          "value": "研究生 / 硕士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（省市卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-湖南省无线电监测-002"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-湖南省潭州监狱-040",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "湖南省潭州监狱 · 监狱民警（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：电子信息和计算机类；学历学位：大学本科 / 学士；年龄：30周岁；笔试科目：行测、申论（行政执法卷）。 该单位本批另有 1 个同类岗位（监狱民警155），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：无；身份要求：应届高校毕业生；基层经历：不限；服务年限：不限；开考比例：5:1；咨询：0731-81824232 / 0731-84592766",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "省直",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "电子信息和计算机类"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（行政执法卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-湖南省潭州监狱-040"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-长沙市审计局-046",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "长沙市审计局 · 审计（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：理论经济学，应用经济学，财政学，产业经济学，数量经济学，资产评估硕士，数字经济硕士，金融学，金融工程，投资学，金融计量与金融工程，金融硕士，会计学，金融科技与创新管理，会计硕士，审计硕士；学历学位：研究生 / 硕士；年龄：38周岁；笔试科目：行测、申论（省市卷）、财经专业知识。 该单位本批另有 1 个同类岗位（审计2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：无；身份要求：不限；基层经历：2年以上；服务年限：不限；开考比例：5:1；咨询：0731-88665608",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "研究生",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "理论经济学，应用经济学，财政学，产业经济学，数量经济学，资产评估硕士，数字经济硕士…"
+        },
+        {
+          "label": "学历学位",
+          "value": "研究生 / 硕士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（省市卷）、财经专业知识"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-长沙市审计局-046"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-长沙市城镇集体工-049",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "长沙市城镇集体工业联社 · 业务综合（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：财政、经济、贸易类，会计学，财务管理，审计学，内部审计，大数据与会计；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（省市卷）、财经专业知识。 该单位本批另有 1 个同类岗位（业务综合2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：无；身份要求：不限；基层经历：不限；服务年限：不限；开考比例：5:1；咨询：0731-85480982",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "财政、经济、贸易类，会计学，财务管理，审计学，内部审计，大数据与会计"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（省市卷）、财经专业知识"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-长沙市城镇集体工-049"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-长沙市芙蓉区区直-057",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "长沙市芙蓉区区直单位 · 项目管理（计算机类 · 同批 2 岗）",
+      "summary": "招录 4 人。专业要求：管理科学与工程类，力学类，机械类，电气工程类，电子信息和计算机类，土建类，水利工程类，食品科学与生物类，农学大类，药学类；学历学位：研究生 / 硕士；年龄：38周岁；笔试科目：行测、申论（县乡卷）。 该单位本批另有 1 个同类岗位（项目管理2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：区发展和改革局、区民政局、区住房和城乡建设局、区农业农村局、区数据局、区城市人居环境局各1名，区市场监督管理局2名；身份要求：不限；基层经历：不限；服务年限：5年；开考比例：5:1；咨询：0731-84683486",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "研究生",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "4 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "管理科学与工程类，力学类，机械类，电气工程类，电子信息和计算机类，土建类，水利工程…"
+        },
+        {
+          "label": "学历学位",
+          "value": "研究生 / 硕士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-长沙市芙蓉区区直-057"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-长沙市天心区所属-059",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "长沙市天心区所属参照公务员法管理单位 · 党务专干（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：信息与计算科学，统计学，应用统计学，电子信息科学与技术，人工智能，计算机科学与技术，电子与计算机工程，数据科学与大数据技术，大数据工程技术，新媒体技术，区块链工程，物联网工程技术，云计算技术；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）。 该单位本批另有 1 个同类岗位（党务专干2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：中共党员（含预备党员）；中共长沙市天心区委基层党建工作领导小组办公室、长沙市天心区社会救助事务中心各1名；身份要求：应届高校毕业生；基层经历：不限；服务年限：不限；开考比例：5:1；咨询：0731-85898457",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "信息与计算科学，统计学，应用统计学，电子信息科学与技术，人工智能，计算机科学与技术…"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-长沙市天心区所属-059"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-长沙市天心区所属-061",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "长沙市天心区所属参照公务员法管理单位 · 综合管理（计算机类 · 同批 2 岗）",
+      "summary": "招录 2 人。专业要求：信息与计算科学，统计学，应用统计学，电子信息科学与技术，人工智能，计算机科学与技术，电子与计算机工程，数据科学与大数据技术，大数据工程技术，新媒体技术，区块链工程，物联网工程技术，云计算技术；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）。 该单位本批另有 1 个同类岗位（综合管理2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：区社会保险服务中心、区政务服务中心各2名；身份要求：应届高校毕业生；基层经历：不限；服务年限：不限；开考比例：5:1；咨询：0731-85898457",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "2 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "信息与计算科学，统计学，应用统计学，电子信息科学与技术，人工智能，计算机科学与技术…"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-长沙市天心区所属-061"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-中共长沙市开福区-063",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "中共长沙市开福区纪律检查委员会、长沙市开福区监察委员会 · 执纪执法（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：会计学，大数据与会计，法学，纪检监察，法律，侦查学，经济犯罪侦查，技术侦查学；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）。 该单位本批另有 1 个同类岗位（执纪执法2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：中共党员（含预备党员）；负责一线监督执纪执法工作，需常驻办案点，有出差外调任务；身份要求：应届高校毕业生；基层经历：不限；服务年限：5年；开考比例：5:1；咨询：0731-84558306 / 0731-84558362",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "会计学，大数据与会计，法学，纪检监察，法律，侦查学，经济犯罪侦查，技术侦查学"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-中共长沙市开福区-063"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-长沙市望城区所属-070",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "长沙市望城区所属参照公务员法管理单位 · 财政管理（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：经济学，财政学，金融学，会计学，财务管理，大数据与会计；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）、财经专业知识。 该单位本批另有 1 个同类岗位（财政管理2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：区国库集中支付核算中心、区财政事务中心各1名；身份要求：应届高校毕业生；基层经历：不限；服务年限：5年；开考比例：5:1；咨询：0731-88367052",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "经济学，财政学，金融学，会计学，财务管理，大数据与会计"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）、财经专业知识"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-长沙市望城区所属-070"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-宁乡市市直机关-092",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "宁乡市市直机关 · 计算机管理（计算机类 · 同批 2 岗）",
+      "summary": "招录 1 人。专业要求：电子科学与技术，信号与信息处理，先进制造，计算机科学与技术，计算机系统结构，计算机软件与理论，计算机应用技术，软件工程，软件工程理论与方法，电子信息硕士，新一代电子信息技术（含量子技术等）硕士，计算机技术硕士，软件工程硕士，人工智能硕士，大数据技术与工程硕士，网络与信息安全硕士；学历学位：研究生 / 硕士；年龄：38周岁；笔试科目：行测、申论（县乡卷）。 该单位本批另有 1 个同类岗位（计算机管理2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：市人社局、市财政局各1名；身份要求：不限；基层经历：不限；服务年限：不限；开考比例：5:1；咨询：0731-88980253",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "研究生",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "1 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "电子科学与技术，信号与信息处理，先进制造，计算机科学与技术，计算机系统结构，计算机…"
+        },
+        {
+          "label": "学历学位",
+          "value": "研究生 / 硕士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-宁乡市市直机关-092"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-宁乡市所属参照公-094",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "宁乡市所属参照公务员法管理单位 · 财务专干（计算机类 · 同批 2 岗）",
+      "summary": "招录 3 人。专业要求：财政学，会计学，财务管理，审计学，财务会计教育，内部审计，大数据与会计，数学与统计类；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）、财经专业知识。 该单位本批另有 1 个同类岗位（财务专干2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：具有初级会计及以上职称或注册会计师证；市财政事务中心2名，市水利技术服务中心、市公路养护中心、市医疗保障事务中心、市重点工程服务中心各1名；身份要求：不限；基层经历：不限；服务年限：不限；开考比例：5:1；咨询：0731-88980253",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "3 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "财政学，会计学，财务管理，审计学，财务会计教育，内部审计，大数据与会计，数学与统计类"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）、财经专业知识"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-宁乡市所属参照公-094"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-宁乡市乡镇机关-096",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "宁乡市乡镇机关 · 信息管理专干（计算机类 · 同批 2 岗）",
+      "summary": "招录 3 人。专业要求：电子信息和计算机类；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）。 该单位本批另有 1 个同类岗位（信息管理专干2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：大屯营镇、青山桥镇、双江口镇、喻家坳乡、黄材镇、老粮仓镇各1名；身份要求：应届高校毕业生；基层经历：不限；服务年限：5年；开考比例：5:1；咨询：0731-88980253",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "3 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "电子信息和计算机类"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-宁乡市乡镇机关-096"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "P-GWY26-宁乡市乡镇机关-098",
+      "type": "position",
+      "typeLabel": "岗位速递",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "宁乡市乡镇机关 · 财务管理（计算机类 · 同批 2 岗）",
+      "summary": "招录 5 人。专业要求：财政学，会计学，财务管理，审计学，财务会计教育，内部审计，大数据与会计，数学与统计类；学历学位：大学本科 / 学士；年龄：38周岁；笔试科目：行测、申论（县乡卷）、财经专业知识。 该单位本批另有 1 个同类岗位（财务管理2），完整清单见岗位库。",
+      "why": "专业口径「计算机类」命中，属于计算机 / 信息管理类可报岗位；点击可查看代表岗位的完整任职条件与必备知识储备。",
+      "tip": "任职条件：黄材镇、横市镇、煤炭坝镇、回龙铺镇、花明楼镇、双凫铺镇、流沙河镇、沩山乡、巷子口镇、龙田镇各1名；身份要求：应届高校毕业生；基层经历：不限；服务年限：5年；开考比例：5:1；咨询：0731-88980253",
+      "know": "计算机基础与操作系统、数据库与 SQL 基础、数据统计分析、计算机网络与信息安全基础、数字政府与政务信息化政策表述、信息科技风险监管 / 系统运维常识、人工智能、大数据、算力网等时政科技词",
+      "source": "湖南省2026年考试录用公务员职位表（红星网附件）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "岗位匹配度",
+      "tags": [
+        "计算机类",
+        "公务员",
+        "长沙",
+        "大学本科",
+        "历史归档"
+      ],
+      "kpis": [
+        {
+          "label": "招录",
+          "value": "5 人"
+        },
+        {
+          "label": "同类岗位",
+          "value": "2 个"
+        },
+        {
+          "label": "专业",
+          "value": "财政学，会计学，财务管理，审计学，财务会计教育，内部审计，大数据与会计，数学与统计类"
+        },
+        {
+          "label": "学历学位",
+          "value": "大学本科 / 学士"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（县乡卷）、财经专业知识"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "position",
+        "id": "GWY26-宁乡市乡镇机关-098"
+      },
+      "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "N-gwy-2026-hunan",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-01-13",
+      "time": "",
+      "title": "湖南省 2026 年考试录用公务员（10198 名，已结束）",
+      "summary": "全省 7080 个职位、招录 10198 人。本站已完整解析官方职位表：计算机 / 信息相关口径 888 个职位、1303 人；其中长沙 + 省直 112 个职位、149 人。岗位明细已收录进「岗位库」，用于 2027 年选岗预判与知识结构梳理。",
+      "why": "电子信息和计算机类为最高频专业口径（511 次）；长沙考区 59 个核心计算机类职位",
+      "tip": "本站「岗位库」中 136 条 2026 省考岗位均来自这份官方 xlsx，字段与原文一致，可直接用于核对专业、学历、年龄、服务年限。",
+      "know": "",
+      "source": "湖南省 2026 年考试录用公务员职位表（红星网附件 xlsx）",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "sourceType": "官方",
+      "sourceCount": 3,
+      "score": 69,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "历史归档",
+        "计算机类可报",
+        "省考",
+        "岗位画像",
+        "历史归档",
+        "官方职位表"
+      ],
+      "kpis": [
+        {
+          "label": "招录人数",
+          "value": "10198 人"
+        },
+        {
+          "label": "岗位数",
+          "value": "7080 岗"
+        },
+        {
+          "label": "报名截止",
+          "value": "2026-02-04"
+        },
+        {
+          "label": "笔试时间",
+          "value": "2026-03-14 至 03-15"
+        },
+        {
+          "label": "笔试科目",
+          "value": "行测、申论（省市卷 / 县乡卷 / 行政执法卷）；部分…"
+        },
+        {
+          "label": "报名方式",
+          "value": "湖南人事考试网（已结束）"
+        }
+      ],
+      "status": "archived",
+      "isNew": false,
+      "needVerify": false,
+      "ref": {
+        "kind": "notice",
+        "id": "gwy-2026-hunan"
+      },
+      "detailLabel": "查看公告详情"
+    }
+  ]
+}
