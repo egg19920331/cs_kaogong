@@ -1,0 +1,75 @@
+# 湘考雷达 · 每日 / 每周自动更新
+#
+# 这是让静态页面「内容」也每天变新所需的唯一额外文件。
+# 不需要服务器、数据库、后端、API 密钥，也不需要你的电脑开机。
+# 把整个项目放进 GitHub 仓库，启用 Actions 即可；UTC 00:00 = 北京时间 08:00。
+#
+# 页面本身（index.html）是零依赖单文件，即使没有这个工作流也能正常显示，
+# 且会自动重算倒计时 / 状态 / 日期分组 / 预排期日程。这个工作流只负责
+# 「扫描官方信源 → 重建 index.html → 推回仓库」这一件浏览器做不到的事。
+
+name: 湘考雷达 · 自动更新
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # 每日 08:00（Asia/Shanghai）
+    - cron: "0 1 * * 1"   # 每周一 09:00（Asia/Shanghai），额外重算知识结构与 Skill
+  workflow_dispatch:      # 允许在 Actions 页面手动点一次
+    inputs:
+      mode:
+        description: 运行模式
+        required: false
+        default: daily
+        type: choice
+        options: [daily, weekly]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: csgk-auto-update
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 安装依赖
+        run: pip install --quiet requests beautifulsoup4 pandas openpyxl
+
+      - name: 判定本次模式
+        id: mode
+        run: |
+          if [ -n "${{ github.event.inputs.mode }}" ]; then
+            echo "value=${{ github.event.inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 1 * * 1" ]; then
+            echo "value=weekly" >> "$GITHUB_OUTPUT"
+          else
+            echo "value=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 扫描权威信源并重建单文件页面
+        # update_data.py 内部会依次：扫描 → 写 inbox.json / scan-log.json
+        # → 更新快照日 → 调 build_data.py（重建信息流 + site-data + index.html）
+        run: python3 scripts/update_data.py "${{ steps.mode.outputs.value }}"
+
+      - name: 提交重建结果
+        run: |
+          git config user.name "csgk-bot"
+          git config user.email "csgk-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "本次无文件变化"
+          else
+            git commit -m "chore: 湘考雷达自动更新 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
