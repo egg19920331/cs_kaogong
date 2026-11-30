@@ -21,8 +21,13 @@ ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 
 
-def load(name):
-    return json.loads((D / name).read_text(encoding="utf-8"))
+def load(name, default=None):
+    p = D / name
+    if not p.exists():
+        if default is not None:
+            return default
+        raise FileNotFoundError(name)
+    return json.loads(p.read_text(encoding="utf-8"))
 
 
 def scan_summary():
@@ -38,11 +43,13 @@ def scan_summary():
         return empty
     last = logs[-1] if logs else None
     notices = [i for i in inbox.get("items", []) if i.get("kind") == "公告" and not i.get("verified")]
+    af_pending = [i for i in inbox.get("items", []) if i.get("kind") == "辟谣" and not i.get("verified")]
     pending = [{
         "title": i["title"], "url": i.get("url", ""), "date": i.get("date", ""),
         "source": i.get("source", ""),
     } for i in notices[:6]]
-    return {"lastScan": last, "pending": pending, "pendingTotal": len(notices)}
+    return {"lastScan": last, "pending": pending, "pendingTotal": len(notices),
+            "antiFraudPending": len(af_pending)}
 
 
 def main():
@@ -63,6 +70,9 @@ def main():
         "skill": content["skill"],
         "faq": content["faq"],
         "timeline": content["timeline"],
+        "antiFraud": content.get("antiFraud", []),
+        "antiFraudChecklist": content.get("antiFraudChecklist", []),
+        "antiFraudCheck": load("anti-fraud-check.json", None),
         "scanSummary": scan_summary(),
     }
 

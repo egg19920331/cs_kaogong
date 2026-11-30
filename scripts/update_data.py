@@ -6,14 +6,19 @@
 政府网站是唯一报考依据，任何新增公告都必须由人工 / Agent 核对原文与附件后，
 才会从 data/inbox.json 进入 data/content.json 并重建站点。
 
+「官方辟谣 / 防骗提醒」是准入最严的一类信源：扫描器只用官方域名识别
+「严正声明 / 澄清 / 谨防 / 合规提示 / 特别提醒」等标题，命中后写入线索池并标记
+kind=辟谣、autoPublish=false，必须人工核对发布主体与原文链接才会进入
+content.json 的 antiFraud 区。任何情况下都不会自动发布成正式条目。
+
 用法：
-    python3 scripts/update_data.py daily              # 每日：扫描 1—2 类信源
+    python3 scripts/update_data.py daily              # 每日：扫描 1—2 类信源 + 辟谣关键词
     python3 scripts/update_data.py weekly             # 每周：重算统计 + 重打包 Skill
     python3 scripts/update_data.py daily --apply      # 把 inbox 中 verified 的线索并入站点
-    python3 scripts/update_data.py daily --dry-run    # 只扫描、不写文件（默认）
+    python3 scripts/update_data.py daily --dry-run    # 只扫描、不写文件（不加此参数则默认写文件）
 
 输出：
-    data/inbox.json       待核实线索（新增公告候选）
+    data/inbox.json       待核实线索（新增公告候选 / 辟谣线索）
     data/scan-log.json    每次扫描的时间、信源、成功/失败、新增数
 """
 import argparse
@@ -43,6 +48,9 @@ SCAN_TARGETS = [
     {"name": "湖南中公教育网", "url": "https://hn.offcn.com/", "type": "机构", "mode": "list"},
     {"name": "易考吧", "url": "https://www.etest8.com/", "type": "机构", "mode": "list"},
     {"name": "高校人才网", "url": "https://www.gaoxiaojob.com/", "type": "机构", "mode": "list"},
+    # 官方辟谣 / 防骗提醒：只扫官方域名，命中「声明 / 提示」类标题即进人工核对池
+    {"name": "中国政府网 · 政策 / 声明", "url": "https://www.gov.cn/zhengce/", "type": "官方辟谣", "mode": "alert"},
+    {"name": "教育部 · 新闻发布 / 提示", "url": "http://www.moe.gov.cn/jyb_xwfb/", "type": "官方辟谣", "mode": "alert"},
     {"name": "知乎 · 湖南省考讨论", "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83", "type": "社媒", "mode": "manual"},
     {"name": "小红书 · 湖南省考", "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83", "type": "社媒", "mode": "manual"},
     {"name": "微博 · 湖南省考话题", "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83", "type": "社媒", "mode": "manual"},
@@ -52,6 +60,17 @@ SCAN_TARGETS = [
 KEYWORDS = re.compile(
     r"招聘|招录|招考|公开选调|公务员|事业单位|考试|职位|岗位表|公告|公示|报名|笔试|面试|"
     r"资格复审|拟聘用|考情|真题|考点|大纲|省考|国考|事业编"
+)
+# 官方辟谣 / 防骗提醒关键词。
+# STRONG 用于把标题归类为「辟谣线索」；WIDE 用于 alert 模式目标的准入（可稍宽，
+# 因为命中后仍然只进人工核对池，不会自动发布）。
+ALERT_STRONG = re.compile(
+    r"严正声明|澄清|辟谣|打假|谨防|防骗|不实信息|虚假招聘|冒用|冒名|诈骗|"
+    r"合规提示|从未委托|未授权|特别提醒|以官方.*为准|正规渠道"
+)
+ALERT_WIDE = re.compile(
+    r"严正声明|澄清|辟谣|打假|谨防|防骗|不实|虚假|冒用|冒名|诈骗|"
+    r"合规提示|从未委托|未授权|特别提醒|声明|提示|提醒|正规渠道"
 )
 NOISE = re.compile(
     r"登录|注册|首页|更多|下载专区|友情链接|网站地图|联系我们|版权|导航|专题专栏|APP|客户端|"
@@ -63,6 +82,8 @@ DATE_RE = re.compile(r"(20\d{2})[-/年.](\d{1,2})[-/月.](\d{1,2})")
 
 def classify(title):
     """给线索分类，便于面板只展示「新招考公告」类。"""
+    if ALERT_STRONG.search(title):
+        return "辟谣"
     if re.search(r"拟聘用|公示|名单|递补|体检结果|考察结果", title):
         return "公示"
     if re.search(r"真题|考点|大纲|考情|题型|备考|高频|预测|解读", title):
@@ -97,15 +118,24 @@ def http_get(url):
     return None, url, last
 
 
-def extract_items(html, base_url, source_name):
-    """从列表页提取「标题 + 链接 + 日期」候选。"""
+def extract_items(html, base_url, target):
+    """从列表页提取「标题 + 链接 + 日期」候选。
+
+    mode=alert 的官方目标只收「声明 / 提示」类标题；其余目标按招录关键词收。
+    无论哪种，命中辟谣关键词的官方线索都会标记 autoPublish=false，
+    只进入人工核对池，不自动发布到站点。
+    """
+    source_name = target["name"]
+    official = target.get("type") in ("官方", "官方辟谣")
+    alert_only = target.get("mode") == "alert"
+    pattern = ALERT_WIDE if alert_only else KEYWORDS
     soup = BeautifulSoup(html, "html.parser")
     items, seen = [], set()
     for a in soup.find_all("a", href=True):
         title = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
         if not (8 <= len(title) <= 70):
             continue
-        if not KEYWORDS.search(title) or NOISE.search(title):
+        if not pattern.search(title) or NOISE.search(title):
             continue
         href = urljoin(base_url, a["href"])
         if not href.startswith("http") or urlparse(href).netloc == "":
@@ -123,9 +153,15 @@ def extract_items(html, base_url, source_name):
         m = DATE_RE.search(ctx) or DATE_RE.search(title)
         if m:
             date = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
-        items.append({"title": title, "url": href, "date": date, "source": source_name,
-                      "kind": classify(title),
-                      "foundAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")})
+        item = {"title": title, "url": href, "date": date, "source": source_name,
+                "kind": classify(title),
+                "foundAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
+        # 官方站点命中辟谣关键词 → 单独标记为「需人工核对的辟谣线索」
+        if official and ALERT_STRONG.search(title):
+            item["kind"] = "辟谣"
+            item["autoPublish"] = False
+            item["risk"] = "疑似官方声明 / 防骗提示；需核对发布主体与原文链接后才可进入 antiFraud 区"
+        items.append(item)
     return items[:40]
 
 
@@ -133,6 +169,8 @@ def known_titles():
     """已收录公告 / 考点标题，用于去重。"""
     content = json.loads((DATA / "content.json").read_text(encoding="utf-8"))
     titles = [n["title"] for n in content["notices"]] + [t["title"] for t in content["hotTopics"]]
+    # 已收录的辟谣条目也参与去重，避免同一份声明反复进线索池
+    titles += [a["title"] for a in (content.get("antiFraud") or [])]
     return titles, content
 
 
@@ -156,12 +194,44 @@ def load_inbox():
     return {"items": []}
 
 
+def check_anti_fraud_links(content):
+    """巡检已收录辟谣条目的原文链接是否仍可访问。
+
+    「官方辟谣」类别里每天真正自动执行、且可验证的动作：只做可达性检查，
+    不改写任何条目；结果写入 data/anti-fraud-check.json 供页面展示。
+    境外网络不通只如实记录，不视为构建失败。
+    """
+    out = []
+    for a in (content.get("antiFraud") or []):
+        url = a.get("sourceUrl") or ""
+        rec = {"id": a["id"], "title": a.get("title", ""), "url": url, "ok": False, "status": 0}
+        if url:
+            try:
+                r = requests.get(url, headers={"User-Agent": UA, "Accept": "*/*"},
+                                 timeout=8, verify=False, stream=True)
+                rec["status"] = r.status_code
+                rec["ok"] = r.status_code < 400
+                r.close()
+            except Exception as e:
+                rec["error"] = type(e).__name__
+        out.append(rec)
+    result = {
+        "checkedAt": datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
+        "total": len(out),
+        "ok": sum(1 for x in out if x["ok"]),
+        "items": out,
+    }
+    (DATA / "anti-fraud-check.json").write_text(
+        json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    return result
+
+
 def scan(mode, dry_run):
     known, content = known_titles()
     inbox = load_inbox()
     existing_urls = {i["url"] for i in inbox["items"]}
     targets = SCAN_TARGETS if mode == "daily" else [t for t in SCAN_TARGETS if t["mode"] == "list"]
-    results, new_items = [], 0
+    results, new_items, alert_items = [], 0, 0
 
     log(f"[{mode}] 开始扫描 {len(targets)} 个目标，快照 {content['meta']['snapshotDate']}")
     for t in targets:
@@ -175,29 +245,47 @@ def scan(mode, dry_run):
             results.append({"name": t["name"], "url": t["url"], "ok": False, "reason": err or "空响应"})
             log(f"  ✗ {t['name']} → {err or '空响应'}")
             continue
-        items = extract_items(html, final_url, t["name"])
-        added = 0
+        items = extract_items(html, final_url, t)
+        added, alerts = 0, 0
         for it in items:
             if it["url"] in existing_urls or is_known(it["title"], known):
                 continue
             # 机构站点的无日期泛内容（课程、资讯栏目等）不进入线索池
             if t["type"] == "机构" and not it["date"] and it["kind"] in ("其他", "考点"):
                 continue
+            # 官方辟谣目标里没命中声明类关键词的普通新闻，不进池
+            if t.get("mode") == "alert" and it["kind"] != "辟谣":
+                continue
             it["verified"] = False
             it["mode"] = mode
+            if it["kind"] == "辟谣":
+                it["autoPublish"] = False
+                alerts += 1
             it["id"] = "INBOX-" + str(len(inbox["items"]) + 1).zfill(4)
             inbox["items"].append(it)
             existing_urls.add(it["url"])
             added += 1
         new_items += added
+        alert_items += alerts
         results.append({"name": t["name"], "url": final_url, "ok": True,
-                        "candidates": len(items), "new": added})
-        log(f"  ✓ {t['name']} → 候选 {len(items)} 条，新增线索 {added} 条")
+                        "candidates": len(items), "new": added, "alerts": alerts})
+        log(f"  ✓ {t['name']} → 候选 {len(items)} 条，新增线索 {added} 条" +
+            (f"（其中辟谣线索 {alerts} 条 → 人工核对池，不自动发布）" if alerts else ""))
+
+    # 官方辟谣类别：每天巡检已收录条目的原文链接可达性（不改写条目）
+    link_check = None
+    if not dry_run:
+        log("巡检已收录辟谣条目的原文链接 …")
+        link_check = check_anti_fraud_links(content)
+        log("  → %d/%d 条可访问（网络不通如实记录，不影响重建）" % (link_check["ok"], link_check["total"]))
 
     stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S %z")
     log_entry = {"time": stamp, "mode": mode, "targets": len(targets),
                  "ok": sum(1 for r in results if r["ok"]), "failed": sum(1 for r in results if not r["ok"]),
-                 "newCandidates": new_items, "results": results}
+                 "newCandidates": new_items, "antiFraudCandidates": alert_items,
+                 "results": results}
+    if link_check:
+        log_entry["antiFraudLinks"] = {"total": link_check["total"], "ok": link_check["ok"]}
 
     if not dry_run:
         (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -221,16 +309,32 @@ def scan(mode, dry_run):
         except Exception as e:
             log("更新快照时间失败（不影响重建）：%s" % e)
 
+        # 重建步骤必须检查返回码：过去用 check=False 静默吞掉失败，
+        # 会导致「工作流显示绿勾，但页面其实没更新」。现在失败即非零退出。
         import subprocess
+
+        def run_step(args, label):
+            r = subprocess.run(args, check=False)
+            if r.returncode != 0:
+                log("[错误] %s 失败（退出码 %s），页面可能未更新" % (label, r.returncode))
+                return False
+            return True
+
+        ok = True
         if mode == "weekly":
             log("[weekly] 重算统计与 Skill 包 …")
-            subprocess.run([sys.executable, str(ROOT / "scripts" / "export_positions.py")], check=False)
-            subprocess.run([sys.executable, str(ROOT / "scripts" / "pack_skill.py")], check=False)
+            ok = run_step([sys.executable, str(ROOT / "scripts" / "export_positions.py")], "重算岗位表") and ok
+            ok = run_step([sys.executable, str(ROOT / "scripts" / "pack_skill.py")], "重建 Skill 包") and ok
         log("重建站点数据 / 信息流 / 单文件 index.html …")
-        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
+        ok = run_step([sys.executable, str(ROOT / "scripts" / "build_data.py")], "重建站点数据") and ok
+        if not ok:
+            log("[失败] 重建环节未完成，本次任务以失败退出（避免「绿勾但页面没变」）。")
+            sys.exit(1)
+        if alert_items:
+            log("辟谣线索 %d 条已进人工核对池（autoPublish=false）；核对发布主体与原文链接后才可写入 antiFraud 区。" % alert_items)
         log("完成：本站每日自动更新链路已跑通（新公告仍需核对原文后 --apply 上线）")
     else:
-        log(f"\n[dry-run] 未写文件；本次会新增 {new_items} 条线索")
+        log(f"\n[dry-run] 未写文件；本次会新增 {new_items} 条线索（其中辟谣线索 {alert_items} 条）")
 
     return new_items
 
@@ -238,7 +342,11 @@ def scan(mode, dry_run):
 def apply_inbox():
     """把 inbox 中 verified=true 且已补全字段的线索并入 content.json。"""
     inbox = load_inbox()
+    # 辟谣线索走独立的人工核对流程，禁止通过 --apply 混进 notices
+    blocked = [i for i in inbox["items"] if i.get("kind") == "辟谣" and i.get("autoPublish") is False]
     ready = [i for i in inbox["items"] if i.get("verified") and i.get("notice")]
+    if blocked:
+        log("跳过 %d 条辟谣线索（autoPublish=false）：需核对发布主体与原文链接后写入 content.json 的 antiFraud 区。" % len(blocked))
     if not ready:
         log("inbox 中没有已核实（verified=true 且含 notice 对象）的线索。")
         log("流程：扫描 → 人工/Agent 打开原文核对 → 在 inbox.json 补全 notice 字段并置 verified=true → --apply")

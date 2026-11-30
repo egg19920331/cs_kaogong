@@ -4,7 +4,7 @@
 
 把「公告 / 岗位 / 热议考点 / 真实扫描线索 / 知识结构 / 数据洞察 / Skill /
 关键时间节点」打平成一条按日期倒序的资讯流（feed），供首页以
-aihot.news 式的时间轴卡片展示。每条都带具体数据、来源、推荐理由与
+时间轴卡片展示。每条都带具体数据、来源、推荐理由与
 可回溯的原文链接，不生成任何编造内容：所有数值来自官方职位表 / 公告 /
 扫描日志。
 
@@ -65,7 +65,8 @@ def make(item):
         "title": "", "summary": "", "why": "", "tip": "", "know": "", "source": "",
         "sourceUrl": "", "sourceType": "官方", "sourceCount": 1, "score": 70,
         "heatLabel": "关注度", "tags": [], "kpis": [], "status": "",
-        "isNew": False, "needVerify": False, "ref": None, "detailLabel": "查看详情",
+        "isNew": False, "needVerify": False, "verifiedLabel": "",
+        "ref": None, "detailLabel": "查看详情",
     }
     base.update(item)
     base["tags"] = [t for t in base["tags"] if t][:6]
@@ -403,6 +404,37 @@ def build():
             "detailLabel": "下载 Skill 包",
         }))
 
+    # ---------- 9. 官方辟谣 / 防骗提醒（A 级信源类别） ----------
+    # 这一类的准入规则最严：只收录已人工核对发布主体、日期、原文链接的条目。
+    # 扫描器命中的新辟谣线索先进 data/inbox.json（verified=false），不自动进入本区。
+    for a in (content.get("antiFraud") or []):
+        lv = a.get("level", "B")
+        feed.append(make({
+            "id": "AF-" + a["id"],
+            "type": "safety",
+            "typeLabel": "官方辟谣",
+            "date": a.get("date") or today,
+            "title": a.get("title", ""),
+            "summary": a.get("summary", ""),
+            "why": a.get("risk", ""),
+            "tip": a.get("advice", ""),
+            "source": a.get("sourceName", ""),
+            "sourceUrl": a.get("sourceUrl", ""),
+            "sourceType": "官方" if lv == "A" else "权威媒体",
+            "sourceCount": 1,
+            "score": 93 if lv == "A" else 88,
+            "heatLabel": "可信等级",
+            "verifiedLabel": lv + " 级 · 已核验来源",
+            "tags": ([a.get("org", ""), a.get("category", "")] + list(a.get("tags") or []))[:6],
+            "kpis": kpis(
+                ("发布主体", clip(a.get("org"), 26)),
+                ("日期", a.get("date", "")),
+                ("风险类型", clip(a.get("risk"), 26)),
+            ),
+            "ref": {"kind": "anchor", "id": "anti-fraud"},
+            "detailLabel": "查看防骗专区",
+        }))
+
     # ---------- 排序 & 元信息 ----------
     feed.sort(key=lambda x: (x["date"], x["score"]), reverse=True)
 
@@ -424,7 +456,7 @@ def build():
         "typeLabels": {
             "notice": "招考公告", "position": "岗位速递", "topic": "热议考点",
             "scan": "信源捕获", "insight": "数据洞察", "knowledge": "知识结构",
-            "alert": "时间节点", "skill": "Skill 更新",
+            "alert": "时间节点", "skill": "Skill 更新", "safety": "官方辟谣",
         },
         "items": feed,
     }
