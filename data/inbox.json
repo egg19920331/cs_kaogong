@@ -1099,6 +1099,28 @@
       "verified": false,
       "mode": "daily",
       "id": "INBOX-0100"
+    },
+    {
+      "title": "湖南中医药大学第二附属医院2026年下半年公开招聘公告",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261130_34114440.html",
+      "date": "2026-11-30",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公告",
+      "foundAt": "2026-11-30 18:05:41",
+      "verified": false,
+      "mode": "daily",
+      "id": "INBOX-0101"
+    },
+    {
+      "title": "湖南科技职业学院2026年公开招聘公告",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261130_34114439.html",
+      "date": "2026-11-30",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公告",
+      "foundAt": "2026-11-30 18:05:41",
+      "verified": false,
+      "mode": "daily",
+      "id": "INBOX-0102"
     }
   ]
 }

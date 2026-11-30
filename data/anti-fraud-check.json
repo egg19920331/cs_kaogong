@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-11-30 18:05",
+  "total": 7,
+  "ok": 7,
+  "items": [
+    {
+      "id": "AF-01",
+      "title": "海关总署：从未委托、授权任何第三方通过自媒体发布公务员录用 / 事业单位招聘信息",
+      "url": "https://news.qq.com/rain/a/20261130A07M1700",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "id": "AF-02",
+      "title": "多部门集中打假：内蒙古自治区档案馆等澄清虚假招聘，教育部发布求职防骗提示",
+      "url": "https://news.qq.com/rain/a/20261130A07M1700",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "id": "AF-03",
+      "title": "监管列出公考培训广告红线：禁止「上岸经验帖」变相广告、虚构通过率与制造焦虑",
+      "url": "https://iapp.laishanrongmei.cn/share/YS0yNDUtNDU1OTAyNjU.html",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "id": "AF-04",
+      "title": "官方考录公告自带防骗提醒：不轻信任何机构或个人发布的招考信息，不委托任何机构办辅导班",
+      "url": "http://www.yjgx.gov.cn/zwgk/gwyzk/content/post_993439.html",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "id": "AF-05",
+      "title": "半月谈杂志社打假：「半月讲坛」等山寨账号与其无关，官方矩阵仅认准指定 ID",
+      "url": "https://www.peopleapp.com/rmharticle/30021803883",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "id": "AF-06",
+      "title": "冒充「公务员 / 警察」人设卖课被罚 30 万元，列入市场监管总局直播电商典型案例",
+      "url": "https://tidenews.com.cn/tmh_news.html?id=6a3e577fa8f76100010a592a",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "id": "AF-07",
+      "title": "湖南本地风险实例：小红书「湖南省植物园招聘」等帖实为卖课引流，记者向 12 家单位求证 0 家在招聘",
+      "url": "https://news.qq.com/rain/a/20261117A03G4500",
+      "ok": true,
+      "status": 200
+    }
+  ]
+}

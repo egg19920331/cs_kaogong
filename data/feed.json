@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-11-30 02:12:06",
+  "generatedAt": "2026-11-30 18:05:45",
   "snapshotDate": "2026-11-30",
-  "total": 142,
+  "total": 151,
   "byType": {
     "position": 22,
+    "safety": 7,
     "notice": 15,
     "alert": 5,
     "insight": 5,
     "knowledge": 6,
+    "scan": 73,
     "skill": 1,
-    "scan": 71,
     "topic": 17
   },
   "byDate": {
-    "2026-11-30": 26,
+    "2026-11-30": 30,
     "2026-11-28": 72,
     "2026-11-27": 1,
     "2026-11-25": 3,
@@ -22,10 +23,15 @@
     "2026-11-21": 1,
     "2026-11-20": 1,
     "2026-11-18": 1,
+    "2026-11-17": 1,
+    "2026-11-16": 1,
     "2026-11-15": 1,
     "2026-11-10": 2,
+    "2026-11-08": 1,
+    "2026-11-04": 1,
     "2026-11-03": 2,
     "2026-11-02": 1,
+    "2026-10-30": 1,
     "2026-10-13": 1,
     "2026-07-17": 1,
     "2026-06-15": 1,
@@ -38,160 +44,147 @@
     "2026-01-13": 15
   },
   "lastScan": {
-    "time": "2026-11-30 10:12:04 +0800",
-    "mode": "weekly",
-    "targets": 9,
-    "ok": 3,
-    "failed": 6,
-    "newCandidates": 0,
+    "time": "2026-11-30 18:05:45 +0800",
+    "mode": "daily",
+    "targets": 14,
+    "ok": 9,
+    "failed": 5,
+    "newCandidates": 2,
+    "antiFraudCandidates": 0,
     "results": [
       {
         "name": "湖南省人社厅 · 事业单位招聘",
         "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
-        "ok": false,
-        "reason": "ConnectionError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded with url: /rs"
+        "ok": true,
+        "candidates": 20,
+        "new": 2,
+        "alerts": 0
       },
       {
         "name": "长沙市人社局 · 事业单位招考",
         "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-        "ok": false,
-        "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        "ok": true,
+        "candidates": 21,
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "湖南省人民政府 · 考录招聘信息",
         "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
         "ok": false,
-        "reason": "ConnectionError: HTTPConnectionPool(host='www.hunan.gov.cn', port=80): Max retries exceeded with url: /xxgk"
+        "reason": "HTTP 200 (142 bytes)"
       },
       {
         "name": "长沙市人民政府 · 部门人力招考",
         "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-        "ok": false,
-        "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
+        "ok": true,
+        "candidates": 0,
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "红星网",
         "url": "https://www.hxw.gov.cn/",
         "ok": true,
         "candidates": 11,
-        "new": 0
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "国家公务员局",
         "url": "http://www.scs.gov.cn/",
         "ok": true,
         "candidates": 0,
-        "new": 0
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "湖南中公教育网",
         "url": "https://hn.offcn.com/",
-        "ok": false,
-        "reason": "HTTP 403 (552 bytes)"
+        "ok": true,
+        "candidates": 40,
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "易考吧",
         "url": "https://www.etest8.com/",
         "ok": true,
         "candidates": 0,
-        "new": 0
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "高校人才网",
         "url": "https://www.gaoxiaojob.com/",
         "ok": false,
         "reason": "HTTP 403 (110 bytes)"
+      },
+      {
+        "name": "中国政府网 · 政策 / 声明",
+        "url": "https://www.gov.cn/zhengce/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0,
+        "alerts": 0
+      },
+      {
+        "name": "教育部 · 新闻发布 / 提示",
+        "url": "http://www.moe.gov.cn/jyb_xwfb/",
+        "ok": true,
+        "candidates": 0,
+        "new": 0,
+        "alerts": 0
+      },
+      {
+        "name": "知乎 · 湖南省考讨论",
+        "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "小红书 · 湖南省考",
+        "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+      },
+      {
+        "name": "微博 · 湖南省考话题",
+        "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+        "ok": false,
+        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
       }
-    ]
+    ],
+    "antiFraudLinks": {
+      "total": 7,
+      "ok": 7
+    }
   },
   "updateLog": [
     {
-      "time": "2026-11-30 10:12:04 +0800",
-      "mode": "weekly",
-      "targets": 9,
-      "ok": 3,
-      "failed": 6,
-      "newCandidates": 0,
-      "results": [
-        {
-          "name": "湖南省人社厅 · 事业单位招聘",
-          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
-          "ok": false,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded with url: /rs"
-        },
-        {
-          "name": "长沙市人社局 · 事业单位招考",
-          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "湖南省人民政府 · 考录招聘信息",
-          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.hunan.gov.cn', port=80): Max retries exceeded with url: /xxgk"
-        },
-        {
-          "name": "长沙市人民政府 · 部门人力招考",
-          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
-        },
-        {
-          "name": "红星网",
-          "url": "https://www.hxw.gov.cn/",
-          "ok": true,
-          "candidates": 11,
-          "new": 0
-        },
-        {
-          "name": "国家公务员局",
-          "url": "http://www.scs.gov.cn/",
-          "ok": true,
-          "candidates": 0,
-          "new": 0
-        },
-        {
-          "name": "湖南中公教育网",
-          "url": "https://hn.offcn.com/",
-          "ok": false,
-          "reason": "HTTP 403 (552 bytes)"
-        },
-        {
-          "name": "易考吧",
-          "url": "https://www.etest8.com/",
-          "ok": true,
-          "candidates": 0,
-          "new": 0
-        },
-        {
-          "name": "高校人才网",
-          "url": "https://www.gaoxiaojob.com/",
-          "ok": false,
-          "reason": "HTTP 403 (110 bytes)"
-        }
-      ]
-    },
-    {
-      "time": "2026-11-30 08:47:32 +0800",
+      "time": "2026-11-30 18:05:45 +0800",
       "mode": "daily",
-      "targets": 12,
-      "ok": 4,
-      "failed": 8,
-      "newCandidates": 0,
+      "targets": 14,
+      "ok": 9,
+      "failed": 5,
+      "newCandidates": 2,
+      "antiFraudCandidates": 0,
       "results": [
         {
           "name": "湖南省人社厅 · 事业单位招聘",
           "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
           "ok": true,
           "candidates": 20,
-          "new": 0
+          "new": 2,
+          "alerts": 0
         },
         {
           "name": "长沙市人社局 · 事业单位招考",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          "ok": true,
+          "candidates": 21,
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "湖南省人民政府 · 考录招聘信息",
@@ -202,41 +195,64 @@
         {
           "name": "长沙市人民政府 · 部门人力招考",
           "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
+          "ok": true,
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "红星网",
           "url": "https://www.hxw.gov.cn/",
           "ok": true,
           "candidates": 11,
-          "new": 0
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "国家公务员局",
           "url": "http://www.scs.gov.cn/",
           "ok": true,
           "candidates": 0,
-          "new": 0
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "湖南中公教育网",
           "url": "https://hn.offcn.com/",
-          "ok": false,
-          "reason": "HTTP 403 (552 bytes)"
+          "ok": true,
+          "candidates": 40,
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "易考吧",
           "url": "https://www.etest8.com/",
           "ok": true,
           "candidates": 0,
-          "new": 0
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "高校人才网",
           "url": "https://www.gaoxiaojob.com/",
           "ok": false,
           "reason": "HTTP 403 (110 bytes)"
+        },
+        {
+          "name": "中国政府网 · 政策 / 声明",
+          "url": "https://www.gov.cn/zhengce/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "教育部 · 新闻发布 / 提示",
+          "url": "http://www.moe.gov.cn/jyb_xwfb/",
+          "ok": true,
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "知乎 · 湖南省考讨论",
@@ -256,93 +272,11 @@
           "ok": false,
           "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
         }
-      ]
-    },
-    {
-      "time": "2026-11-29 09:59:00 +0800",
-      "mode": "daily",
-      "targets": 12,
-      "ok": 4,
-      "failed": 8,
-      "newCandidates": 0,
-      "results": [
-        {
-          "name": "湖南省人社厅 · 事业单位招聘",
-          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
-          "ok": true,
-          "candidates": 20,
-          "new": 0
-        },
-        {
-          "name": "长沙市人社局 · 事业单位招考",
-          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "湖南省人民政府 · 考录招聘信息",
-          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
-          "ok": false,
-          "reason": "HTTP 200 (142 bytes)"
-        },
-        {
-          "name": "长沙市人民政府 · 部门人力招考",
-          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
-        },
-        {
-          "name": "红星网",
-          "url": "http://www.hxw.gov.cn/",
-          "ok": true,
-          "candidates": 11,
-          "new": 0
-        },
-        {
-          "name": "国家公务员局",
-          "url": "http://www.scs.gov.cn/",
-          "ok": true,
-          "candidates": 0,
-          "new": 0
-        },
-        {
-          "name": "湖南中公教育网",
-          "url": "https://hn.offcn.com/",
-          "ok": false,
-          "reason": "HTTP 403 (552 bytes)"
-        },
-        {
-          "name": "易考吧",
-          "url": "https://www.etest8.com/",
-          "ok": true,
-          "candidates": 0,
-          "new": 0
-        },
-        {
-          "name": "高校人才网",
-          "url": "https://www.gaoxiaojob.com/",
-          "ok": false,
-          "reason": "HTTP 403 (110 bytes)"
-        },
-        {
-          "name": "知乎 · 湖南省考讨论",
-          "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-          "ok": false,
-          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-        },
-        {
-          "name": "小红书 · 湖南省考",
-          "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-          "ok": false,
-          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-        },
-        {
-          "name": "微博 · 湖南省考话题",
-          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-          "ok": false,
-          "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-        }
-      ]
+      ],
+      "antiFraudLinks": {
+        "total": 7,
+        "ok": 7
+      }
     },
     {
       "time": "2026-11-28 16:46:04 +0800",
@@ -524,7 +458,7 @@
       ]
     }
   ],
-  "newToday": 8,
+  "newToday": 10,
   "typeLabels": {
     "notice": "招考公告",
     "position": "岗位速递",
@@ -533,7 +467,8 @@
     "insight": "数据洞察",
     "knowledge": "知识结构",
     "alert": "时间节点",
-    "skill": "Skill 更新"
+    "skill": "Skill 更新",
+    "safety": "官方辟谣"
   },
   "items": [
     {
@@ -589,6 +524,7 @@
       "status": "open",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "CAIJING-2026-001"
@@ -648,6 +584,7 @@
       "status": "open",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "YUELU-2026-011"
@@ -707,6 +644,7 @@
       "status": "open",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "NVZI-2026-013"
@@ -766,6 +704,7 @@
       "status": "open",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "HMLC-2026-001"
@@ -825,6 +764,7 @@
       "status": "closing",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "CSU-LIB-001"
@@ -884,11 +824,108 @@
       "status": "closing",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "CSU-LIB-002"
       },
       "detailLabel": "查看完整岗位条件"
+    },
+    {
+      "id": "AF-AF-05",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-11-30",
+      "time": "",
+      "title": "半月谈杂志社打假：「半月讲坛」等山寨账号与其无关，官方矩阵仅认准指定 ID",
+      "summary": "《关于半月谈公考的严正声明》指出：一些机构打着「半月谈」名义注册社交平台账号，并在多地提供线下公考咨询服务；「半月讲坛」及旗下所有分支机构与半月谈无任何业务往来。官方矩阵仅限微信订阅号「半月谈公考」、服务号「半月谈教育服务号」，以及小红书、知乎、头条号（ID：半月谈公考）与微博（ID：半月谈APP）。市面上其他以「半月谈」名义注册的公众号均与「半月谈公考」品牌无关。",
+      "why": "冒用权威媒体品牌注册社媒账号引流",
+      "tip": "连权威媒体品牌都被大量冒名——关注前核对平台 ID 与认证，不要只认昵称。",
+      "know": "",
+      "source": "半月谈杂志社《关于半月谈公考的严正声明》（人民日报客户端 · 人民号）",
+      "sourceUrl": "https://www.peopleapp.com/rmharticle/30021803883",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 93,
+      "heatLabel": "可信等级",
+      "tags": [
+        "半月谈杂志社",
+        "品牌冒名澄清",
+        "冒名账号",
+        "知乎",
+        "小红书"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "半月谈杂志社"
+        },
+        {
+          "label": "日期",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "风险类型",
+          "value": "冒用权威媒体品牌注册社媒账号引流"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "A 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
+    },
+    {
+      "id": "AF-AF-06",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-11-30",
+      "time": "",
+      "title": "冒充「公务员 / 警察」人设卖课被罚 30 万元，列入市场监管总局直播电商典型案例",
+      "summary": "2025 年 6—12 月，佛山鹏浅花文化传媒有限公司借助网络平台打造「公务员、警察、创业逆袭」等虚假人设，在私域直播间销售网课；主播宣称曾通过广东省公务员考试、曾任职警察后辞职创业，经核实实际仅短暂任职辅警。截至查处共向 115 人销售课程，销售额 56.69 万元。2025 年 12 月，佛山市南海区市场监管局依《反不正当竞争法》责令停止违法行为并处罚款 30 万元，市场监管总局将该案列为第六批直播电商领域典型案例。",
+      "why": "虚构体制内身份招生卖课",
+      "tip": "「已上岸 / 在职公务员」是社媒最常见也最难核验的人设；涉及付费一律先查主体资质。",
+      "know": "",
+      "source": "潮新闻《警惕伪装成「上岸」经验的考公营销》",
+      "sourceUrl": "https://tidenews.com.cn/tmh_news.html?id=6a3e577fa8f76100010a592a",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 93,
+      "heatLabel": "可信等级",
+      "tags": [
+        "佛山市南海区市场监督管理局 / 市场监管总局",
+        "执法处罚通报",
+        "虚假人设",
+        "处罚案例",
+        "卖课"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "佛山市南海区市场监督管理局 / 市场监管总局"
+        },
+        {
+          "label": "日期",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "风险类型",
+          "value": "虚构体制内身份招生卖课"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "A 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
     },
     {
       "id": "N-gwy-2027-hunan",
@@ -936,6 +973,7 @@
       "status": "upcoming",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "gwy-2027-hunan"
@@ -988,6 +1026,7 @@
       "status": "upcoming",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "sydw-2027-liankao"
@@ -1028,6 +1067,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "notices"
@@ -1068,6 +1108,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "notices"
@@ -1108,6 +1149,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "notices"
@@ -1148,6 +1190,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "notices"
@@ -1188,6 +1231,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "notices"
@@ -1229,6 +1273,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1270,6 +1315,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1311,6 +1357,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1370,6 +1417,7 @@
       "status": "exam-soon",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GK27-NFRA-001"
@@ -1429,6 +1477,7 @@
       "status": "exam-soon",
       "isNew": true,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GK27-PBC-001"
@@ -1475,6 +1524,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1516,6 +1566,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1562,6 +1613,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1608,6 +1660,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1654,6 +1707,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1695,6 +1749,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1741,6 +1796,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
@@ -1787,11 +1843,106 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "knowledge"
       },
       "detailLabel": "查看复习路径"
+    },
+    {
+      "id": "INBOX-0101",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-30",
+      "time": "18:05",
+      "title": "湖南中医药大学第二附属医院2026年下半年公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-30。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261130_34114440.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-30 18:05:41"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "verifiedLabel": "",
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0102",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-11-30",
+      "time": "18:05",
+      "title": "湖南科技职业学院2026年公开招聘公告",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-30。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
+      "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+      "know": "",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261130_34114439.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "待原文核验",
+        "湖南省人社厅"
+      ],
+      "kpis": [
+        {
+          "label": "公告发布日期",
+          "value": "2026-11-30"
+        },
+        {
+          "label": "捕获时间",
+          "value": "2026-11-30 18:05:41"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "11 条"
+        },
+        {
+          "label": "核验状态",
+          "value": "线索池 · 待核对"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": true,
+      "verifiedLabel": "",
+      "ref": null,
+      "detailLabel": "查看原文"
     },
     {
       "id": "SK-1",
@@ -1832,6 +1983,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "anchor",
         "id": "skill"
@@ -1845,7 +1997,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南女子学院2026年第三批公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-27。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-27。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -1871,7 +2023,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -1881,6 +2033,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -1891,7 +2044,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南城市学院2026年第二批公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-27。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-27。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -1917,7 +2070,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -1927,6 +2080,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -1937,7 +2091,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "南华大学附属第二医院2026年公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-26。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-26。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -1963,7 +2117,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -1973,6 +2127,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -1983,7 +2138,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "岳麓山工业创新中心2026年公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-25。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-25。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -2009,7 +2164,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -2019,6 +2174,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2029,7 +2185,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南财政经济学院2026年第二批专任教师公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-25。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-25。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -2055,7 +2211,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -2065,6 +2221,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2075,7 +2232,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南工艺美术职业大学2026年第二批公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-09。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-09。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -2101,7 +2258,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -2111,6 +2268,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2121,7 +2279,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南省地质院直属事业单位2026年高层次人才公开招聘部分岗位修改报名条件的公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-11-05。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-11-05。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -2147,7 +2305,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -2157,6 +2315,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2167,7 +2326,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南现代物流职业技术学院2026年公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-10-29。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-10-29。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -2193,7 +2352,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -2203,6 +2362,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2213,7 +2373,7 @@
       "date": "2026-11-28",
       "time": "01:01",
       "title": "湖南体育职业学院2026年公开招聘公告",
-      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 9 条公告线索），公告发布日期 2026-10-29。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
+      "summary": "每日自动扫描在「湖南省人社厅 · 事业单位招聘」栏目捕获（该栏目本轮共 11 条公告线索），公告发布日期 2026-10-29。原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。",
       "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
       "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
       "know": "",
@@ -2239,7 +2399,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "9 条"
+          "value": "11 条"
         },
         {
           "label": "核验状态",
@@ -2249,6 +2409,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2291,6 +2452,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2337,6 +2499,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2383,6 +2546,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2429,6 +2593,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2475,6 +2640,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2521,6 +2687,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2567,6 +2734,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2613,6 +2781,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2659,6 +2828,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2705,6 +2875,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2751,6 +2922,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2793,6 +2965,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2835,6 +3008,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2877,6 +3051,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2919,6 +3094,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -2961,6 +3137,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3003,6 +3180,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3045,6 +3223,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3087,6 +3266,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3129,6 +3309,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3171,6 +3352,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3213,6 +3395,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3255,6 +3438,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3297,6 +3481,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3339,6 +3524,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3381,6 +3567,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3423,6 +3610,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3465,6 +3653,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3507,6 +3696,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3549,6 +3739,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3591,6 +3782,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3633,6 +3825,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3675,6 +3868,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3717,6 +3911,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3759,6 +3954,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3801,6 +3997,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3843,6 +4040,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3885,6 +4083,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3927,6 +4126,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -3969,6 +4169,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4011,6 +4212,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4053,6 +4255,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4095,6 +4298,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4137,6 +4341,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4179,6 +4384,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4221,6 +4427,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4263,6 +4470,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4305,6 +4513,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4347,6 +4556,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4389,6 +4599,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4431,6 +4642,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4473,6 +4685,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4515,6 +4728,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4557,6 +4771,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4599,6 +4814,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4641,6 +4857,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4683,6 +4900,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4725,6 +4943,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4767,6 +4986,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4809,6 +5029,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4851,6 +5072,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4893,6 +5115,7 @@
       "status": "",
       "isNew": false,
       "needVerify": true,
+      "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
     },
@@ -4949,6 +5172,7 @@
       "status": "open",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "nvzi-2026"
@@ -5009,6 +5233,7 @@
       "status": "open",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "yuelu-2026"
@@ -5069,6 +5294,7 @@
       "status": "open",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "caijing-2026"
@@ -5120,6 +5346,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-03"
@@ -5171,6 +5398,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-17"
@@ -5222,6 +5450,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-01"
@@ -5282,6 +5511,7 @@
       "status": "closing",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "csu-lib-2026"
@@ -5334,6 +5564,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-02"
@@ -5385,11 +5616,109 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-04"
       },
       "detailLabel": "查看考点拆解"
+    },
+    {
+      "id": "AF-AF-07",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-11-17",
+      "time": "",
+      "title": "湖南本地风险实例：小红书「湖南省植物园招聘」等帖实为卖课引流，记者向 12 家单位求证 0 家在招聘",
+      "summary": "2026 年 10 月，一位求职者看到小红书账号发布「湖南省植物园」招聘后留言私信，被引导添加微信，先后支付 397 元课程费与 7600 元升级课费用。澎湃新闻记者以求职者身份随机联系 10 个平台招聘信息账号，被引导添加 8 家培训机构的 10 位老师企业微信；向招聘信息中提及的 12 家单位求证，12 家均称目前没有招聘需求，其中 4 个岗位所属机构根本不存在。",
+      "why": "虚构本地事业编岗位引流卖课",
+      "tip": "本站「招考信息」板块只收录可回溯到政府官网原文链接的公告；凡要求加微信、先买课的「岗位」，一律不收录。",
+      "know": "",
+      "source": "澎湃新闻 / 腾讯新闻《「事业编」招聘帖批量出现，是假招聘、真卖课？》",
+      "sourceUrl": "https://news.qq.com/rain/a/20261117A03G4500",
+      "sourceType": "权威媒体",
+      "sourceCount": 1,
+      "score": 88,
+      "heatLabel": "可信等级",
+      "tags": [
+        "澎湃新闻 / 华商报调查",
+        "本地风险实例",
+        "湖南",
+        "长沙",
+        "假招聘",
+        "卖课"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "澎湃新闻 / 华商报调查"
+        },
+        {
+          "label": "日期",
+          "value": "2026-11-17"
+        },
+        {
+          "label": "风险类型",
+          "value": "虚构本地事业编岗位引流卖课"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "B 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
+    },
+    {
+      "id": "AF-AF-03",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-11-16",
+      "time": "",
+      "title": "监管列出公考培训广告红线：禁止「上岸经验帖」变相广告、虚构通过率与制造焦虑",
+      "summary": "《关于规范公考培训广告发布的合规提示》要求：宣传数据、成绩、师资必须真实可查；严禁「第一 / 最强」等绝对化用语，严禁假借公务员主管部门、招录机关、人事考试机构名义，严禁虚构上岸率、进面率、考题命中率、押题成功率，严禁「保过 / 包上岸」等承诺，禁止以焦虑话术诱导报名；以「上岸经验帖」「备考干货」形式发布的广告必须显著标注「广告」，AI 生成素材需标识。抖音、小红书、视频号等平台账号被列为重点自查载体。",
+      "why": "伪装成经验分享的商业软广 / 虚构通过率数据",
+      "tip": "把「进面率 79%」「押中真题」「内部资料」当作风险信号，而不是可信度证明。",
+      "know": "",
+      "source": "烟台市莱山区市场监督管理局《关于规范公考培训广告发布的合规提示》",
+      "sourceUrl": "https://iapp.laishanrongmei.cn/share/YS0yNDUtNDU1OTAyNjU.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 93,
+      "heatLabel": "可信等级",
+      "tags": [
+        "烟台市莱山区市场监督管理局",
+        "监管合规提示",
+        "监管提示",
+        "小红书",
+        "虚构数据"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "烟台市莱山区市场监督管理局"
+        },
+        {
+          "label": "日期",
+          "value": "2026-11-16"
+        },
+        {
+          "label": "风险类型",
+          "value": "伪装成经验分享的商业软广 / 虚构通过率数据"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "A 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
     },
     {
       "id": "T-ht-14",
@@ -5437,6 +5766,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-14"
@@ -5489,6 +5819,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-11"
@@ -5549,11 +5880,108 @@
       "status": "closed",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "meteo-2027"
       },
       "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "AF-AF-02",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-11-08",
+      "time": "",
+      "title": "多部门集中打假：内蒙古自治区档案馆等澄清虚假招聘，教育部发布求职防骗提示",
+      "summary": "11 月 8 日，内蒙古自治区档案馆通过「内蒙古档案」公众号声明，网传相关招聘与该馆无关，提醒对非官方渠道转发的通知仔细甄别核实；四川省气象局、苏州市水务局等此前亦发布声明澄清虚假招聘信息。教育部同期提示：一些不法分子冒用用人单位名义散布虚假招聘信息，制造、贩卖焦虑，巧立名目收取费用，提醒毕业生和家长通过正规渠道求职。",
+      "why": "冒用用人单位名义散布虚假招聘、制造焦虑并收费",
+      "tip": "看到「不限专业、就近分配、有编制」的岗位帖，先到招录单位官网或官方公众号检索同名公告；检索不到即视为可疑。",
+      "know": "",
+      "source": "新京报《考编培训乱象调查》汇总多份官方声明（2026-11-30 报道）",
+      "sourceUrl": "https://news.qq.com/rain/a/20261130A07M1700",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 93,
+      "heatLabel": "可信等级",
+      "tags": [
+        "教育部 / 多地官方机构",
+        "官方澄清",
+        "官方澄清",
+        "教育部",
+        "虚假招聘"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "教育部 / 多地官方机构"
+        },
+        {
+          "label": "日期",
+          "value": "2026-11-08"
+        },
+        {
+          "label": "风险类型",
+          "value": "冒用用人单位名义散布虚假招聘、制造焦虑并收费"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "A 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
+    },
+    {
+      "id": "AF-AF-01",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-11-04",
+      "time": "",
+      "title": "海关总署：从未委托、授权任何第三方通过自媒体发布公务员录用 / 事业单位招聘信息",
+      "summary": "声明指出，近期有不法分子冒充海关总署、直属海关和隶属海关名义，通过网络平台发布虚假海关招聘职位（岗位）信息实施诈骗。全国海关从未委托、授权第三方中介机构、营利性组织或个人通过自媒体平台发布公务员录用、事业单位公开招聘信息。",
+      "why": "冒名发布虚假招聘职位实施诈骗",
+      "tip": "凡自称「海关系统内推 / 内部名额」的帖子一律不信；以海关总署官网及「海关发布」微信公众号为准。",
+      "know": "",
+      "source": "新京报《考编培训乱象调查》转述海关总署人事教育司严正声明（2026-11-30 报道）",
+      "sourceUrl": "https://news.qq.com/rain/a/20261130A07M1700",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 93,
+      "heatLabel": "可信等级",
+      "tags": [
+        "海关总署人事教育司",
+        "部委严正声明",
+        "中央部委",
+        "虚假招聘",
+        "冒名"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "海关总署人事教育司"
+        },
+        {
+          "label": "日期",
+          "value": "2026-11-04"
+        },
+        {
+          "label": "风险类型",
+          "value": "冒名发布虚假招聘职位实施诈骗"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "A 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
     },
     {
       "id": "N-hmlc-2026",
@@ -5609,6 +6037,7 @@
       "status": "open",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "hmlc-2026"
@@ -5667,6 +6096,7 @@
       "status": "closed",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "hn-art-2026"
@@ -5727,11 +6157,60 @@
       "status": "closed",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "xzgjj-2026"
       },
       "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "AF-AF-04",
+      "type": "safety",
+      "typeLabel": "官方辟谣",
+      "date": "2026-10-30",
+      "time": "",
+      "title": "官方考录公告自带防骗提醒：不轻信任何机构或个人发布的招考信息，不委托任何机构办辅导班",
+      "summary": "《广东省 2027 年考试录用公务员公告》「特别提醒」明确：自觉规范自身网络言行，不发布虚假信息，不轻信任何机构或者个人发布的招考信息；本次招考不举办、不委托任何机构或者个人举办考试辅导培训班，社会上任何以公务员考试命题组、专门培训机构等名义举办的辅导班、辅导网站或出版物均与本次考试组织方无关；请理性对待含有或暗示「官方真题」「官方标答」「评分细则」「押题」「命题人员参与」「面试考官参与」等误导性宣传，或「包过」「保证」等承诺。",
+      "why": "「官方真题 / 押题 / 命题人员参与 / 包过」类误导宣传",
+      "tip": "这条提醒适用于所有省份。任何声称「有内部真题 / 考官参与」的内容，都与招录组织方无关。",
+      "know": "",
+      "source": "广东省 2027 年考试录用公务员公告（阳江滨海新区政务网转载）",
+      "sourceUrl": "http://www.yjgx.gov.cn/zwgk/gwyzk/content/post_993439.html",
+      "sourceType": "官方",
+      "sourceCount": 1,
+      "score": 93,
+      "heatLabel": "可信等级",
+      "tags": [
+        "中共广东省委组织部 / 广东省人力资源和社会保障厅",
+        "招录公告特别提醒",
+        "官方公告",
+        "押题",
+        "包过"
+      ],
+      "kpis": [
+        {
+          "label": "发布主体",
+          "value": "中共广东省委组织部 / 广东省人力资源和社会保障厅"
+        },
+        {
+          "label": "日期",
+          "value": "2026-10-30"
+        },
+        {
+          "label": "风险类型",
+          "value": "「官方真题 / 押题 / 命题人员参与 / 包过」…"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "A 级 · 已核验来源",
+      "ref": {
+        "kind": "anchor",
+        "id": "anti-fraud"
+      },
+      "detailLabel": "查看防骗专区"
     },
     {
       "id": "N-gk-2027",
@@ -5787,6 +6266,7 @@
       "status": "exam-soon",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "gk-2027"
@@ -5843,6 +6323,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "cs-sydw-2026-1"
@@ -5898,6 +6379,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "cs-edu-2026-3"
@@ -5950,6 +6432,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-15"
@@ -6001,6 +6484,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "cs-health-2026"
@@ -6052,6 +6536,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-05"
@@ -6104,6 +6589,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-16"
@@ -6155,6 +6641,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-08"
@@ -6206,6 +6693,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-12"
@@ -6258,6 +6746,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-10"
@@ -6309,6 +6798,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-06"
@@ -6360,6 +6850,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-07"
@@ -6411,6 +6902,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-09"
@@ -6462,6 +6954,7 @@
       "status": "",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "topic",
         "id": "ht-13"
@@ -6521,6 +7014,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-湖南省津市监狱-027"
@@ -6580,6 +7074,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-湖南省无线电监测-002"
@@ -6639,6 +7134,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-湖南省潭州监狱-040"
@@ -6698,6 +7194,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-长沙市审计局-046"
@@ -6757,6 +7254,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-长沙市城镇集体工-049"
@@ -6816,6 +7314,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-长沙市芙蓉区区直-057"
@@ -6875,6 +7374,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-长沙市天心区所属-059"
@@ -6934,6 +7434,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-长沙市天心区所属-061"
@@ -6993,6 +7494,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-中共长沙市开福区-063"
@@ -7052,6 +7554,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-长沙市望城区所属-070"
@@ -7111,6 +7614,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-宁乡市市直机关-092"
@@ -7170,6 +7674,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-宁乡市所属参照公-094"
@@ -7229,6 +7734,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-宁乡市乡镇机关-096"
@@ -7288,6 +7794,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "position",
         "id": "GWY26-宁乡市乡镇机关-098"
@@ -7348,6 +7855,7 @@
       "status": "archived",
       "isNew": false,
       "needVerify": false,
+      "verifiedLabel": "",
       "ref": {
         "kind": "notice",
         "id": "gwy-2026-hunan"

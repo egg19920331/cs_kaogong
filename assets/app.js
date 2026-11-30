@@ -124,7 +124,6 @@
     el("hero-desc", esc(D.meta.description));
     el("hero-meta",
       '<span>覆盖窗口 ' + esc(D.meta.dataWindow) + "</span>" +
-      '<span>视觉参考 aihot.news</span>' +
       '<span>纯静态 · 可直接部署</span>');
     var cards = [
       { n: D.notices.filter(function (x) { return x.status === "open" || x.status === "closing"; }).length, l: "正在 / 即将截止的公告", gold: true },
@@ -141,7 +140,7 @@
       "</b> 在浏览器内实时重算，<b>无需后台或定时任务</b>；新增公告需重新生成页面才会出现。");
     $("snapshot-badge").textContent = "数据快照 " + D.meta.snapshotDate + " " + D.meta.snapshotTime +
       (IS_PREVIEW ? " · 预览 " + TODAY : " · 时间字段已自更新");
-    el("footer-disclaimer", D.meta.disclaimer + " 视觉：" + D.meta.visualCredit);
+    el("footer-disclaimer", D.meta.disclaimer);
     el("policy-daily", D.meta.dailyCron + "，扫描 1—2 类信源并增量更新。");
     el("policy-weekly", D.meta.weeklyCron + "，扫描 3、4 类信源并更新知识结构与答疑 Skill。");
   }
@@ -201,12 +200,12 @@
     });
   }
 
-  /* ---------------- live feed：aihot.news 式按日期分组的资讯流 ---------------- */
+  /* ---------------- live feed：按日期分组的资讯流 ---------------- */
   var FEED_TYPES = [
     { v: "all", l: "全部" }, { v: "notice", l: "招考公告" }, { v: "position", l: "岗位速递" },
     { v: "topic", l: "热议考点" }, { v: "scan", l: "信源捕获" }, { v: "insight", l: "数据洞察" },
     { v: "knowledge", l: "知识结构" }, { v: "alert", l: "时间节点" }, { v: "skill", l: "Skill 更新" },
-    { v: "schedule", l: "今日日程" }
+    { v: "schedule", l: "今日日程" }, { v: "safety", l: "官方辟谣" }
   ];
   var FEED_RANGES = [
     { v: "7", l: "近 7 天" }, { v: "30", l: "近 30 天" },
@@ -214,7 +213,8 @@
   ];
   var FEED_CLASS = {
     notice: "n", position: "p", topic: "t", scan: "s",
-    insight: "i", knowledge: "k", alert: "a", skill: "sk", schedule: "sc"
+    insight: "i", knowledge: "k", alert: "a", skill: "sk", schedule: "sc",
+    safety: "sf"
   };
 
   /* ============ 零依赖自更新引擎 ============
@@ -622,6 +622,7 @@
           (x.isNew ? '<span class="fi-new">NEW</span>' : "") +
           (x.preranked ? '<span class="fi-prerank">预排期 · 非实时公告</span>' : "") +
           (x.needVerify ? '<span class="fi-verify">线索池 · 待官方核验</span>' : "") +
+          (x.verifiedLabel ? '<span class="fi-verified">✓ ' + esc(x.verifiedLabel) + '</span>' : "") +
           (x.time ? '<span class="fi-clock">' + esc(x.time) + ' 捕获</span>' : "") +
         '</div>' +
         '<h3 class="fi-title">' + esc(x.title) + '</h3>' +
@@ -1005,13 +1006,74 @@
   function renderSources() {
     var list = D.sources.filter(function (s) { return state.sources.type === "all" || s.type === state.sources.type; });
     el("source-count", list.length + " / " + D.sources.length + " 个");
-    var short = { "官方": "GOV", "官方大纲": "DOC", "官方职位表": "XLS", "机构": "ORG", "社媒": "SOC", "真题": "Q", "职位表转录": "DB" };
+    var short = { "官方": "GOV", "官方大纲": "DOC", "官方职位表": "XLS", "机构": "ORG", "社媒": "SOC", "真题": "Q", "职位表转录": "DB", "官方辟谣": "SAFE" };
     el("source-list", list.map(function (s) {
       return '<div class="source-item"><div class="src-icon ' + esc(s.type) + '">' + esc(short[s.type] || "SRC") + "</div>" +
         '<div class="src-body"><div class="src-name">' + link(s.url, s.name) + '<span class="src-auth">' + esc(s.authority) + "</span></div>" +
         '<div class="src-usage">' + esc(s.usage) + "</div>" +
         '<div class="src-bottom"><span>类型 <b>' + esc(s.type) + "</b></span><span>用于板块 <b>" + esc(s.section) + "</b></span><span>扫描 <b>" + esc(s.freq) + "</b></span></div></div></div>";
     }).join(""));
+  }
+
+  /* ---------------- 官方辟谣 / 防骗提醒 ---------------- */
+  function renderFeedSafety() {
+    var box = $("feed-safety");
+    if (!box) return;
+    var list = D.antiFraud || [];
+    if (!list.length) { box.hidden = true; return; }
+    var top = list.slice().sort(function (a, b) {
+      return String(b.date).localeCompare(String(a.date));
+    }).slice(0, 2);
+    box.hidden = false;
+    el("feed-safety",
+      '<div class="sf-icon" aria-hidden="true">!</div>' +
+      '<div class="sf-body"><div class="sf-title">官方防骗提醒 · 共 ' + list.length + ' 条已核验来源</div>' +
+        '<div class="sf-lines">' + top.map(function (a) {
+          return '<div class="sf-line">' + esc(a.date) + ' · ' + esc(a.org) + '：' + esc(a.title) + '</div>';
+        }).join("") + '</div></div>' +
+      '<button class="sf-btn" type="button" id="sf-go">查看全部 →</button>');
+    $("sf-go").addEventListener("click", function () {
+      setView("sources", { anchor: "anti-fraud" });
+    });
+  }
+
+  function renderAntiFraud() {
+    var list = D.antiFraud || [];
+    el("af-intro", (D.meta && D.meta.antiFraudIntro) || "");
+    el("af-count", list.length + " 条");
+    var chk = D.antiFraudCheck;
+    var pend = (D.scanSummary && D.scanSummary.antiFraudPending) || 0;
+    var status = chk
+      ? '<span class="af-ok">✓ ' + chk.ok + ' / ' + chk.total + ' 条原文链接可访问</span>' +
+        '<span class="af-when">最近巡检 ' + esc(chk.checkedAt) + '</span>'
+      : '<span class="af-when">尚未执行链接巡检（运行 python3 scripts/update_data.py daily 后生成）</span>';
+    if (pend) status += '<span class="af-pending">' + pend + ' 条辟谣线索在人工核对池</span>';
+    el("af-status", status);
+
+    el("af-list", list.map(function (a) {
+      var links = (a.sourceUrl ? link(a.sourceUrl, "原文 ↗", "af-link") : "") +
+        (a.officialUrl ? link(a.officialUrl, "官方主站 ↗", "af-link") : "");
+      return '<article class="af-card">' +
+        '<div class="af-top"><span class="af-level lv-' + esc(a.level) + '">' + esc(a.level) + ' 级</span>' +
+          '<span class="af-cat">' + esc(a.category) + '</span>' +
+          '<span class="af-date">' + esc(a.date) + '</span></div>' +
+        '<h4 class="af-title">' + esc(a.title) + '</h4>' +
+        '<div class="af-org">' + esc(a.org) + (a.dateNote ? ' · ' + esc(a.dateNote) : '') + '</div>' +
+        (a.levelNote ? '<div class="af-levelnote">' + esc(a.levelNote) + '</div>' : "") +
+        (a.risk ? '<div class="af-risk"><b>风险</b>' + esc(a.risk) + '</div>' : "") +
+        (a.summary ? '<p class="af-summary">' + esc(a.summary) + '</p>' : "") +
+        (a.advice ? '<div class="af-advice"><b>怎么做</b>' + esc(a.advice) + '</div>' : "") +
+        '<div class="af-foot"><span class="af-src">' + esc(a.sourceName) + '</span>' +
+          '<span class="af-verified">✓ ' + esc(a.verifiedNote) + '</span>' + links + '</div>' +
+      '</article>';
+    }).join(""));
+
+    var cl = D.antiFraudChecklist || [];
+    el("af-checklist", '<h4 class="subhead">辨伪清单 · 新增信源前的准入检查</h4>' +
+      '<div class="af-cl-grid">' + cl.map(function (x, i) {
+        return '<div class="af-cl"><span class="af-cl-n">' + String(i + 1).padStart(2, "0") + '</span>' +
+          '<div><b>' + esc(x.title) + '</b><p>' + esc(x.desc) + '</p></div></div>';
+      }).join("") + '</div>');
   }
 
   /* ---------------- scan panel ---------------- */
@@ -1237,6 +1299,7 @@
   renderCountdowns();
   renderFeedStatus();
   renderFeedFilters();
+  renderFeedSafety();
   bindFeedEvents();
   renderFeed();
   renderUpdateLog();
@@ -1246,6 +1309,7 @@
   renderKnowledge();
   renderSkill();
   renderSourceFilters(); renderSources();
+  renderAntiFraud();
   renderScanPanel();
   initSidebar();
   runSearch("");
