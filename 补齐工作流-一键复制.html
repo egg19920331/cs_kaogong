@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>补齐 daily.yml · 一键复制</title>
+<style>
+  body{margin:0;padding:28px;background:#faf9f6;color:#182024;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+  .wrap{max-width:860px;margin:0 auto}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:#6a7478;font-size:13px;margin-bottom:22px}
+  .box{background:#fff;border:1px solid rgba(24,32,36,.12);border-radius:14px;padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(24,32,36,.04)}
+  .tag{display:inline-block;background:#fdf1e9;color:#b3402a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;margin-bottom:10px}
+  ol{margin:8px 0 0;padding-left:22px}
+  li{margin:9px 0}
+  code{background:#f2f2ed;padding:2px 6px;border-radius:5px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all}
+  .btn{display:inline-block;background:#a97f34;color:#fff;border:0;border-radius:10px;padding:11px 22px;font-size:14px;font-weight:700;cursor:pointer}
+  .btn:hover{background:#8f6a28}
+  .msg{margin-left:12px;font-size:13px;color:#2f6b62;font-weight:600}
+  textarea{width:100%;height:230px;box-sizing:border-box;margin-top:12px;padding:12px;border:1px solid rgba(24,32,36,.16);border-radius:10px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px;line-height:1.45;background:#fbfaf7;color:#26333a;resize:vertical}
+  a{color:#a97f34}
+  .warn{background:#fdf1e9;border-color:rgba(179,64,42,.25)}
+  .small{font-size:12.5px;color:#6a7478}
+</style></head><body><div class="wrap">
+<h1>补齐 <code>.github/workflows/daily.yml</code></h1>
+<div class="sub">你的仓库其他文件都在，唯独这个定时任务文件没传上去，所以 8 点没有扫描。</div>
+
+<div class="box warn">
+  <span class="tag">诊断结果</span>
+  <div>仓库 <code>egg19920331/cs_kaogong</code> 的 <code>main</code> 分支上，<code>.github/workflows/daily.yml</code> 返回 404（文件不存在）；Actions 页面只有一条 GitHub Pages 部署记录，没有任何「湘考雷达 · 自动更新」运行。</div>
+  <div class="small" style="margin-top:8px">原因：浏览器拖拽上传时会忽略以点开头的隐藏文件夹 <code>.github</code>。<code>scripts/</code>、<code>data/</code>、<code>assets/</code>、<code>index.html</code> 均已上传成功，只差这一个文件。</div>
+</div>
+
+<div class="box">
+  <b>三步补齐（约 2 分钟，纯网页操作）</b>
+  <ol>
+    <li>先点下面的按钮复制完整内容。</li>
+    <li>打开 <a href="https://github.com/egg19920331/cs_kaogong/new/main" target="_blank" rel="noopener">github.com/egg19920331/cs_kaogong/new/main</a>（GitHub 的「新建文件」页），在<b>文件名输入框</b>里填：<br><code>.github/workflows/daily.yml</code><br><span class="small">斜杠会自动创建两级目录，点开头的目录名在这里是允许的。</span></li>
+    <li>把复制的内容粘进正文编辑区，拉到页面底部点绿色 <b>Commit changes</b>。</li>
+  </ol>
+</div>
+
+<div class="box">
+  <button class="btn" id="copy">复制完整工作流内容</button><span class="msg" id="msg"></span>
+  <textarea id="src" readonly># 湘考雷达 · 每日 / 每周自动更新
+#
+# 这是让静态页面「内容」也每天变新所需的唯一额外文件。
+# 不需要服务器、数据库、后端、API 密钥，也不需要你的电脑开机。
+# 把整个项目放进 GitHub 仓库，启用 Actions 即可；UTC 00:00 = 北京时间 08:00。
+#
+# 页面本身（index.html）是零依赖单文件，即使没有这个工作流也能正常显示，
+# 且会自动重算倒计时 / 状态 / 日期分组 / 预排期日程。这个工作流只负责
+# 「扫描官方信源 → 重建 index.html → 推回仓库」这一件浏览器做不到的事。
+
+name: 湘考雷达 · 自动更新
+
+on:
+  schedule:
+    - cron: &quot;0 0 * * *&quot;   # 每日 08:00（Asia/Shanghai）
+    - cron: &quot;0 1 * * 1&quot;   # 每周一 09:00（Asia/Shanghai），额外重算知识结构与 Skill
+  workflow_dispatch:      # 允许在 Actions 页面手动点一次
+    inputs:
+      mode:
+        description: 运行模式
+        required: false
+        default: daily
+        type: choice
+        options: [daily, weekly]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: csgk-auto-update
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: &quot;3.11&quot;
+
+      - name: 安装依赖
+        run: pip install --quiet requests beautifulsoup4 pandas openpyxl
+
+      - name: 判定本次模式
+        id: mode
+        run: |
+          if [ -n &quot;${{ github.event.inputs.mode }}&quot; ]; then
+            echo &quot;value=${{ github.event.inputs.mode }}&quot; &gt;&gt; &quot;$GITHUB_OUTPUT&quot;
+          elif [ &quot;${{ github.event.schedule }}&quot; = &quot;0 1 * * 1&quot; ]; then
+            echo &quot;value=weekly&quot; &gt;&gt; &quot;$GITHUB_OUTPUT&quot;
+          else
+            echo &quot;value=daily&quot; &gt;&gt; &quot;$GITHUB_OUTPUT&quot;
+          fi
+
+      - name: 扫描权威信源并重建单文件页面
+        # update_data.py 内部会依次：扫描 → 写 inbox.json / scan-log.json
+        # → 更新快照日 → 调 build_data.py（重建信息流 + site-data + index.html）
+        run: python3 scripts/update_data.py &quot;${{ steps.mode.outputs.value }}&quot;
+
+      - name: 提交重建结果
+        run: |
+          git config user.name &quot;csgk-bot&quot;
+          git config user.email &quot;csgk-bot@users.noreply.github.com&quot;
+          git add -A
+          if git diff --cached --quiet; then
+            echo &quot;本次无文件变化&quot;
+          else
+            git commit -m &quot;chore: 湘考雷达自动更新 $(date -u +%Y-%m-%dT%H:%MZ)&quot;
+            git push
+          fi
+</textarea>
+  <div class="small" style="margin-top:8px">复制失败时，可点文本框内任意位置，按 Ctrl+A（Mac 为 ⌘A）全选后 Ctrl+C 手动复制。</div>
+</div>
+
+<div class="box">
+  <b>补齐之后</b>
+  <ol>
+    <li>打开 <a href="https://github.com/egg19920331/cs_kaogong/actions" target="_blank" rel="noopener">Actions 页面</a>，左侧会出现「湘考雷达 · 自动更新」。</li>
+    <li>点 <b>Run workflow</b> 手动跑一次 —— <b>定时任务不会补跑今天错过的 8 点</b>，今天必须手动触发，或等到明天 8 点。</li>
+    <li>约 2 分钟后出现绿勾 ✓，回到仓库首页会看到 <code>index.html</code> 等文件更新时间变成刚刚，即整条链路打通。</li>
+  </ol>
+</div>
+
+<div class="box">
+  <b>两个必须检查的开关</b>
+  <ol>
+    <li><b>写权限</b>：Settings → Actions → General → Workflow permissions → 选 <b>Read and write permissions</b> → Save。没开的话自动更新能跑但最后一步「提交回仓库」会失败。</li>
+    <li><b>Actions 允许运行</b>：同一页确认选的是 <b>Allow all actions and reusable workflows</b>。</li>
+  </ol>
+  <div class="small" style="margin-top:10px">补充：工作流里 <code>cron: "0 0 * * *"</code> 用的是 UTC，等于北京时间 08:00，时区没写错。但 UTC 整点是 GitHub 最繁忙时段，定时任务常延迟几十分钟到 1 小时以上，属正常现象；不是没跑。</div>
+</div>
+
+</div>
+<script>
+  document.getElementById('copy').addEventListener('click', async function () {
+    var t = document.getElementById('src');
+    var m = document.getElementById('msg');
+    try {
+      await navigator.clipboard.writeText(t.value);
+      m.textContent = '已复制，去 GitHub 粘贴吧 ✓';
+    } catch (e) {
+      t.focus(); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e2) {}
+      m.textContent = ok ? '已复制，去 GitHub 粘贴吧 ✓' : '请手动全选文本框内容复制';
+    }
+  });
+</script>
+</body></html>

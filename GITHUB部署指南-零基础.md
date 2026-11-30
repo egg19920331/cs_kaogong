@@ -80,7 +80,7 @@ Your site is live at https://你的用户名.github.io/cs-gongkao/
 2. 左侧列表点「**湘考雷达 · 自动更新**」
 3. 右侧点 **Run workflow** 按钮 → 直接点绿色 **Run workflow**
 4. 约 2 分钟后刷新，出现一条带绿勾 ✓ 的运行记录，点进去能看到：
-   「扫描 12 个信源 → 新增线索 N 条 → 重建 index.html」
+   「扫描 14 个信源 → 新增线索 N 条 → 重建 index.html」
 5. 回到仓库首页，会看到 `index.html` 等文件的更新时间变成了刚刚——说明**整条自动链路已打通**
 
 ---

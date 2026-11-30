@@ -34,7 +34,7 @@
   </div>
 </header>
 
-<!-- 左侧模块标签栏：参考 aihot.news 的全高 sticky 侧栏（独立底色 / 右边框 / 图标 + 文字 + 计数） -->
+<!-- 左侧模块标签栏：全高 sticky 侧栏（独立底色 / 右边框 / 图标 + 文字 + 计数） -->
 <aside class="sidebar" id="sidebar" aria-label="模块导航">
   <div class="sb-inner">
     <div class="sb-head">
@@ -88,6 +88,10 @@
 
     <div class="sb-group">
       <div class="sb-group-label">站点</div>
+      <button class="sb-item sb-sub" type="button" data-view="sources" data-anchor="anti-fraud">
+        <svg class="sb-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.6l7 2.8v4.9c0 4.1-2.8 6.6-7 7.9-4.2-1.3-7-3.8-7-7.9V5.4z"/><path d="M10 7.2v4.1M10 13.2v.2"/></svg>
+        <span class="sb-name">防骗提醒</span>
+      </button>
       <button class="sb-item sb-sub" type="button" data-view="sources" data-anchor="policy">
         <svg class="sb-ico" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="M10 5.8V10l2.8 1.8"/></svg>
         <span class="sb-name">更新机制</span>
@@ -142,7 +146,7 @@
     <div class="countdown-strip" id="countdown-strip"></div>
   </section>
 
-  <!-- LIVE FEED：aihot.news 式按日期分组的资讯流 -->
+  <!-- LIVE FEED：按日期分组的资讯流 -->
   <section class="section section-feed" id="feed">
     <div class="section-head">
       <div>
@@ -157,6 +161,9 @@
 
     <!-- 真实更新状态：来自 data/scan-log.json，不是占位文案 -->
     <div class="feed-status" id="feed-status"></div>
+
+    <!-- 官方防骗提醒：常驻提示条，不受信息流分页限制 -->
+    <div class="feed-safety" id="feed-safety" hidden></div>
 
     <div class="feed-toolbar">
       <div class="feed-types" id="feed-types"></div>
@@ -313,6 +320,21 @@
     </div>
     <div class="filters" id="source-filters"></div>
     <div class="source-list" id="source-list"></div>
+
+    <!-- 官方辟谣 / 防骗提醒专区（A 级信源类别） -->
+    <div class="anti-fraud" id="anti-fraud">
+      <div class="af-head">
+        <div>
+          <p class="kicker">07B / ANTI-FRAUD</p>
+          <h3 class="subhead">官方辟谣 · 防骗提醒</h3>
+          <p class="af-intro" id="af-intro"></p>
+        </div>
+        <span class="pill" id="af-count">—</span>
+      </div>
+      <div class="af-status" id="af-status"></div>
+      <div class="af-grid" id="af-list"></div>
+      <div class="af-checklist" id="af-checklist"></div>
+    </div>
 
     <div class="scan-panel" id="scan-panel"></div>
 

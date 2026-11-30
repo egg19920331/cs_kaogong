@@ -99,6 +99,15 @@ python3 scripts/build_data.py         # 重建信息流 + site-data.js / .json +
 
 > **重要**：扫描器抓到的只是线索，不会自动发布到网站。政府官网是唯一报考依据，新公告必须核对原文与附件后才能上线。
 
+### 官方辟谣 / 防骗提醒信源（准入最严）
+
+`content.json` 的 `antiFraud` / `antiFraudChecklist` 由人工维护，`sources` 中 `type=官方辟谣` 的 5 个入口为 A 级。每次 `daily` 会额外做两件事：
+
+1. 用官方哨兵目标识别「声明 / 提示」类标题 → 命中写入 `inbox.json`，标记 `kind=辟谣`、`autoPublish=false`；`--apply` 会显式跳过，不会混进 `notices`。
+2. 巡检 `antiFraud` 每条 `sourceUrl` 的可达性 → 写 `data/anti-fraud-check.json`，页面专区展示巡检结果。
+
+新条目人工上线流程：打开原文 → 核对发布主体、日期、链接 → 补全 `antiFraud` 条目字段（`level` / `sourceName` / `sourceUrl` / `verified` / `verifiedNote`）→ 运行 `python3 scripts/build_data.py`。**不要**把辟谣线索通过 `--apply` 并入 `notices`。重建步骤已改为检查返回码，任一失败即非零退出，避免「工作流绿勾但页面没更新」。
+
 ## 5. 每天自动更新：能零依赖到什么程度
 
 ### 5.0 先把边界说清楚
@@ -147,7 +156,7 @@ python3 scripts/build_data.py         # 重建信息流 + site-data.js / .json +
 python3 scripts/update_data.py daily
 ```
 
-这条命令内部已完成整条链路：扫描 12 个权威信源 → 写 `inbox.json` / `scan-log.json` → 更新快照日 → **自动重建信息流、`site-data.js` 与单文件 `index.html`** → 把新文件提交回仓库。不需要再单独跑 `build_data.py`，也不需要服务器或数据库。
+这条命令内部已完成整条链路：扫描 14 个信源目标（含 2 个官方辟谣哨兵） → 写 `inbox.json` / `scan-log.json` → 更新快照日 → **自动重建信息流、`site-data.js` 与单文件 `index.html`** → 把新文件提交回仓库。不需要再单独跑 `build_data.py`，也不需要服务器或数据库。
 
 平台若从该仓库同步文件，页面上就会显示新的扫描时间、新捕获的线索与更新日志。**抓取到的新公告仍先进线索池**，核对官方原文、补上岗位条件后才会升级为正式条目，不会自动编造。
 
