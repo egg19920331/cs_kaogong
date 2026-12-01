@@ -1302,13 +1302,122 @@
   var LUNAR_1025 = ["2026-12-03","2027-11-22","2028-12-10","2029-11-30","2030-11-20","2031-12-09","2032-11-27","2033-11-16","2034-12-05","2035-11-24","2036-12-12","2037-12-01","2038-11-21","2039-12-10","2040-11-29","2041-11-18","2042-12-07","2043-11-26","2044-12-13","2045-12-03","2046-11-22","2047-12-11","2048-11-30","2049-11-20","2050-12-08","2051-11-27","2052-12-15","2053-12-04","2054-11-24","2055-12-13","2056-12-01","2057-11-21","2058-12-10","2059-11-29","2060-11-17","2061-12-06","2062-11-25","2063-12-14","2064-12-03","2065-11-22","2066-12-11","2067-12-01","2068-11-19","2069-12-08","2070-11-27","2071-12-16","2072-12-04","2073-11-24","2074-12-13","2075-12-02","2076-11-21","2077-12-10","2078-11-29","2079-11-18","2080-12-05","2081-11-25","2082-12-14","2083-12-04","2084-11-22","2085-12-11","2086-11-30","2087-11-19","2088-12-07","2089-11-26","2090-12-15","2091-12-05","2092-11-24","2093-12-13","2094-12-02","2095-11-21","2096-12-09","2097-11-28","2098-11-17","2099-12-06"];
   /* END LUNAR_1025_TABLE */
 
+  /* 顶部生日烟花：当天首次打开页面时播放 2 秒，烟花下方是祝福语。
+     纯 canvas 粒子，不引入任何库；2 秒后自动淡出并隐藏，不占文档流。
+     prefers-reduced-motion 下只显示祝福语，不播放粒子。 */
+  var FW_PLAYED = "";
+  var FW_DURATION = 2000;
+
+  function launchBirthdayFireworks(dayKey) {
+    var host = $("bd-fw"), canvas = $("bd-fw-canvas");
+    if (!host || !canvas) return;
+    if (FW_PLAYED === dayKey) return;          // 同一天只播一次，避免重复渲染叠加
+    FW_PLAYED = dayKey;
+
+    var reduced = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    var ctx = canvas.getContext ? canvas.getContext("2d") : null;
+    var raf = 0, outTimer = 0, cleanTimer = 0, onResize = null, finished = false;
+
+    host.classList.remove("is-out");
+    host.hidden = false;
+    requestAnimationFrame(function () { if (!finished) host.classList.add("is-on"); });
+
+    function finish() {
+      finished = true;
+      cancelAnimationFrame(raf); clearTimeout(outTimer); clearTimeout(cleanTimer);
+      if (onResize) window.removeEventListener("resize", onResize);
+      host.classList.add("is-out");
+      cleanTimer = setTimeout(function () {
+        if (ctx) ctx.clearRect(0, 0, canvas.width, canvas.height);
+        host.classList.remove("is-on", "is-out");
+        host.hidden = true;
+      }, 320);
+    }
+    outTimer = setTimeout(finish, FW_DURATION);
+    if (reduced || !ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2), W = 0, H = 0;
+    function resize() {
+      W = host.clientWidth; H = host.clientHeight;
+      canvas.width = Math.max(1, Math.round(W * dpr));
+      canvas.height = Math.max(1, Math.round(H * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize(); onResize = resize; window.addEventListener("resize", resize);
+
+    var palette = ["#ffd479", "#ff8f5e", "#ff5f7e", "#79d8ff", "#c39bff", "#fff3c8", "#8ff0b5"];
+    var launchAt = [0, 230, 460, 700, 960, 1220];
+    var launched = 0, t0 = 0, shells = [], sparks = [];
+
+    function launch() {
+      var x = W * (0.14 + Math.random() * 0.72);
+      var ty = H * (0.14 + Math.random() * 0.40);
+      shells.push({ x: x, y: H + 6, ty: ty,
+        vy: -(H - ty) / (14 + Math.random() * 8),
+        color: palette[(Math.random() * palette.length) | 0] });
+    }
+    function burst(x, y, color) {
+      var n = 52 + ((Math.random() * 26) | 0), base = Math.random() * 6.2832;
+      for (var i = 0; i < n; i++) {
+        var a = base + i / n * 6.2832 + (Math.random() - .5) * .2;
+        var sp = 1.4 + Math.random() * 3.3;
+        sparks.push({ x: x, y: y, px: x, py: y,
+          vx: Math.cos(a) * sp, vy: Math.sin(a) * sp,
+          life: 1, decay: .011 + Math.random() * .013,
+          r: 1.2 + Math.random() * 1.6, color: color });
+      }
+      sparks.push({ x: x, y: y, px: x, py: y, vx: 0, vy: 0,
+        life: 1, decay: .06, r: 5.5, color: "#fff8e1", flash: true });
+    }
+
+    function frame(ts) {
+      if (!t0) t0 = ts;
+      var el = ts - t0;
+      while (launched < launchAt.length && el >= launchAt[launched]) { launch(); launched++; }
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalCompositeOperation = "lighter";
+      ctx.lineCap = "round";
+
+      for (var i = shells.length - 1; i >= 0; i--) {
+        var s = shells[i];
+        s.py = s.y; s.y += s.vy;
+        ctx.globalAlpha = .9;
+        ctx.beginPath(); ctx.moveTo(s.x, s.py); ctx.lineTo(s.x, s.y);
+        ctx.strokeStyle = s.color; ctx.lineWidth = 2.4; ctx.stroke();
+        if (s.y <= s.ty) { burst(s.x, s.y, s.color); shells.splice(i, 1); }
+      }
+      for (var j = sparks.length - 1; j >= 0; j--) {
+        var p = sparks[j];
+        p.px = p.x; p.py = p.y;
+        p.x += p.vx; p.y += p.vy;
+        p.vx *= .985; p.vy = p.vy * .985 + .045;
+        p.life -= p.decay;
+        if (p.life <= 0) { sparks.splice(j, 1); continue; }
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.beginPath(); ctx.moveTo(p.px, p.py); ctx.lineTo(p.x, p.y);
+        ctx.strokeStyle = p.color; ctx.lineWidth = p.r; ctx.stroke();
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r * (p.flash ? p.life : .8), 0, 6.2832);
+        ctx.fillStyle = p.color; ctx.fill();
+      }
+      ctx.globalAlpha = 1; ctx.globalCompositeOperation = "source-over";
+      if (!finished) raf = requestAnimationFrame(frame);
+    }
+    raf = requestAnimationFrame(frame);
+  }
+
   function renderBirthday() {
     var bar = $("birthday-bar");
     if (!bar) return;
     var p = String(TODAY).split("-");
     var isSolar = (+p[1] === 11 && +p[2] === 19);   // 阳历 11 月 19 日
     var isLunar = LUNAR_1025.indexOf(TODAY) >= 0;   // 农历十月廿五
-    if (!isSolar && !isLunar) { bar.hidden = true; bar.innerHTML = ""; return; }
+    if (!isSolar && !isLunar) {
+      bar.hidden = true; bar.innerHTML = "";
+      var fwOff = $("bd-fw");
+      if (fwOff) { fwOff.hidden = true; fwOff.classList.remove("is-on", "is-out"); }
+      return;
+    }
 
     var sub, mark;
     if (isSolar && isLunar) {
@@ -1336,6 +1445,7 @@
         '<span class="bd-sub">' + esc(sub) + '</span></span>' +
       '<span class="bd-mark">' + esc(mark) + '</span>';
     bar.hidden = false;
+    launchBirthdayFireworks(TODAY);
   }
 
   /* ---------------- boot ---------------- */
