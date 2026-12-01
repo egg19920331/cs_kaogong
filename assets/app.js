@@ -461,7 +461,7 @@
       if (n.date !== NOW.date) {
         NOW = n; TODAY = n.date; STALE = Math.max(0, dateDiff(SNAPSHOT, TODAY));
         SCH_CACHE = {}; applyDailyRefresh();
-        renderHero(); renderCountdowns(); renderFeedStatus(); renderFeedFilters();
+        renderHero(); renderBirthday(); renderCountdowns(); renderFeedStatus(); renderFeedFilters();
         renderFeed(); renderNotices(); renderPositions(); renderScanPanel();
       } else {
         NOW = n;
@@ -1292,10 +1292,57 @@
     setView(VIEWS.indexOf(initial) >= 0 ? initial : "feed", { fromHash: true, noScroll: true });
   }
 
+  /* ---------------- birthday ---------------- */
+  /* 农历十月廿五 → 阳历日期对照表（2026—2099，74 年）。
+     生成方式：lunardate 0.2.2 的 LunarDate(y, 10, 25).toSolarDate()；
+     再用 lunarcalendar 的 Converter.Lunar2Solar / Solar2Lunar 双向交叉验证，
+     并做「阳历 → 农历」反向自洽校验，74 年零不一致。
+     表内联于此：不依赖外部库、不需要每日重建、不受快照日影响。 */
+  /* BEGIN LUNAR_1025_TABLE */
+  var LUNAR_1025 = ["2026-12-03","2027-11-22","2028-12-10","2029-11-30","2030-11-20","2031-12-09","2032-11-27","2033-11-16","2034-12-05","2035-11-24","2036-12-12","2037-12-01","2038-11-21","2039-12-10","2040-11-29","2041-11-18","2042-12-07","2043-11-26","2044-12-13","2045-12-03","2046-11-22","2047-12-11","2048-11-30","2049-11-20","2050-12-08","2051-11-27","2052-12-15","2053-12-04","2054-11-24","2055-12-13","2056-12-01","2057-11-21","2058-12-10","2059-11-29","2060-11-17","2061-12-06","2062-11-25","2063-12-14","2064-12-03","2065-11-22","2066-12-11","2067-12-01","2068-11-19","2069-12-08","2070-11-27","2071-12-16","2072-12-04","2073-11-24","2074-12-13","2075-12-02","2076-11-21","2077-12-10","2078-11-29","2079-11-18","2080-12-05","2081-11-25","2082-12-14","2083-12-04","2084-11-22","2085-12-11","2086-11-30","2087-11-19","2088-12-07","2089-11-26","2090-12-15","2091-12-05","2092-11-24","2093-12-13","2094-12-02","2095-11-21","2096-12-09","2097-11-28","2098-11-17","2099-12-06"];
+  /* END LUNAR_1025_TABLE */
+
+  function renderBirthday() {
+    var bar = $("birthday-bar");
+    if (!bar) return;
+    var p = String(TODAY).split("-");
+    var isSolar = (+p[1] === 11 && +p[2] === 19);   // 阳历 11 月 19 日
+    var isLunar = LUNAR_1025.indexOf(TODAY) >= 0;   // 农历十月廿五
+    if (!isSolar && !isLunar) { bar.hidden = true; bar.innerHTML = ""; return; }
+
+    var sub, mark;
+    if (isSolar && isLunar) {
+      sub = "今天既是阳历 11 月 19 日，也恰逢农历十月廿五 · 双喜同日";
+      mark = "双喜同日";
+    } else if (isSolar) {
+      sub = "阳历 11 月 19 日 · 湘考雷达";
+      mark = "11 · 19";
+    } else {
+      sub = "农历十月廿五 · 湘考雷达";
+      mark = "十月廿五";
+    }
+    bar.innerHTML =
+      '<span class="bd-icon" aria-hidden="true">' +
+        '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' +
+          '<path d="M4 20h16M5 20v-6.5c0-1 .8-1.8 1.8-1.8h10.4c1 0 1.8.8 1.8 1.8V20"/>' +
+          '<path d="M5 15.5c1.6 1.4 3.2 1.4 4.7 0 1.5 1.4 3.1 1.4 4.6 0 1.6 1.4 3.2 1.4 4.7 0"/>' +
+          '<path d="M12 8.2V5.5M8.5 8.2V6.4M15.5 8.2V6.4"/>' +
+          '<circle cx="12" cy="4.2" r=".9" fill="currentColor" stroke="none"/>' +
+          '<circle cx="8.5" cy="5.1" r=".7" fill="currentColor" stroke="none"/>' +
+          '<circle cx="15.5" cy="5.1" r=".7" fill="currentColor" stroke="none"/>' +
+        '</svg>' +
+      '</span>' +
+      '<span class="bd-text"><b class="bd-title">祝 盔子女士 生日快乐</b>' +
+        '<span class="bd-sub">' + esc(sub) + '</span></span>' +
+      '<span class="bd-mark">' + esc(mark) + '</span>';
+    bar.hidden = false;
+  }
+
   /* ---------------- boot ---------------- */
   applyDailyRefresh();
   loadLive();
   renderHero();
+  renderBirthday();
   renderCountdowns();
   renderFeedStatus();
   renderFeedFilters();
