@@ -11,6 +11,12 @@
 </head>
 <body>
 
+<!-- 生日烟花浮层：仅阳历 11/19 与农历十月廿五当天由 JS 触发，播放 2 秒后自动淡出移除，不占文档流 -->
+<div class="bd-fw" id="bd-fw" hidden aria-live="polite">
+  <canvas class="bd-fw-canvas" id="bd-fw-canvas" aria-hidden="true"></canvas>
+  <div class="bd-fw-wish">祝盔子女士生日快乐</div>
+</div>
+
 <header class="topbar" id="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top" aria-label="湘考雷达首页">
