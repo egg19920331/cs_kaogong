@@ -5,7 +5,7 @@
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
     "snapshotDate": "2026-12-01",
-    "snapshotTime": "20:05",
+    "snapshotTime": "20:36",
     "dataWindow": "2026-11-28 ~ 2027-11-28（未来 1 年）",
     "hotWindow": "近 1 年（2025-11-28 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
@@ -13,7 +13,7 @@
     "weeklyCron": "每周一 09:00（Asia/Shanghai）扫描 3、4 类信源并更新知识结构与答疑 Skill",
     "disclaimer": "本站为资讯聚合与备考参考，不构成报考依据。招录条件、时间、岗位以招录机关官方网站发布的公告及附件为准；第三方站点内容仅作线索，请点击「原文」核验。 凡要求加微信、先付费、承诺「内部名额 / 保过」的岗位信息，本站一律不收录。",
     "antiFraudIntro": "本区只收录已人工核对来源的官方声明、监管提示、执法通报与权威媒体调查。发布主体、日期、原文链接均逐条标注；扫描器命中的新线索先进人工核对池，不自动发布。",
-    "generatedAt": "2026-12-01 12:05:01"
+    "generatedAt": "2026-12-01 12:36:57"
   },
   "statusMap": {
     "open": {
@@ -7955,7 +7955,7 @@
     }
   ],
   "antiFraudCheck": {
-    "checkedAt": "2026-12-01 20:05",
+    "checkedAt": "2026-12-01 20:36",
     "total": 7,
     "ok": 6,
     "items": [
@@ -8013,12 +8013,12 @@
   },
   "scanSummary": {
     "lastScan": {
-      "time": "2026-12-01 20:05:01 +0800",
+      "time": "2026-12-01 20:36:57 +0800",
       "mode": "daily",
       "targets": 14,
-      "ok": 7,
-      "failed": 7,
-      "newCandidates": 4,
+      "ok": 8,
+      "failed": 6,
+      "newCandidates": 0,
       "antiFraudCandidates": 0,
       "results": [
         {
@@ -8026,7 +8026,7 @@
           "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
           "ok": true,
           "candidates": 20,
-          "new": 2,
+          "new": 0,
           "alerts": 0
         },
         {
@@ -8050,8 +8050,10 @@
         {
           "name": "红星网",
           "url": "https://www.hxw.gov.cn/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.hxw.gov.cn', port=80): Read timed out."
+          "ok": true,
+          "candidates": 11,
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "国家公务员局",
@@ -8082,7 +8084,7 @@
           "url": "https://www.gaoxiaojob.com/",
           "ok": true,
           "candidates": 40,
-          "new": 2,
+          "new": 0,
           "alerts": 0
         },
         {
@@ -8167,7 +8169,7 @@
     "antiFraudPending": 0
   },
   "feed": {
-    "generatedAt": "2026-12-01 12:05:01",
+    "generatedAt": "2026-12-01 12:36:57",
     "snapshotDate": "2026-12-01",
     "total": 169,
     "byType": {
@@ -8213,12 +8215,12 @@
       "2026-01-13": 15
     },
     "lastScan": {
-      "time": "2026-12-01 20:05:01 +0800",
+      "time": "2026-12-01 20:36:57 +0800",
       "mode": "daily",
       "targets": 14,
-      "ok": 7,
-      "failed": 7,
-      "newCandidates": 4,
+      "ok": 8,
+      "failed": 6,
+      "newCandidates": 0,
       "antiFraudCandidates": 0,
       "results": [
         {
@@ -8226,7 +8228,7 @@
           "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
           "ok": true,
           "candidates": 20,
-          "new": 2,
+          "new": 0,
           "alerts": 0
         },
         {
@@ -8250,8 +8252,10 @@
         {
           "name": "红星网",
           "url": "https://www.hxw.gov.cn/",
-          "ok": false,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.hxw.gov.cn', port=80): Read timed out."
+          "ok": true,
+          "candidates": 11,
+          "new": 0,
+          "alerts": 0
         },
         {
           "name": "国家公务员局",
@@ -8282,7 +8286,7 @@
           "url": "https://www.gaoxiaojob.com/",
           "ok": true,
           "candidates": 40,
-          "new": 2,
+          "new": 0,
           "alerts": 0
         },
         {
@@ -8326,6 +8330,121 @@
       }
     },
     "updateLog": [
+      {
+        "time": "2026-12-01 20:36:57 +0800",
+        "mode": "daily",
+        "targets": 14,
+        "ok": 8,
+        "failed": 6,
+        "newCandidates": 0,
+        "antiFraudCandidates": 0,
+        "results": [
+          {
+            "name": "湖南省人社厅 · 事业单位招聘",
+            "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+            "ok": true,
+            "candidates": 20,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "长沙市人社局 · 事业单位招考",
+            "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+            "ok": false,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "湖南省人民政府 · 考录招聘信息",
+            "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+            "ok": false,
+            "reason": "HTTP 200 (142 bytes)"
+          },
+          {
+            "name": "长沙市人民政府 · 部门人力招考",
+            "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+            "ok": false,
+            "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
+          },
+          {
+            "name": "红星网",
+            "url": "https://www.hxw.gov.cn/",
+            "ok": true,
+            "candidates": 11,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "国家公务员局",
+            "url": "http://www.scs.gov.cn/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "湖南中公教育网",
+            "url": "http://hn.offcn.com/",
+            "ok": true,
+            "candidates": 40,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "易考吧",
+            "url": "https://www.etest8.com/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "高校人才网",
+            "url": "https://www.gaoxiaojob.com/",
+            "ok": true,
+            "candidates": 40,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "中国政府网 · 政策 / 声明",
+            "url": "https://www.gov.cn/zhengce/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "教育部 · 新闻发布 / 提示",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "知乎 · 湖南省考讨论",
+            "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "小红书 · 湖南省考",
+            "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "微博 · 湖南省考话题",
+            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          }
+        ],
+        "antiFraudLinks": {
+          "total": 7,
+          "ok": 6
+        }
+      },
       {
         "time": "2026-12-01 20:05:01 +0800",
         "mode": "daily",
