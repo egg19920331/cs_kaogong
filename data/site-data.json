@@ -4,8 +4,8 @@
     "siteNameEn": "CSGK RADAR",
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
-    "snapshotDate": "2026-12-01",
-    "snapshotTime": "20:36",
+    "snapshotDate": "2026-12-02",
+    "snapshotTime": "09:37",
     "dataWindow": "2026-11-28 ~ 2027-11-28（未来 1 年）",
     "hotWindow": "近 1 年（2025-11-28 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
@@ -13,7 +13,7 @@
     "weeklyCron": "每周一 09:00（Asia/Shanghai）扫描 3、4 类信源并更新知识结构与答疑 Skill",
     "disclaimer": "本站为资讯聚合与备考参考，不构成报考依据。招录条件、时间、岗位以招录机关官方网站发布的公告及附件为准；第三方站点内容仅作线索，请点击「原文」核验。 凡要求加微信、先付费、承诺「内部名额 / 保过」的岗位信息，本站一律不收录。",
     "antiFraudIntro": "本区只收录已人工核对来源的官方声明、监管提示、执法通报与权威媒体调查。发布主体、日期、原文链接均逐条标注；扫描器命中的新线索先进人工核对池，不自动发布。",
-    "generatedAt": "2026-12-01 12:36:57"
+    "generatedAt": "2026-12-02 01:37:31"
   },
   "statusMap": {
     "open": {
@@ -7955,7 +7955,7 @@
     }
   ],
   "antiFraudCheck": {
-    "checkedAt": "2026-12-01 20:36",
+    "checkedAt": "2026-12-02 09:37",
     "total": 7,
     "ok": 6,
     "items": [
@@ -8013,11 +8013,11 @@
   },
   "scanSummary": {
     "lastScan": {
-      "time": "2026-12-01 20:36:57 +0800",
+      "time": "2026-12-02 09:37:31 +0800",
       "mode": "daily",
       "targets": 14,
-      "ok": 8,
-      "failed": 6,
+      "ok": 7,
+      "failed": 7,
       "newCandidates": 0,
       "antiFraudCandidates": 0,
       "results": [
@@ -8065,11 +8065,9 @@
         },
         {
           "name": "湖南中公教育网",
-          "url": "http://hn.offcn.com/",
-          "ok": true,
-          "candidates": 40,
-          "new": 0,
-          "alerts": 0
+          "url": "https://hn.offcn.com/",
+          "ok": false,
+          "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
         },
         {
           "name": "易考吧",
@@ -8169,8 +8167,8 @@
     "antiFraudPending": 0
   },
   "feed": {
-    "generatedAt": "2026-12-01 12:36:57",
-    "snapshotDate": "2026-12-01",
+    "generatedAt": "2026-12-02 01:37:31",
+    "snapshotDate": "2026-12-02",
     "total": 169,
     "byType": {
       "position": 22,
@@ -8184,7 +8182,8 @@
       "topic": 17
     },
     "byDate": {
-      "2026-12-01": 39,
+      "2026-12-02": 26,
+      "2026-12-01": 13,
       "2026-11-30": 9,
       "2026-11-28": 72,
       "2026-11-27": 1,
@@ -8215,11 +8214,11 @@
       "2026-01-13": 15
     },
     "lastScan": {
-      "time": "2026-12-01 20:36:57 +0800",
+      "time": "2026-12-02 09:37:31 +0800",
       "mode": "daily",
       "targets": 14,
-      "ok": 8,
-      "failed": 6,
+      "ok": 7,
+      "failed": 7,
       "newCandidates": 0,
       "antiFraudCandidates": 0,
       "results": [
@@ -8267,11 +8266,9 @@
         },
         {
           "name": "湖南中公教育网",
-          "url": "http://hn.offcn.com/",
-          "ok": true,
-          "candidates": 40,
-          "new": 0,
-          "alerts": 0
+          "url": "https://hn.offcn.com/",
+          "ok": false,
+          "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
         },
         {
           "name": "易考吧",
@@ -8330,6 +8327,119 @@
       }
     },
     "updateLog": [
+      {
+        "time": "2026-12-02 09:37:31 +0800",
+        "mode": "daily",
+        "targets": 14,
+        "ok": 7,
+        "failed": 7,
+        "newCandidates": 0,
+        "antiFraudCandidates": 0,
+        "results": [
+          {
+            "name": "湖南省人社厅 · 事业单位招聘",
+            "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+            "ok": true,
+            "candidates": 20,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "长沙市人社局 · 事业单位招考",
+            "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+            "ok": false,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "湖南省人民政府 · 考录招聘信息",
+            "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+            "ok": false,
+            "reason": "HTTP 200 (142 bytes)"
+          },
+          {
+            "name": "长沙市人民政府 · 部门人力招考",
+            "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+            "ok": false,
+            "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
+          },
+          {
+            "name": "红星网",
+            "url": "https://www.hxw.gov.cn/",
+            "ok": true,
+            "candidates": 11,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "国家公务员局",
+            "url": "http://www.scs.gov.cn/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "湖南中公教育网",
+            "url": "https://hn.offcn.com/",
+            "ok": false,
+            "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
+          },
+          {
+            "name": "易考吧",
+            "url": "https://www.etest8.com/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "高校人才网",
+            "url": "https://www.gaoxiaojob.com/",
+            "ok": true,
+            "candidates": 40,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "中国政府网 · 政策 / 声明",
+            "url": "https://www.gov.cn/zhengce/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "教育部 · 新闻发布 / 提示",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/",
+            "ok": true,
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "知乎 · 湖南省考讨论",
+            "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "小红书 · 湖南省考",
+            "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "微博 · 湖南省考话题",
+            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          }
+        ],
+        "antiFraudLinks": {
+          "total": 7,
+          "ok": 6
+        }
+      },
       {
         "time": "2026-12-01 20:36:57 +0800",
         "mode": "daily",
@@ -9083,7 +9193,7 @@
         ]
       }
     ],
-    "newToday": 21,
+    "newToday": 8,
     "typeLabels": {
       "notice": "招考公告",
       "position": "岗位速递",
@@ -9100,7 +9210,7 @@
         "id": "P-CAIJING-2026-001",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "湖南财政经济学院 · 专任教师（计算机类 · 同批 9 岗）",
         "summary": "招录 17 人。专业要求：0201 理论经济学 / 0202 应用经济学 / 0701 数学 / 0714 统计学 / 0812 计算机科学与技术 / 0835 软件工程；学历学位：博士研究生 / 博士研究生；年龄：38周岁及以下；笔试科目：无笔试，直接考核（学术评议 50% + 试讲 50%）。 该单位本批另有 8 个同类岗位（专任教师2、专任教师3、专任教师4、专任教师5…），完整清单见岗位库。",
@@ -9160,7 +9270,7 @@
         "id": "P-YUELU-2026-011",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "岳麓山工业创新中心 · 教学科研岗PI（计算机类 · 同批 2 岗）",
         "summary": "招录 15 人。专业要求：0702 物理学 / 0703 化学 / 0710 生物学 / 0801 力学 / 0802 机械工程 / 0805 材料科学与工程 / 0808 电气工程 / 0809 电子科学与技术 / 0810 信息与通信工程 / 0812 计算机科学与技术 / 0814 土木工程 / 0817 化学工程与技术；学历学位：博士研究生 / 博士研究生；年龄：38周岁及以下；笔试科目：无笔试，直接考核（专家评议）。 该单位本批另有 1 个同类岗位（教学科研岗PI），完整清单见岗位库。",
@@ -9220,7 +9330,7 @@
         "id": "P-NVZI-2026-013",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "湖南女子学院 · 专任教师（其他专业 · 同批 2 岗）",
         "summary": "招录 2 人。专业要求：010101 马克思主义哲学 / 010108 科学技术哲学 / 0301 法学 / 030501 马克思主义基本原理 / 030505 思想政治教育 / 0307 中共党史党建学；学历学位：博士研究生 / 博士研究生；年龄：38周岁及以下；笔试科目：无笔试，直接考核（学术评议 50% + 试讲 50%）。 该单位本批另有 1 个同类岗位（专任教师），完整清单见岗位库。",
@@ -9280,7 +9390,7 @@
         "id": "P-HMLC-2026-001",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "湖南现代物流职业技术学院 · 物流工程技术专任教师（A类）（计算机类）",
         "summary": "招录 1 人。专业要求：机械工程、电气工程、电子科学与技术、信息与通信工程、控制科学与工程、计算机科学与技术、交通运输工程、网络空间安全；学历学位：博士研究生 / 博士；年龄：40周岁及以下；笔试科目：A类岗位：直接考核（试讲 / 学术评议），无笔试。",
@@ -9340,7 +9450,7 @@
         "id": "P-CSU-LIB-001",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "中南大学图书馆 · 资源建设岗（信息管理类）",
         "summary": "招录 1 人。专业要求：本科为图书情报与档案管理类、计算机类；或研究生为图书情报、信息资源管理、计算机科学与技术；学历学位：本科及以上（本科统招并获学士） / 学士及以上；年龄：38周岁以下（1988-11-01 及以后出生）；笔试科目：笔试 + 面试（时间另行通知）。",
@@ -9400,7 +9510,7 @@
         "id": "P-CSU-LIB-002",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "中南大学图书馆 · 检索查新与专利服务岗（信息管理类）",
         "summary": "招录 1 人。专业要求：理工医或图书情报与档案管理类；有查新及专利分析工作经验或专利服务资格证书优先；学历学位：硕士研究生及以上 / 硕士及以上；年龄：38周岁以下；笔试科目：笔试 + 面试。",
@@ -9460,7 +9570,7 @@
         "id": "N-gwy-2027-hunan",
         "type": "notice",
         "typeLabel": "招考公告",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "湖南省 2027 年考试录用公务员（公告待发布）",
         "summary": "近两年湖南省考公告固定在 1 月中下旬（2026 年为 1 月 13 日），报名约 7 天，笔试 3 月中旬与多省联考同步。2026 年共 7080 个职位、招录 10198 人，其中计算机 / 信息相关口径 888 个职位、1303 人，长沙 + 省直 112 个职位。建议 2026 年 11—12 月完成专业目录比对与岗位初筛，不必等公告再开始复习。",
@@ -9513,7 +9623,7 @@
         "id": "N-sydw-2027-liankao",
         "type": "notice",
         "typeLabel": "招考公告",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "2027 年上半年湖南省事业单位公开招聘分类考试（联考，待发布）",
         "summary": "湖南事业单位已与全国联考接轨并保留省内多批次集中招聘。笔试为《职业能力倾向测验》（90 分钟 / 150 分）+《综合应用能力》（120 分钟 / 150 分），两科连续作答中途不休息，按 A—E 五类分别命题。计算机 / 信息类岗位多对应 C 类，综应含科技文献阅读、论证评价、科技实务（数据处理 + 图表）、材料作文。",
@@ -9566,7 +9676,7 @@
         "id": "C-gk27",
         "type": "alert",
         "typeLabel": "时间节点",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "2027 国考公共科目笔试（2026-11-29）",
         "summary": "湖南地区 584 职位 / 1174 人，报名已结束",
@@ -9590,7 +9700,7 @@
           },
           {
             "label": "距今",
-            "value": "2 天"
+            "value": "3 天"
           }
         ],
         "status": "",
@@ -9607,7 +9717,7 @@
         "id": "C-csu",
         "type": "alert",
         "typeLabel": "时间节点",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "中南大学图书馆报名截止（2026-11-30）",
         "summary": "含信息管理 / 计算机类岗位",
@@ -9631,7 +9741,7 @@
           },
           {
             "label": "距今",
-            "value": "1 天"
+            "value": "2 天"
           }
         ],
         "status": "",
@@ -9648,7 +9758,7 @@
         "id": "C-yearEnd",
         "type": "alert",
         "typeLabel": "时间节点",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "3 家省直单位报名截止（2026-12-31）",
         "summary": "财政经济学院 / 岳麓山工业创新中心 / 现代物流职院",
@@ -9672,7 +9782,7 @@
           },
           {
             "label": "距今",
-            "value": "30 天"
+            "value": "29 天"
           }
         ],
         "status": "",
@@ -9689,7 +9799,7 @@
         "id": "C-gwy27",
         "type": "alert",
         "typeLabel": "时间节点",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "2027 湖南省考公告（预计）（2027-01-15）",
         "summary": "近两年固定在 1 月中下旬，笔试 3 月中旬",
@@ -9713,7 +9823,7 @@
           },
           {
             "label": "距今",
-            "value": "45 天"
+            "value": "44 天"
           }
         ],
         "status": "",
@@ -9730,7 +9840,7 @@
         "id": "C-sydw27",
         "type": "alert",
         "typeLabel": "时间节点",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "2027 上半年事业单位联考笔试（预计）（2027-03-27）",
         "summary": "职测 08:30-10:00 + 综应 10:00-12:00",
@@ -9754,7 +9864,7 @@
           },
           {
             "label": "距今",
-            "value": "116 天"
+            "value": "115 天"
           }
         ],
         "status": "",
@@ -9771,7 +9881,7 @@
         "id": "I-01",
         "type": "insight",
         "typeLabel": "数据洞察",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "2026 湖南省考职位表全量解析：7080 个职位 / 10198 人",
         "summary": "从红星网官方 xlsx 逐行解析 6 张工作表（省直、市州、法院、检察院、公安、执法队伍），合计 7080 个职位、招录 10198 人。",
@@ -9813,7 +9923,7 @@
         "id": "I-02",
         "type": "insight",
         "typeLabel": "数据洞察",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "计算机 / 信息类可报职位 888 个，招录 1303 人",
         "summary": "按专业要求字段匹配电子信息和计算机类、计算机科学与技术、软件工程、信息安全、数据科学、人工智能等口径，命中 888 个职位、1303 人。",
@@ -9855,7 +9965,7 @@
         "id": "I-03",
         "type": "insight",
         "typeLabel": "数据洞察",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "长沙 + 省直 IT 岗 112 个 / 159 人，本科可报占绝对多数",
         "summary": "按考区筛选长沙与省直，叠加 IT 专业口径得到 112 个职位、159 人；学历分布：本科 801、研究生 81、专科 6。",
@@ -9897,7 +10007,7 @@
         "id": "P-GK27-NFRA-001",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "国家金融监督管理总局湖南监管局（汉寿监管支局） · 科技部门一级主任科员及以下（计算机类）",
         "summary": "招录 1 人。专业要求：本科：计算机类（计算机科学与技术、软件工程、网络工程、信息安全、智能科学与技术、电子与计算机工程、数据科学与大数据技术、网络空间安全、保密技术）；研究生：信息与通信工程、控制科学与工程、计算机科学与技术、软件工程、网络空间安全、电子信息；学历学位：本科及以上 / 与最高学历相对应的学位；年龄：38周岁以下；笔试科目：行测、申论（市地级及以下）、金融监管计算机类专业科目。",
@@ -9957,7 +10067,7 @@
         "id": "P-GK27-PBC-001",
         "type": "position",
         "typeLabel": "岗位速递",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "中国人民银行湖南省分行（益阳市分行安化营业管理部） · 综合业务部门一级主任科员及以下（计算机类）",
         "summary": "招录 1 人。专业要求：电子信息类（0807）、计算机类（0809）；学历学位：仅限本科 / 学士；年龄：38周岁以下；笔试科目：行测、申论（市地级及以下）。",
@@ -10017,7 +10127,7 @@
         "id": "K-kd-3",
         "type": "knowledge",
         "typeLabel": "知识结构",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "○ 言语理解与公文写作（公务员卷权重 24% / 事业单位卷 20%）",
         "summary": "行测分值与题量占比最高的模块之一（言语 40 题）；申论 / 综应的应用文与格式规范决定主观题下限。",
@@ -10064,7 +10174,7 @@
         "id": "I-04",
         "type": "insight",
         "typeLabel": "数据洞察",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "笔试卷种分布：县乡卷 415、行政执法卷 188、省市卷 80",
         "summary": "IT 类岗位的笔试科目分布决定复习侧重：县乡卷 415 个；行政执法卷 188 个；行政执法卷）、公安专业科目 141 个；省市卷 80 个。",
@@ -10106,7 +10216,7 @@
         "id": "K-kd-1",
         "type": "knowledge",
         "typeLabel": "知识结构",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "◆ 政治理论与政策时政（公务员卷权重 18% / 事业单位卷 18%）",
         "summary": "2025 年起独立成模块（国考固定 20 题），湖南省考 2026 真题第一部分即为政治理论。命题已从「背定义」转向「政策落地与场景理解」。",
@@ -10153,7 +10263,7 @@
         "id": "K-kd-4",
         "type": "knowledge",
         "typeLabel": "知识结构",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "△ 数理统计与资料分析（公务员卷权重 20% / 事业单位卷 16%）",
         "summary": "提分性价比最高的模块，且是计算机 / 数据类岗位专业加试与科技实务题的能力底座。",
@@ -10200,7 +10310,7 @@
         "id": "K-kd-5",
         "type": "knowledge",
         "typeLabel": "知识结构",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "▽ 判断推理与逻辑思维（公务员卷权重 18% / 事业单位卷 16%）",
         "summary": "套路最稳定、最依赖错题复盘的模块；C 类综应的论证评价题与之同源。",
@@ -10247,7 +10357,7 @@
         "id": "I-05",
         "type": "insight",
         "typeLabel": "数据洞察",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "专业词频 TOP：电子信息和计算机类 511 次居首",
         "summary": "对 IT 类职位的专业要求字段切词统计：电子信息和计算机类 511、计算机科学与技术 122、会计学 113、财务管理 105、法学类 104、软件工程 96。",
@@ -10289,7 +10399,7 @@
         "id": "K-kd-2",
         "type": "knowledge",
         "typeLabel": "知识结构",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "◇ 法律与法治素养（公务员卷权重 12% / 事业单位卷 20%）",
         "summary": "事业单位单招《公基》中法律占比最高；行政执法卷与法律专业科目岗位进一步加深。",
@@ -10336,7 +10446,7 @@
         "id": "K-kd-6",
         "type": "knowledge",
         "typeLabel": "知识结构",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "time": "",
         "title": "□ 计算机与信息管理专业知识（公务员卷权重 8% / 事业单位卷 10%）",
         "summary": "公共科目不直接考，但在专业加试、专业测评、实操与岗位职责中反复出现，是计算机类考生最容易忽略的「必备知识储备」。",
@@ -10416,7 +10526,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10459,7 +10569,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10502,7 +10612,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10545,7 +10655,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10588,7 +10698,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10631,7 +10741,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10674,7 +10784,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10717,7 +10827,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10760,7 +10870,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10807,7 +10917,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10854,7 +10964,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10897,7 +11007,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
@@ -10940,7 +11050,7 @@
           }
         ],
         "status": "",
-        "isNew": true,
+        "isNew": false,
         "needVerify": true,
         "verifiedLabel": "",
         "ref": null,
