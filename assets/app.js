@@ -54,7 +54,7 @@
     notices: { status: "all", category: "all", region: "all", it: "all", auto: "all", q: "" },
     positions: { major: "all", status: "all", category: "all", edu: "all", q: "", limit: 25 },
     topics: { cat: "all" },
-    sources: { type: "all" },
+    sources: { type: "all", scope: "all" },
     feed: { type: "all", range: "all", q: "", sort: "date", limit: 24 }
   };
 
@@ -760,6 +760,29 @@
   }
 
   /* ---------------- notices ---------------- */
+  function renderLocalCoverage() {
+    var box = $("local-coverage");
+    if (!box) return;
+    var local = D.notices.filter(function (n) { return n.cityLocal; });
+    if (!local.length) { box.hidden = true; return; }
+    var ds = uniq(local.map(function (n) { return n.district || "市直"; })).filter(Boolean);
+    box.hidden = false;
+    el("local-coverage",
+      '<b>长沙本市已覆盖</b>' +
+      '<span>已接入 ' + D.sources.filter(function (s) { return s.local; }).length +
+      ' 个本市官方栏目 · 覆盖 ' + ds.length + ' 类地域 · ' + local.length + ' 条本市公告</span>' +
+      '<span class="lc-d">' + esc(ds.join(" · ")) + '</span>' +
+      '<button type="button" class="chip" id="lc-only">只看本市 →</button>');
+    $("lc-only").addEventListener("click", function () {
+      state.notices.region = "csLocal";
+      Array.prototype.forEach.call(document.querySelectorAll("#notice-filters .chip[data-key='region']"), function (x) {
+        x.classList.toggle("on", x.getAttribute("data-value") === "csLocal");
+      });
+      renderNotices();
+      var sec = document.getElementById("notices");
+      if (sec && sec.scrollIntoView) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
   function renderNoticeFilters() {
     var f = state.notices;
     var cats = uniq(D.notices.map(function (n) { return n.category; }));
@@ -767,7 +790,12 @@
       filterRow("状态", "notices", "status", [{ v: "all", l: "全部" }].concat(
         ["open", "closing", "exam-soon", "upcoming", "closed", "archived"].map(function (k) { return { v: k, l: D.statusMap[k].label }; })), f.status) +
       filterRow("类别", "notices", "category", [{ v: "all", l: "全部" }].concat(cats.map(function (x) { return { v: x, l: x }; })), f.category) +
-      filterRow("地区", "notices", "region", [{ v: "all", l: "全部" }, { v: "长沙", l: "长沙" }, { v: "省直", l: "省直 / 全省" }], f.region) +
+      filterRow("地区", "notices", "region", [
+        { v: "all", l: "全部" },
+        { v: "csLocal", l: "长沙本市 · " + D.notices.filter(function (n) { return n.cityLocal; }).length },
+        { v: "长沙", l: "长沙（按标题）" },
+        { v: "省直", l: "省直 / 全省" }
+      ], f.region) +
       filterRow("收录", "notices", "auto", [{ v: "all", l: "全部" }, { v: "manual", l: "人工核验" }, { v: "auto", l: "自动收录" }], f.auto) +
       filterRow("专业", "notices", "it", [{ v: "all", l: "全部" }, { v: "yes", l: "计算机 / 信息管理友好" }], f.it) +
       '<div class="filter-search"><input type="search" id="notice-q" placeholder="搜索公告标题 / 单位 / 关键词" value="' + esc(f.q) + '"></div>'
@@ -779,6 +807,7 @@
     var f = state.notices;
     if (f.status !== "all" && n.status !== f.status) return false;
     if (f.category !== "all" && n.category !== f.category) return false;
+    if (f.region === "csLocal" && !n.cityLocal) return false;
     if (f.region === "长沙" && n.region.indexOf("长沙") < 0) return false;
     if (f.region === "省直" && !(n.region.indexOf("省直") >= 0 || n.region.indexOf("全省") >= 0 || n.region.indexOf("湖南") >= 0)) return false;
     if (f.auto === "manual" && n.autoPublished) return false;
@@ -1003,11 +1032,22 @@
   /* ---------------- sources ---------------- */
   function renderSourceFilters() {
     var types = uniq(D.sources.map(function (s) { return s.type; }));
-    el("source-filters", filterRow("类型", "sources", "type", [{ v: "all", l: "全部" }].concat(types.map(function (t) { return { v: t, l: t }; })), state.sources.type));
+    var localN = D.sources.filter(function (s) { return s.local; }).length;
+    el("source-filters",
+      filterRow("范围", "sources", "scope", [
+        { v: "all", l: "全部" },
+        { v: "local", l: "长沙本市 · " + localN },
+        { v: "prov", l: "省级及以上" }
+      ], state.sources.scope) +
+      filterRow("类型", "sources", "type", [{ v: "all", l: "全部" }].concat(types.map(function (t) { return { v: t, l: t }; })), state.sources.type));
     bindChips("source-filters", renderSources);
   }
   function renderSources() {
-    var list = D.sources.filter(function (s) { return state.sources.type === "all" || s.type === state.sources.type; });
+    var list = D.sources.filter(function (s) {
+      if (state.sources.scope === "local" && !s.local) return false;
+      if (state.sources.scope === "prov" && s.local) return false;
+      return state.sources.type === "all" || s.type === state.sources.type;
+    });
     el("source-count", list.length + " / " + D.sources.length + " 个");
     var short = { "官方": "GOV", "官方大纲": "DOC", "官方职位表": "XLS", "机构": "ORG", "社媒": "SOC", "真题": "Q", "职位表转录": "DB", "官方辟谣": "SAFE" };
     el("source-list", list.map(function (s) {
@@ -1096,12 +1136,16 @@
         '<div><b>' + l.failed + "</b><span>失败 / 人工核验</span></div>" +
         '<div class="gold"><b>' + l.newCandidates + "</b><span>新增线索</span></div>" +
       "</div>" +
+      ((l.cityTargets || 0) ? '<p class="muted" style="font-size:11.5px;margin:0 0 12px">长沙本市：' +
+        esc(String(l.cityOk || 0)) + " / " + esc(String(l.cityTargets || 0)) + " 个官方栏目抓取成功 · 本轮新增 " +
+        esc(String(l.cityNew || 0)) + " 条 · 累计本市公告 " + esc(String(s.cityLocalTotal || 0)) + " 条</p>" : "") +
       (s.pending.length ? '<div class="scan-list-title">最近自动发布的公告（前 ' + s.pending.length + " 条 / 共 " + s.pendingTotal + " 条）" +
         '<span class="muted">· 已由信源自动收录，请点原文核对报考条件</span></div>' +
         '<div class="scan-list">' + s.pending.map(function (p) {
           return '<div class="scan-item">' +
             '<span class="scan-date">' + esc(p.date || "待核") + "</span>" +
             link(p.url, p.title, "scan-link") +
+            (p.local ? '<span class="tag">长沙本市</span>' : "") +
             '<span class="scan-src">' + esc(p.source) + "</span></div>";
         }).join("") + "</div>" : "");
     el("scan-panel", html);
@@ -1463,7 +1507,7 @@
   bindFeedEvents();
   renderFeed();
   renderUpdateLog();
-  renderNoticeFilters(); renderNotices();
+  renderNoticeFilters(); renderLocalCoverage(); renderNotices();
   renderPositionFilters(); renderPositions();
   renderTopicFilters(); renderTopics();
   renderKnowledge();

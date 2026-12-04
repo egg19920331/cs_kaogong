@@ -266,12 +266,13 @@ def build():
             "tip": "点击「查看原文」核对岗位表附件；本条未经人工核对，可在招考信息页用「收录方式」筛选区分自动 / 人工条目。",
             "source": it.get("source", ""),
             "sourceUrl": it.get("url", ""),
-            "sourceType": ("官方" if any(k in (it.get("source") or "")
+            "sourceType": ("官方" if it.get("cityLocal") or any(k in (it.get("source") or "")
                                         for k in ("人社", "政府", "红星网", "公务员局", "教育部"))
                            else "机构"),
             "score": 72,
             "heatLabel": "时效分",
-            "tags": ["每日扫描", "已自动发布", it.get("source", "").split(" · ")[0]],
+            "tags": ((["长沙本市", it.get("district", "")] if it.get("cityLocal") else []) +
+                     ["每日扫描", "已自动发布", it.get("source", "").split(" · ")[0]]),
             "kpis": kpis(("公告发布日期", it.get("date")), ("捕获时间", found_at),
                          ("同栏目线索", str(src_counts.get(it.get("source", ""), 0)) + " 条"),
                          ("发布状态", "已发布 · 请核对原文")),

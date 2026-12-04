@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-04 18:36",
+  "checkedAt": "2026-12-04 19:31",
   "total": 7,
-  "ok": 6,
+  "ok": 7,
   "items": [
     {
       "id": "AF-01",
@@ -28,9 +28,8 @@
       "id": "AF-04",
       "title": "官方考录公告自带防骗提醒：不轻信任何机构或个人发布的招考信息，不委托任何机构办辅导班",
       "url": "http://www.yjgx.gov.cn/zwgk/gwyzk/content/post_993439.html",
-      "ok": false,
-      "status": 0,
-      "error": "ConnectionError"
+      "ok": true,
+      "status": 200
     },
     {
       "id": "AF-05",

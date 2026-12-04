@@ -32,7 +32,8 @@ def load(name, default=None):
 
 def scan_summary(content):
     """把最近一次扫描与「最近自动发布的公告」注入站点数据，让每日更新在页面上可见。"""
-    empty = {"lastScan": None, "pending": [], "pendingTotal": 0, "autoPublishedTotal": 0}
+    empty = {"lastScan": None, "pending": [], "pendingTotal": 0, "autoPublishedTotal": 0,
+             "cityLocalTotal": 0}
     lp, ip = D / "scan-log.json", D / "inbox.json"
     if not lp.exists() or not ip.exists():
         return empty
@@ -48,12 +49,18 @@ def scan_summary(content):
     # 展示上本地优先：先按捕获时间倒序，再用稳定排序把湖南 / 长沙相关提到前面
     published.sort(key=lambda x: str(x.get("capturedAt") or ""), reverse=True)
     published.sort(key=lambda x: 0 if "省外" not in str(x.get("region") or "") else 1)
+    city_total = sum(1 for n in content.get("notices", []) if n.get("cityLocal"))
+    # 扫描面板前 3 条固定给长沙本市，让用户一眼看到本市公告确实在更新
+    local_pick = [n for n in published if n.get("cityLocal")][:3]
+    other_pick = [n for n in published if not n.get("cityLocal")][:3]
     pending = [{
         "title": n["title"], "url": n.get("sourceUrl", ""), "date": n.get("publishDate", ""),
         "source": n.get("sourceName", ""),
-    } for n in published[:6]]
+        "local": bool(n.get("cityLocal")), "district": n.get("district", ""),
+    } for n in (local_pick + other_pick)]
     return {"lastScan": last, "pending": pending, "pendingTotal": len(published),
-            "autoPublishedTotal": len(published), "antiFraudPending": len(af_pending)}
+            "autoPublishedTotal": len(published), "antiFraudPending": len(af_pending),
+            "cityLocalTotal": city_total}
 
 
 def main():

@@ -9,6 +9,13 @@
 「未经人工核对，请以官方原文为准」，不伪造报名时间、岗位表、招录人数等字段。
 「官方辟谣 / 防骗提醒」是唯一例外：误发风险最高，仍保持人工核对，不自动发布。
 
+长沙本市覆盖（2026-12-04）：CS_LOCAL_TARGETS 收录市本级（人社局 / 政府 / 教育局 /
+卫健委）与芙蓉、天心、岳麓、开福、雨花、望城、浏阳、宁乡等区县（市）共 24 个
+官方招考栏目。抓到的线索带 cityLocal / district 标记，地域直接写成
+「长沙本市 · XX 区县」，不再靠标题里有没有「长沙」两个字推断。综合「通知公告」
+栏目走严格招录词表，过滤工程招标、行政处罚、干部任免等非招考内容。
+长沙县政府门户（www.csx.gov.cn）目前是纯 JS 壳页、无静态可解析列表，如实不纳入。
+
 「官方辟谣 / 防骗提醒」是准入最严的一类信源：扫描器只用官方域名识别
 「严正声明 / 澄清 / 谨防 / 合规提示 / 特别提醒」等标题，命中后写入线索池并标记
 kind=辟谣、autoPublish=false，必须人工核对发布主体与原文链接才会进入
@@ -46,9 +53,7 @@ TIMEOUT = 12
 # 抓取目标：优先政府官网列表页；社媒站点因需登录，只登记状态，不强行抓取
 SCAN_TARGETS = [
     {"name": "湖南省人社厅 · 事业单位招聘", "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html", "type": "官方", "mode": "list"},
-    {"name": "长沙市人社局 · 事业单位招考", "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/", "type": "官方", "mode": "list"},
     {"name": "湖南省人民政府 · 考录招聘信息", "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/", "type": "官方", "mode": "list"},
-    {"name": "长沙市人民政府 · 部门人力招考", "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/", "type": "官方", "mode": "list"},
     {"name": "红星网", "url": "https://www.hxw.gov.cn/", "type": "官方", "mode": "list"},
     {"name": "国家公务员局", "url": "http://www.scs.gov.cn/", "type": "官方", "mode": "list"},
     {"name": "湖南中公教育网", "url": "https://hn.offcn.com/", "type": "机构", "mode": "list"},
@@ -85,6 +90,61 @@ NOISE = re.compile(
 )
 DATE_RE = re.compile(r"(20\d{2})[-/年.](\d{1,2})[-/月.](\d{1,2})")
 
+# ---------- 长沙本市官方信源（2026-12-04 实测可访问） ----------
+# 用户要求「长沙本市公告也覆盖进来」：把市本级 + 各区县（市）政府 / 人社 / 教育 / 卫健
+# 部门的招考栏目直接纳入每日扫描。每条都带 city=True、district，抓到的线索会明确
+# 标记为「长沙本市 · XX 区县」，不再靠标题里有没有「长沙」两个字来猜地域。
+# strict 说明：
+#   exam = 专门招考栏目（人事信息 / 考录招聘 / 教师招聘等），用较宽的招考词表；
+#   core = 综合「通知公告」栏目，必须命中招录核心词，避免工程招标、行政处罚等混入。
+CS_KEYWORDS = re.compile(
+    r"招聘|招录|招考|录用|公开选调|选调|公务员|事业单位|教师招聘|人才引进|考试|职位|岗位|"
+    r"报名|笔试|面试|资格复审|资格审查|体检|考察|递补|拟聘|拟录用|公示|公告|通知|岗位表|职位表"
+)
+CS_CORE = re.compile(
+    r"招聘|招录|招考|录用|选调|公务员|事业单位|教师招聘|人才引进|资格复审|资格审查|"
+    r"拟聘用|拟录用|体检|递补|笔试|面试|岗位表|职位表|公开招聘|面向社会"
+)
+CS_NOISE = re.compile(
+    r"工程|招标|中标|采购|比选|拍卖|土地|收储|审计|食品安全|抽检|行政处罚|听证|许可证|"
+    r"资产处置|流标|废标|河道|公路|保险|建设项目|物业|食堂|车辆|设备|药品|医疗器械|"
+    r"救助|助学|社保|退休|执业登记|诊所|医疗机构执业|学区|涉农|施工|监理|询价|"
+    r"竞争性|成交公告|合同|捐赠|建议征集|特邀建议人|资产|处置|注销|听证会|"
+    r"食品安全|风险核查|补贴发放|评审拟推荐|职称评审|"
+    r"职务任免|任前公示|干部任前|领导班子成员|人事任免|同志职务|任职的通知|分工的通知|"
+    r"拟任人选|拟任职|干部调整|干部职工|岗位调整|拟任人选的公示"
+)
+
+CS_LOCAL_TARGETS = [
+    # ---- 市本级 ----
+    {"name": "长沙市人社局 · 事业单位公开招聘（选调）", "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市人社局 · 公务员录用（选调）考试", "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市人社局 · 人事考试（汇总）", "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市人社局 · 通知公告", "url": "http://rsj.changsha.gov.cn/zxzx_0/tzgg_131288/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "core"},
+    {"name": "长沙市人民政府 · 招考资讯", "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市教育局 · 教师招聘", "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市教育局 · 人事信息", "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/rsxx/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市卫健委 · 人事信息", "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "exam"},
+    {"name": "长沙市卫健委 · 通知公告", "url": "http://wsjkw.changsha.gov.cn/zfxxgk/tzgg_1150/", "type": "官方", "mode": "list", "city": True, "district": "市直", "strict": "core"},
+    # ---- 区县（市）----
+    {"name": "芙蓉区 · 人事信息", "url": "http://www.furong.gov.cn/affairs/fdzdgknr/personnel/", "type": "官方", "mode": "list", "city": True, "district": "芙蓉区", "strict": "exam"},
+    {"name": "芙蓉区 · 通知公告", "url": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/", "type": "官方", "mode": "list", "city": True, "district": "芙蓉区", "strict": "core"},
+    {"name": "天心区 · 考录招聘", "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/", "type": "官方", "mode": "list", "city": True, "district": "天心区", "strict": "exam"},
+    {"name": "天心区 · 人事信息", "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/", "type": "官方", "mode": "list", "city": True, "district": "天心区", "strict": "exam"},
+    {"name": "岳麓区 / 湘江新区 · 人事信息", "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/", "type": "官方", "mode": "list", "city": True, "district": "岳麓区 / 湘江新区", "strict": "exam"},
+    {"name": "岳麓区 · 通知公告", "url": "http://www.yuelu.gov.cn/yl_xxgk/tzgg/", "type": "官方", "mode": "list", "city": True, "district": "岳麓区", "strict": "core"},
+    {"name": "开福区 · 招考招录", "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/", "type": "官方", "mode": "list", "city": True, "district": "开福区", "strict": "exam"},
+    {"name": "开福区 · 人事信息", "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/", "type": "官方", "mode": "list", "city": True, "district": "开福区", "strict": "exam"},
+    {"name": "雨花区 · 通知公告", "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/qtfdxx/tzgg19_1/", "type": "官方", "mode": "list", "city": True, "district": "雨花区", "strict": "core"},
+    {"name": "雨花区 · 人事信息", "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/", "type": "官方", "mode": "list", "city": True, "district": "雨花区", "strict": "exam"},
+    {"name": "望城区 · 招考录用", "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/", "type": "官方", "mode": "list", "city": True, "district": "望城区", "strict": "exam"},
+    {"name": "望城区 · 通知公告", "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/", "type": "官方", "mode": "list", "city": True, "district": "望城区", "strict": "core"},
+    {"name": "浏阳市 · 通知公告", "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/qtfdxx/tzgg/", "type": "官方", "mode": "list", "city": True, "district": "浏阳市", "strict": "core"},
+    {"name": "浏阳市 · 人事信息", "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/rsxx/", "type": "官方", "mode": "list", "city": True, "district": "浏阳市", "strict": "exam"},
+    {"name": "宁乡市 · 部门通知公告", "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/", "type": "官方", "mode": "list", "city": True, "district": "宁乡市", "strict": "core"},
+]
+# 长沙县政府门户（www.csx.gov.cn）目前是纯 JS 壳页，无静态可解析列表，如实不纳入扫描。
+
 
 def classify(title):
     """给线索分类，便于面板只展示「新招考公告」类。"""
@@ -94,7 +154,7 @@ def classify(title):
         return "公示"
     if re.search(r"真题|考点|大纲|考情|题型|备考|高频|预测|解读", title):
         return "考点"
-    if re.search(r"公告|招聘|招录|招考|选拔|职位表|岗位表|报名", title):
+    if re.search(r"公告|招聘|招录|招考|选拔|职位表|岗位表|报名|资格审查|资格复审|体检|考察|递补|笔试|面试|录用|选调|岗位计划", title):
         return "公告"
     return "其他"
 
@@ -113,55 +173,99 @@ def http_get(url):
         variants.append("https://" + url[7:])
     last = None
     for u in variants:
-        try:
-            r = requests.get(u, headers=headers, timeout=TIMEOUT, verify=False)
-            if r.status_code == 200 and len(r.content) > 500:
-                r.encoding = r.apparent_encoding or "utf-8"
-                return r.text, u, None
-            last = f"HTTP {r.status_code} ({len(r.content)} bytes)"
-        except Exception as e:
-            last = f"{type(e).__name__}: {str(e)[:90]}"
+        # 国内政府站偶发连接抖动 / 读超时，重试一次；非 200 不再重试，换下一个协议
+        for attempt in range(2):
+            try:
+                r = requests.get(u, headers=headers, timeout=TIMEOUT, verify=False)
+                if r.status_code == 200 and len(r.content) > 500:
+                    r.encoding = r.apparent_encoding or "utf-8"
+                    return r.text, u, None
+                last = f"HTTP {r.status_code} ({len(r.content)} bytes)"
+                break
+            except Exception as e:
+                last = f"{type(e).__name__}: {str(e)[:90]}"
+                if attempt == 0:
+                    continue
     return None, url, last
+
+
+def link_title(a):
+    """提取链接文本。
+
+    不少政务站（TRS WCM）写成 <a href="..."/>标题</a> 这种不规范自闭合标签，
+    BeautifulSoup 会把 a 解析成空标签、标题落在后面的文本节点里。旧版只取
+    a.get_text()，整页链接都会被判成空标题，栏目看上去「一条公告都没有」。
+    """
+    t = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+    if t:
+        return t
+    nxt = a.next_sibling
+    if nxt is not None and not getattr(nxt, "name", None):
+        t = re.sub(r"\s+", " ", str(nxt)).strip()
+        if t:
+            return t
+    if a.parent:
+        t = re.sub(r"\s+", " ", a.parent.get_text(" ", strip=True)).strip()
+        # 列表常见结构 <li><span>2026-11-27</span><a .../>标题</a></li>
+        t = re.sub(r"^20\d{2}[-/年.]\d{1,2}[-/月.]\d{1,2}日?\s*", "", t).strip()
+        return t
+    return ""
 
 
 def extract_items(html, base_url, target):
     """从列表页提取「标题 + 链接 + 日期」候选。
 
-    mode=alert 的官方目标只收「声明 / 提示」类标题；其余目标按招录关键词收。
+    - mode=alert 的官方目标只收「声明 / 提示」类标题；
+    - city=True 的长沙本市栏目走独立的招考词表 + 噪音表，并要求有发布日期、
+      链接指向文章页，避免把栏目导航、侧栏、工程招标公告收成招考公告；
+    - 其余目标沿用原有招录关键词。
     无论哪种，命中辟谣关键词的官方线索都会标记 autoPublish=false，
     只进入人工核对池，不自动发布到站点。
     """
     source_name = target["name"]
     official = target.get("type") in ("官方", "官方辟谣")
     alert_only = target.get("mode") == "alert"
-    pattern = ALERT_WIDE if alert_only else KEYWORDS
+    city = bool(target.get("city"))
+    strict = target.get("strict")
+    if alert_only:
+        pattern, noise = ALERT_WIDE, NOISE
+    elif city:
+        pattern = CS_CORE if strict == "core" else CS_KEYWORDS
+        noise = CS_NOISE
+    else:
+        pattern, noise = KEYWORDS, NOISE
     soup = BeautifulSoup(html, "html.parser")
     items, seen = [], set()
     for a in soup.find_all("a", href=True):
-        title = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
+        title = link_title(a)
         if not (8 <= len(title) <= 70):
             continue
-        if not pattern.search(title) or NOISE.search(title):
+        if not pattern.search(title) or noise.search(title):
             continue
         href = urljoin(base_url, a["href"])
         if not href.startswith("http") or urlparse(href).netloc == "":
             continue
-        # 去掉锚点与过长查询串
+        # 去掉锚点
         href = href.split("#")[0]
-        key = (title, href)
-        if key in seen:
-            continue
-        seen.add(key)
-
         # 尝试从链接所在行 / 父节点文本里找日期
         ctx = a.parent.get_text(" ", strip=True) if a.parent else title
         date = ""
         m = DATE_RE.search(ctx) or DATE_RE.search(title)
         if m:
             date = f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+        # 本市栏目：只收带日期的文章页，过滤栏目导航（目录页通常以 / 结尾）
+        if city and (not date or href.endswith("/")):
+            continue
+        key = (title, href)
+        if key in seen:
+            continue
+        seen.add(key)
         item = {"title": title, "url": href, "date": date, "source": source_name,
                 "kind": classify(title),
                 "foundAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
+        if city:
+            item["cityLocal"] = True
+            item["district"] = target.get("district", "市直")
         # 官方站点命中辟谣关键词 → 单独标记为「需人工核对的辟谣线索」
         if official and ALERT_STRONG.search(title):
             item["kind"] = "辟谣"
@@ -236,24 +340,53 @@ def scan(mode, dry_run):
     known, content = known_titles()
     inbox = load_inbox()
     existing_urls = {i["url"] for i in inbox["items"]}
-    targets = SCAN_TARGETS if mode == "daily" else [t for t in SCAN_TARGETS if t["mode"] == "list"]
+    # 长沙本市栏目与原有信源一起纳入每日 / 每周扫描
+    all_targets = SCAN_TARGETS + CS_LOCAL_TARGETS
+    targets = all_targets if mode == "daily" else [t for t in all_targets if t["mode"] == "list"]
     results, new_items, alert_items = [], 0, 0
+    city_targets = sum(1 for t in targets if t.get("city"))
+    city_ok, city_new = 0, 0
+    seen_titles = set()
 
-    log(f"[{mode}] 开始扫描 {len(targets)} 个目标，快照 {content['meta']['snapshotDate']}")
-    for t in targets:
+    log(f"[{mode}] 开始扫描 {len(targets)} 个目标（长沙本市 {city_targets} 个），快照 {content['meta']['snapshotDate']}")
+
+    # 抓取阶段并发：国内政务站偶发抖动，串行会把总耗时拖到十几分钟；
+    # 入库阶段仍按原顺序，保证去重与日志稳定。
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futs = [None if t["mode"] == "manual" else pool.submit(http_get, t["url"]) for t in targets]
+    fetched = []
+    for t, f in zip(targets, futs):
+        if f is None:
+            fetched.append(None)
+            continue
+        try:
+            fetched.append(f.result())
+        except Exception as e:
+            fetched.append((None, t["url"], f"{type(e).__name__}: {str(e)[:90]}"))
+
+    for idx, t in enumerate(targets):
         if t["mode"] == "manual":
             results.append({"name": t["name"], "url": t["url"], "ok": False,
                             "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"})
             log(f"  · {t['name']} → 人工核验（跳过抓取）")
             continue
-        html, final_url, err = http_get(t["url"])
+        html, final_url, err = fetched[idx]
         if err or not html:
-            results.append({"name": t["name"], "url": t["url"], "ok": False, "reason": err or "空响应"})
+            results.append({"name": t["name"], "url": t["url"], "ok": False,
+                            "city": bool(t.get("city")), "reason": err or "空响应"})
             log(f"  ✗ {t['name']} → {err or '空响应'}")
             continue
+        if t.get("city"):
+            city_ok += 1
         items = extract_items(html, final_url, t)
         added, alerts = 0, 0
         for it in items:
+            # 同一轮里不同信源常转载同一份公告（如市政府镜像 vs 人社局），按标题去重
+            tk = norm(it["title"])
+            if tk in seen_titles:
+                continue
+            seen_titles.add(tk)
             if it["url"] in existing_urls or is_known(it["title"], known):
                 continue
             # 机构站点的无日期泛内容（课程、资讯栏目等）不进入线索池
@@ -273,10 +406,14 @@ def scan(mode, dry_run):
             added += 1
         new_items += added
         alert_items += alerts
+        if t.get("city"):
+            city_new += added
         results.append({"name": t["name"], "url": final_url, "ok": True,
+                        "city": bool(t.get("city")), "district": t.get("district", ""),
                         "candidates": len(items), "new": added, "alerts": alerts})
         log(f"  ✓ {t['name']} → 候选 {len(items)} 条，新增线索 {added} 条" +
             (f"（其中辟谣线索 {alerts} 条 → 人工核对池，不自动发布）" if alerts else ""))
+    log(f"  长沙本市：{city_targets} 个栏目，成功 {city_ok} 个，新增 {city_new} 条公告线索")
 
     # 官方辟谣类别：每天巡检已收录条目的原文链接可达性（不改写条目）
     link_check = None
@@ -289,6 +426,7 @@ def scan(mode, dry_run):
     log_entry = {"time": stamp, "mode": mode, "targets": len(targets),
                  "ok": sum(1 for r in results if r["ok"]), "failed": sum(1 for r in results if not r["ok"]),
                  "newCandidates": new_items, "antiFraudCandidates": alert_items,
+                 "cityTargets": city_targets, "cityOk": city_ok, "cityNew": city_new,
                  "results": results}
     if link_check:
         log_entry["antiFraudLinks"] = {"total": link_check["total"], "ok": link_check["ok"]}
@@ -381,11 +519,21 @@ def notice_from_inbox(it):
     kind_note = {"公告": "招考公告", "公示": "招录公示",
                  "其他": "政策 / 资讯（非招考公告）"}.get(kind, "信源线索")
     kind_tag = {"公告": "公告", "公示": "公示", "其他": "资讯"}.get(kind, "线索")
+    # 长沙本市栏目抓到的线索自带地域，不再靠标题里有没有「长沙」两个字猜测
+    city = bool(it.get("cityLocal"))
+    district = str(it.get("district") or "").strip()
+    city_scope = ("长沙本市 · " + (district or "市直")) if city else ""
+    region = city_scope or _infer_region(title)
+    scope_note = (("该条目来自%s官方栏目，属于长沙本市招考信息。" % city_scope) if city
+                  else "该条目由信源自动收录，地域按标题推断，请以官方原文为准。")
+    tags = (["长沙本市", district or "市直"] if city else []) + ["自动收录", kind_tag, "原文待核验"]
     return {
         "id": "AUTO-" + hashlib.md5(url.encode("utf-8")).hexdigest()[:10].upper(),
         "title": title,
         "org": source,
-        "region": _infer_region(title),
+        "region": region,
+        "cityLocal": city,
+        "district": district,
         "category": category,
         "publishDate": shown_date,
         "status": "upcoming",
@@ -393,16 +541,17 @@ def notice_from_inbox(it):
         "recruits": 0, "positions": 0,
         "itFriendly": False,
         "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
-        "summary": ("由「%s」每日自动扫描收录，类型为%s。%s。本条未经人工核对，"
-                    "报名时间、招录人数、岗位表与专业要求均以官方原文为准。"
-                    % (source, kind_note, date_note)),
+        "summary": ("由「%s」每日自动扫描收录，类型为%s。%s。%s"
+                    "本条未经人工核对，报名时间、招录人数、岗位表与专业要求均以官方原文为准。"
+                    % (source, kind_note, date_note, scope_note)),
         "examSubjects": "", "applyMethod": "",
         "sourceName": source,
         "sourceUrl": url,
         "extraSources": [],
         "sourceType": _infer_source_type(source),
-        "tags": ["自动收录", kind_tag, "原文待核验"],
-        "tip": ("本条由信源自动收录、未经人工核对。请先确认是否属于长沙 / 湖南，"
+        "tags": tags,
+        "tip": ("本条由信源自动收录、未经人工核对。" +
+                (("已确认属于%s；" % city_scope) if city else "请先确认是否属于长沙 / 湖南；") +
                 "再点击官方原文核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。"),
         "autoPublished": True,
         "capturedAt": found,
