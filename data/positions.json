@@ -5245,9 +5245,10 @@
     "phone": "0731-82830698 / 0731-82830426",
     "apply": "报名已于 2026-10-24 结束；笔试 2026-11-29",
     "deadline": "2026-10-24",
-    "status": "exam-soon",
+    "status": "exam-done",
     "source": "2027年度国考职位表（国家公务员局）",
-    "sourceUrl": "https://www.gwyzwb.com/2027/17108.html"
+    "sourceUrl": "https://www.gwyzwb.com/2027/17108.html",
+    "examDate": "2026-11-29"
   },
   {
     "id": "GK27-PBC-001",
@@ -5280,9 +5281,10 @@
     "phone": "0731-84301504 / 0731-84301573",
     "apply": "报名已于 2026-10-24 结束；笔试 2026-11-29",
     "deadline": "2026-10-24",
-    "status": "exam-soon",
+    "status": "exam-done",
     "source": "2027年度国考职位表（国家公务员局）",
-    "sourceUrl": "https://baokao.offcn.com/index.php/zwcx/zw/261005949.html"
+    "sourceUrl": "https://baokao.offcn.com/index.php/zwcx/zw/261005949.html",
+    "examDate": "2026-11-29"
   },
   {
     "id": "CSU-LIB-001",
@@ -5315,7 +5317,7 @@
     "phone": "邮箱 f-lib@csu.edu.cn",
     "apply": "2026-11-30 前将报名表、简历、学历学位证、身份证等材料发至 f-lib@csu.edu.cn",
     "deadline": "2026-11-30",
-    "status": "closing",
+    "status": "closed",
     "source": "中南大学人事处招聘公告",
     "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm"
   },
@@ -5350,7 +5352,7 @@
     "phone": "邮箱 f-lib@csu.edu.cn",
     "apply": "2026-11-30 前发送材料至 f-lib@csu.edu.cn",
     "deadline": "2026-11-30",
-    "status": "closing",
+    "status": "closed",
     "source": "中南大学人事处招聘公告",
     "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm"
   },

@@ -12,7 +12,7 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   };
   var nl2 = function (v) { return esc(v).replace(/\n/g, "<br>"); };
-  var STATUS_ORDER = { open: 0, closing: 1, "exam-soon": 2, upcoming: 3, closed: 4, archived: 5 };
+  var STATUS_ORDER = { open: 0, closing: 1, "exam-soon": 2, upcoming: 3, closed: 4, "exam-done": 5, archived: 6 };
 
   /* ---------- 时间基准：以浏览器当前日期（Asia/Shanghai）为准，不用快照日 ---------- */
   function fmtDate(d) {
@@ -335,29 +335,70 @@
     return liveScheduleItems().concat(LIVE_ITEMS).concat((D.feed && D.feed.items) ? D.feed.items : []);
   }
 
-  /* 让所有时间字段跟随真实日期：状态流转 + NEW 重算 */
+  /* 让所有时间字段跟随真实日期：状态流转 + NEW 重算
+     状态完全由「今天」相对两个日期推导，不依赖快照里写死的状态：
+       报名截止前              → open / closing（3 天内）
+       报名已截止、笔试未到    → exam-soon「即将笔试」
+       笔试日期已过            → exam-done「笔试已结束」
+     这样 ?as-of= 预览任意一天都能正确倒推，也不会把已考完的笔试标成「即将笔试」。 */
   function applyDailyRefresh() {
     D.feed = D.feed || {};
     D.feed.typeLabels = D.feed.typeLabels || {};
     D.feed.typeLabels.schedule = "预排期日程";
+    var DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+    function dateOnly(v) { var s = String(v || "").trim(); return DATE_RE.test(s) ? s : ""; }
+    var labels = Object.keys(D.statusMap || {}).map(function (k) { return D.statusMap[k].label; });
+    /* upcoming / archived 由数据人工标注，不参与自动流转 */
+    var TIME_DRIVEN = { open: 1, closing: 1, "exam-soon": 1, "exam-done": 1, closed: 1 };
+
+    function derive(o, exam, dl) {
+      var de = exam ? daysFrom(exam) : null;
+      var dd = dl ? daysFrom(dl) : null;
+      if (de !== null && de < 0) return "exam-done";
+      if (dd !== null && dd < 0) {
+        /* 构建期已判定「笔试已结束」但卡片未带笔试日期时，保持终态，不降级为已截止 */
+        if (!exam && o.status === "exam-done") return "exam-done";
+        return (de !== null && de >= 0) ? "exam-soon" : "closed";
+      }
+      if (dd !== null) return dd <= 3 ? "closing" : "open";
+      return o.status;
+    }
+    function syncTags(o) {
+      var tags = o.tags || [];
+      /* 只处理原本就带状态标签的条目，不给普通条目凭空加状态词 */
+      if (!tags.some(function (t) { return labels.indexOf(t) >= 0; })) return;
+      var clean = tags.filter(function (t) { return labels.indexOf(t) < 0; });
+      var nl = (D.statusMap[o.status] || {}).label;
+      if (nl) clean.unshift(nl);
+      o.tags = clean.slice(0, 6);
+    }
     function flow(o) {
-      if (!o || !o.deadline) return;
-      var d = daysFrom(o.deadline);
-      if (d === null) return;
-      if (d < 0) o.status = "closed";
-      else if (o.status === "open" || o.status === "closing") o.status = d <= 3 ? "closing" : "open";
+      if (!o || !TIME_DRIVEN[o.status]) return;
+      o.status = derive(o, dateOnly(o.examDate), dateOnly(o.deadline || o.applyEnd));
+      syncTags(o);
     }
     (D.notices || []).forEach(flow);
     (D.positions || []).forEach(flow);
+
     (D.feed.items || []).forEach(function (x) {
-      var dl = "";
+      var dl = "", exam = "", nodeDate = "";
       (x.kpis || []).forEach(function (k) {
         if (k.label === "报名截止" || k.label === "节点日期") dl = k.value;
+        if (k.label === "笔试时间" || k.label === "笔试日期" || k.label === "笔试 / 考核") exam = k.value;
+        if (k.label === "节点日期") nodeDate = k.value;
       });
-      if (/^\d{4}-\d{2}-\d{2}$/.test(String(dl))) {
-        var d = daysFrom(dl);
-        if (d < 0 && x.status && x.status !== "archived" && x.status !== "closed") x.status = "closed";
-        else if (d >= 0 && d <= 3 && x.status === "open") x.status = "closing";
+      dl = dateOnly(dl); exam = dateOnly(exam);
+      if (TIME_DRIVEN[x.status]) {
+        x.status = derive(x, exam, dl);
+        syncTags(x);  /* 状态标签随状态一起换，避免「已截止」却仍挂 #即将笔试 */
+      }
+      /* 时间节点卡片的「距今」在构建期是快照值，按当前日期重算（含 as-of 预览） */
+      nodeDate = dateOnly(nodeDate);
+      if (nodeDate && x.type === "alert") {
+        var nd = daysFrom(nodeDate);
+        (x.kpis || []).forEach(function (k) {
+          if (k.label === "距今") k.value = nd < 0 ? "已过 " + (-nd) + " 天" : (nd === 0 ? "就在今天" : "还有 " + nd + " 天");
+        });
       }
       x.isNew = dateDiff(x.date, TODAY) >= 0 && dateDiff(x.date, TODAY) <= 1;
     });
@@ -794,7 +835,7 @@
     var cats = uniq(D.notices.map(function (n) { return n.category; }));
     el("notice-filters",
       filterRow("状态", "notices", "status", [{ v: "all", l: "全部" }].concat(
-        ["open", "closing", "exam-soon", "upcoming", "closed", "archived"].map(function (k) { return { v: k, l: D.statusMap[k].label }; })), f.status) +
+        ["open", "closing", "exam-soon", "upcoming", "closed", "exam-done", "archived"].map(function (k) { return { v: k, l: D.statusMap[k].label }; })), f.status) +
       filterRow("类别", "notices", "category", [{ v: "all", l: "全部" }].concat(cats.map(function (x) { return { v: x, l: x }; })), f.category) +
       filterRow("地区", "notices", "region", [
         { v: "all", l: "全部" },
@@ -873,7 +914,7 @@
     el("position-filters",
       filterRow("学历", "positions", "edu", eduOptions(), f.edu) +
       filterRow("专业", "positions", "major", [{ v: "all", l: "全部" }, { v: "计算机类", l: "计算机类" }, { v: "信息管理类", l: "信息管理类" }, { v: "不限专业", l: "不限专业" }], f.major) +
-      filterRow("状态", "positions", "status", [{ v: "all", l: "全部" }, { v: "open", l: "正在报名" }, { v: "closing", l: "即将截止" }, { v: "exam-soon", l: "即将笔试" }, { v: "closed", l: "已截止" }, { v: "archived", l: "历史归档" }], f.status) +
+      filterRow("状态", "positions", "status", [{ v: "all", l: "全部" }, { v: "open", l: "正在报名" }, { v: "closing", l: "即将截止" }, { v: "exam-soon", l: "即将笔试" }, { v: "closed", l: "已截止" }, { v: "exam-done", l: "笔试已结束" }, { v: "archived", l: "历史归档" }], f.status) +
       filterRow("类别", "positions", "category", [{ v: "all", l: "全部" }, { v: "公务员", l: "公务员" }, { v: "事业单位", l: "事业单位" }, { v: "编外/派遣", l: "编外 / 派遣" }], f.category) +
       '<div class="filter-search"><input type="search" id="position-q" placeholder="搜索单位 / 岗位 / 专业 / 城市" value="' + esc(f.q) + '"></div>'
     );
@@ -883,7 +924,7 @@
       '<span><i style="background:var(--open)"></i>正在报名</span>' +
       '<span><i style="background:var(--brick)"></i>即将截止 / 笔试</span>' +
       '<span><i style="background:var(--gold-bright)"></i>预告</span>' +
-      '<span><i style="background:var(--muted)"></i>已截止 / 历史归档（用于岗位画像与 2027 预判）</span>');
+      '<span><i style="background:var(--muted)"></i>已截止 / 笔试已结束 / 历史归档（用于岗位画像与 2027 预判）</span>');
   }
   function positionMatch(p) {
     var f = state.positions;

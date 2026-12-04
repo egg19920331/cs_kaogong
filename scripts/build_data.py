@@ -14,11 +14,82 @@
 一条命令重建全部：python3 scripts/build_data.py
 """
 import json
-from datetime import datetime
+import re
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
+
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def as_date(v):
+    """只接受严格的 YYYY-MM-DD，避免把文案里的日期误判成节点。"""
+    s = str(v or "").strip()
+    if not DATE_RE.match(s):
+        return None
+    try:
+        return date.fromisoformat(s)
+    except ValueError:
+        return None
+
+
+def derive_status(o, today):
+    """按构建当天重算岗位 / 公告状态，避免静态快照把状态写死在考前。
+
+    与前端 applyDailyRefresh() 使用同一套规则：
+      报名截止前           → open / closing（3 天内）
+      报名已截止、笔试未到 → exam-soon「即将笔试」
+      笔试日期已过         → exam-done「笔试已结束」
+    upcoming / archived 为人工标注，不参与自动流转。
+    deadline 缺省时回退到 applyEnd；笔试日期缺省时从 apply 文案里提取一次。
+    """
+    TIME_DRIVEN = ("open", "closing", "exam-soon", "exam-done", "closed")
+    cur = str(o.get("status") or "")
+    if cur not in TIME_DRIVEN:
+        return cur
+    exam = as_date(o.get("examDate"))
+    if not exam:
+        m = re.search(r"笔试\s*(20\d{2}-\d{2}-\d{2})", str(o.get("apply") or ""))
+        if m:
+            exam = as_date(m.group(1))
+    dl = as_date(o.get("deadline")) or as_date(o.get("applyEnd"))
+    if exam and exam < today:
+        return "exam-done"
+    if dl and dl < today:
+        return "exam-soon" if (exam and exam >= today) else "closed"
+    if dl:
+        return "closing" if (dl - today).days <= 3 else "open"
+    return cur
+
+
+def normalize_status(content, positions, today):
+    """每日构建时回写状态，保证导出的静态数据也不残留过期状态标签。"""
+    changed = {"notices": 0, "positions": 0}
+    for n in content.get("notices", []):
+        new = derive_status(n, today)
+        if new != n.get("status"):
+            n["status"] = new
+            changed["notices"] += 1
+        # 状态标签同步（公告自带 tags 里可能残留旧状态词）
+        labels = {v.get("label") for v in content.get("statusMap", {}).values()}
+        old = [t for t in (n.get("tags") or []) if t in labels]
+        if old:
+            n["tags"] = [t for t in n["tags"] if t not in labels]
+            lab = (content.get("statusMap", {}).get(new) or {}).get("label")
+            if lab:
+                n["tags"].insert(0, lab)
+    for p in positions:
+        if not p.get("examDate"):
+            m = re.search(r"笔试\s*(20\d{2}-\d{2}-\d{2})", str(p.get("apply") or ""))
+            if m:
+                p["examDate"] = m.group(1)
+        new = derive_status(p, today)
+        if new != p.get("status"):
+            p["status"] = new
+            changed["positions"] += 1
+    return changed
 
 
 def load(name, default=None):
@@ -67,6 +138,14 @@ def main():
     content = load("content.json")
     positions = load("positions.json")
     stats = load("stats.json")
+
+    # 每次重建都按「Asia/Shanghai 当前日期」重算状态并回写，与浏览器端 TODAY 对齐，
+    # 避免「笔试已过仍标即将笔试」这类快照残留；不依赖 snapshotDate 是否被更新。
+    today = datetime.now(timezone(timedelta(hours=8))).date()
+    changed = normalize_status(content, positions, today)
+    (D / "content.json").write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+    (D / "positions.json").write_text(json.dumps(positions, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("状态按 %s 重算：公告 %d 条、岗位 %d 条发生流转" % (today, changed["notices"], changed["positions"]))
 
     data = {
         "meta": {**content["meta"], "generatedAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")},

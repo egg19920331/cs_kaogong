@@ -82,6 +82,7 @@ def build():
     meta = content.get("meta", {})
     today = meta.get("snapshotDate") or datetime.now().strftime("%Y-%m-%d")
     status_map = content.get("statusMap", {})
+    status_labels = {v.get("label") for v in status_map.values() if v.get("label")}
     required = (content.get("knowledge") or {}).get("requiredByTag") or {}
     feed = []
 
@@ -98,6 +99,8 @@ def build():
             score = 88
         elif sid == "closed":
             score = 70
+        elif sid == "exam-done":
+            score = 62
         else:
             score = 64
         if n.get("itFriendly"):
@@ -106,7 +109,8 @@ def build():
             score += 2
         score = min(score, 99)
 
-        tags = list(n.get("tags") or [])
+        # 先剔除数据里残留的旧状态词，再插入当前状态，避免「已截止」和 #即将笔试 并存
+        tags = [t for t in list(n.get("tags") or []) if t not in status_labels]
         if label:
             tags.insert(0, label)
         if n.get("itFriendly"):
@@ -146,7 +150,8 @@ def build():
     # 代表岗位保留全部硬条件，其余同批岗位在摘要中列出编号并指向岗位库。
     notice_date = {n["id"]: (n.get("publishDate") or today)
                    for n in content.get("notices", [])}
-    STATUS_RANK = {"open": 0, "closing": 1, "exam-soon": 2, "upcoming": 3, "closed": 4, "archived": 5}
+    STATUS_RANK = {"open": 0, "closing": 1, "exam-soon": 2, "upcoming": 3,
+                   "closed": 4, "archived": 5, "exam-done": 6}
 
     def norm_title(t):
         return re.sub(r"[0-9０-９]+(?:类)?$", "", str(t or "")).strip() or str(t or "")
@@ -154,7 +159,8 @@ def build():
     def srank(p):
         return STATUS_RANK.get(p.get("status"), 9)
 
-    pick = [p for p in positions if p.get("status") in ("open", "closing", "exam-soon")]
+    # 笔试已结束的岗位仍保留在信息流里，但按公告发布日归档、不再冒充「今日 NEW」
+    pick = [p for p in positions if p.get("status") in ("open", "closing", "exam-soon", "exam-done")]
     extra = [p for p in positions
              if p.get("status") == "archived" and p.get("region") in ("长沙", "省直")
              and p.get("majorTag") == "计算机类"]
@@ -163,6 +169,10 @@ def build():
         key = (p.get("org"), norm_title(p.get("title")))
         groups.setdefault(key, []).append(p)
     ordered = sorted(groups.items(), key=lambda kv: (min(srank(p) for p in kv[1]), -len(kv[1])))
+    # 笔试已结束的岗位状态优先级最低，容易被 [:22] 截断；提到生成队列最前，
+    # 但它们的卡片日期用公告发布日，feed 最终按日期倒序会自然沉到末尾，不占首页。
+    done_keys = {k for k, v in groups.items() if any(q.get("status") == "exam-done" for q in v)}
+    ordered = [kv for kv in ordered if kv[0] in done_keys] + [kv for kv in ordered if kv[0] not in done_keys]
 
     for gkey, ps in ordered[:22]:
         p = sorted(ps, key=lambda x: (srank(x), -int(x.get("count") or 1)))[0]
@@ -197,7 +207,7 @@ def build():
             "source": p.get("source", ""),
             "sourceUrl": p.get("sourceUrl", ""),
             "sourceType": "官方",
-            "score": 94 if p.get("status") in ("open", "closing") else 80,
+            "score": 94 if p.get("status") in ("open", "closing") else (62 if p.get("status") == "exam-done" else 80),
             "heatLabel": "岗位匹配度",
             "tags": [p.get("majorTag", ""), p.get("category", ""), p.get("region", ""),
                      p.get("education", ""), status_map.get(p.get("status"), {}).get("label", "")],
@@ -359,22 +369,35 @@ def build():
         }))
 
     # ---------- 7. 关键时间节点 ----------
+    # 已过节点不再显示「距今 N 天」和「提前 3 天备材料」，也不占今日流，避免误导。
     for c in content.get("countdowns", []):
+        delta = days_between(today, c.get("date", today))
+        past = delta < 0
+        if past:
+            dist = "已过 %d 天" % (-delta)
+            why = "该节点已结束：报名 / 笔试均不可补报，请转向成绩发布、资格复审与面试准备。"
+            node_score, node_tags, node_date = 40, ["已过节点", "回顾"], c.get("date") or today
+            node_title = "%s（%s · 已结束）" % (c.get("label", ""), c.get("date", ""))
+        else:
+            dist = "还有 %d 天" % delta if delta > 0 else "就在今天"
+            why = "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。"
+            node_score, node_tags, node_date = 86, ["倒计时", "关键节点"], today
+            node_title = "%s（%s）" % (c.get("label", ""), c.get("date", ""))
         feed.append(make({
             "id": "C-" + c["id"],
             "type": "alert",
             "typeLabel": "时间节点",
-            "date": today,
-            "title": "%s（%s）" % (c.get("label", ""), c.get("date", "")),
+            "date": node_date,
+            "title": node_title,
             "summary": c.get("note", ""),
-            "why": "错过报名 / 笔试节点无法补报，建议提前 3 天完成材料准备。",
+            "why": why,
             "source": "各招录机关官方公告汇总",
             "sourceUrl": "",
             "sourceType": "官方",
-            "score": 86,
+            "score": node_score,
             "heatLabel": "紧急度",
-            "tags": ["倒计时", "关键节点"],
-            "kpis": kpis(("节点日期", c.get("date")), ("距今", str(abs(days_between(today, c.get("date", today)) or 0)) + " 天")),
+            "tags": node_tags,
+            "kpis": kpis(("节点日期", c.get("date")), ("距今", dist)),
             "ref": {"kind": "anchor", "id": "notices"},
             "detailLabel": "查看相关公告",
         }))

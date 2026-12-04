@@ -189,7 +189,7 @@ def manual_positions():
             "certificate": "不限", "exam": "行测、申论（市地级及以下）、金融监管计算机类专业科目", "other": "主要从事金融信息科技风险监管、电子设备软硬件管理及信息系统运行维护；报名时须同时填写专业名称与专业代码",
             "service": "不限", "ratio": "3:1", "physical": "无", "health": "公务员录用体检通用标准",
             "phone": "0731-82830698 / 0731-82830426",
-            "apply": "报名已于 2026-10-24 结束；笔试 2026-11-29", "deadline": "2026-10-24", "status": "exam-soon",
+            "apply": "报名已于 2026-10-24 结束；笔试 2026-11-29 已结束", "deadline": "2026-10-24", "examDate": "2026-11-29", "status": "exam-done",
             "source": "2027年度国考职位表（国家公务员局）", "sourceUrl": "https://www.gwyzwb.com/2027/17108.html",
         },
         {
@@ -203,7 +203,7 @@ def manual_positions():
             "exam": "行测、申论（市地级及以下）", "other": "主要从事金融科技建设和管理、综合管理等工作；各学历阶段均需取得相应学历学位；专业条件以最高学历对应专业为准",
             "service": "不限", "ratio": "3:1", "physical": "无", "health": "公务员录用体检通用标准",
             "phone": "0731-84301504 / 0731-84301573",
-            "apply": "报名已于 2026-10-24 结束；笔试 2026-11-29", "deadline": "2026-10-24", "status": "exam-soon",
+            "apply": "报名已于 2026-10-24 结束；笔试 2026-11-29 已结束", "deadline": "2026-10-24", "examDate": "2026-11-29", "status": "exam-done",
             "source": "2027年度国考职位表（国家公务员局）", "sourceUrl": "https://baokao.offcn.com/index.php/zwcx/zw/261005949.html",
         },
         {
@@ -217,7 +217,7 @@ def manual_positions():
             "other": "资源采访与招投标、资产登记建账、资源内容揭示与描述、读者答疑与故障处理、资源数据及利用数据统计分析、协助阅读推广；实行劳务派遣",
             "service": "不限", "ratio": "不限", "physical": "无", "health": "体检与政审",
             "phone": "邮箱 f-lib@csu.edu.cn",
-            "apply": "2026-11-30 前将报名表、简历、学历学位证、身份证等材料发至 f-lib@csu.edu.cn", "deadline": "2026-11-30", "status": "closing",
+            "apply": "2026-11-30 前将报名表、简历、学历学位证、身份证等材料发至 f-lib@csu.edu.cn", "deadline": "2026-11-30", "status": "closed",
             "source": "中南大学人事处招聘公告", "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm",
         },
         {
@@ -231,7 +231,7 @@ def manual_positions():
             "other": "开展战略情报分析、知识产权分析、科技查新、专题检索服务；需较好的文字表达与文书处理能力",
             "service": "不限", "ratio": "不限", "physical": "无", "health": "体检与政审",
             "phone": "邮箱 f-lib@csu.edu.cn",
-            "apply": "2026-11-30 前发送材料至 f-lib@csu.edu.cn", "deadline": "2026-11-30", "status": "closing",
+            "apply": "2026-11-30 前发送材料至 f-lib@csu.edu.cn", "deadline": "2026-11-30", "status": "closed",
             "source": "中南大学人事处招聘公告", "sourceUrl": "https://rsc.csu.edu.cn/info/1123/2033.htm",
         },
         {
