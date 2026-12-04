@@ -246,7 +246,7 @@ def build():
 
     # ---------- 4. 每日扫描真实捕获：体现「每天更新」的线索流 ----------
     in_items = inbox.get("items") or []
-    announcements = [i for i in in_items if i.get("kind") == "公告"]
+    announcements = [i for i in in_items if i.get("kind") != "辟谣"]
     src_counts = Counter(i.get("source", "") for i in announcements)
     for it in announcements:
         found_at = it.get("foundAt") or ""
@@ -254,27 +254,29 @@ def build():
         feed.append(make({
             "id": it.get("id") or ("S-" + str(len(feed))),
             "type": "scan",
-            "typeLabel": "信源捕获",
+            "typeLabel": "自动收录",
             "date": captured,
             "time": found_at[11:16],
             "title": it.get("title", ""),
-            "summary": "每日自动扫描在「%s」栏目捕获（该栏目本轮共 %d 条公告线索），公告发布日期 %s。"
-                       "原文链接已记录，需人工核对岗位表、报名时间与专业要求后，才会升级为正式招考条目。"
+            "summary": "每日自动扫描在「%s」栏目捕获，并已直接发布为招考条目（该栏目本轮共 %d 条），公告发布日期 %s。"
+                       "原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。"
                        % (it.get("source", ""), src_counts.get(it.get("source", ""), 0),
                           it.get("date") or "未标注"),
-            "why": "来源为政府官网栏目，属于权威信源；新公告往往在发布后 1—3 天内开放报名，早发现早准备材料。",
-            "tip": "点击「查看原文」核对岗位表附件；若含计算机 / 信息管理类岗位，下一轮更新会补入岗位库与必备知识储备。",
+            "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
+            "tip": "点击「查看原文」核对岗位表附件；本条未经人工核对，可在招考信息页用「收录方式」筛选区分自动 / 人工条目。",
             "source": it.get("source", ""),
             "sourceUrl": it.get("url", ""),
-            "sourceType": "官方",
+            "sourceType": ("官方" if any(k in (it.get("source") or "")
+                                        for k in ("人社", "政府", "红星网", "公务员局", "教育部"))
+                           else "机构"),
             "score": 72,
             "heatLabel": "时效分",
-            "tags": ["每日扫描", "待原文核验", it.get("source", "").split(" · ")[0]],
+            "tags": ["每日扫描", "已自动发布", it.get("source", "").split(" · ")[0]],
             "kpis": kpis(("公告发布日期", it.get("date")), ("捕获时间", found_at),
                          ("同栏目线索", str(src_counts.get(it.get("source", ""), 0)) + " 条"),
-                         ("核验状态", "线索池 · 待核对")),
+                         ("发布状态", "已发布 · 请核对原文")),
             "isNew": captured >= today,
-            "needVerify": True,
+            "needVerify": False,
             "detailLabel": "查看原文",
         }))
 
