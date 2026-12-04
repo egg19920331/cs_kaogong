@@ -38,6 +38,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -48,7 +49,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
-TIMEOUT = 12
+TIMEOUT = (5, 10)  # (连接超时, 读超时)；境外 runner 上快速失败、留出重试次数
 
 # 抓取目标：优先政府官网列表页；社媒站点因需登录，只登记状态，不强行抓取
 SCAN_TARGETS = [
@@ -163,9 +164,34 @@ def log(msg):
     print(msg, flush=True)
 
 
+RETRYABLE_STATUS = {403, 418, 429, 500, 502, 503, 504}
+
+
+def _browser_headers(url):
+    """贴近真实浏览器的请求头，降低政务站 WAF 返回 418 / 拦截页的概率。"""
+    p = urlparse(url)
+    return {
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        "Accept-Encoding": "gzip, deflate",
+        "Cache-Control": "no-cache",
+        "Upgrade-Insecure-Requests": "1",
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "same-origin",
+        "Connection": "keep-alive",
+        "Referer": f"{p.scheme}://{p.netloc}/",
+    }
+
+
 def http_get(url):
-    """兼容部分政府站点的国密 SSL：https 失败时自动降级到 http，并跳过证书校验。"""
-    headers = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Language": "zh-CN,zh;q=0.9"}
+    """兼容政务站：https 失败降级 http、跳过国密证书校验，并做多轮退避重试。
+
+    GitHub Actions 的境外 runner 访问部分长沙政务站会出现连接重置 / TLS 握手失败 /
+    WAF 418 拦截。这里对每个协议做 3 轮退避重试，并把 418/403/429/5xx 视为可重试；
+    仍失败则如实记入扫描日志，绝不编造内容。
+    """
     variants = [url]
     if url.startswith("https://"):
         variants.append("http://" + url[8:])
@@ -173,19 +199,20 @@ def http_get(url):
         variants.append("https://" + url[7:])
     last = None
     for u in variants:
-        # 国内政府站偶发连接抖动 / 读超时，重试一次；非 200 不再重试，换下一个协议
-        for attempt in range(2):
+        headers = _browser_headers(u)
+        for attempt in range(3):
             try:
                 r = requests.get(u, headers=headers, timeout=TIMEOUT, verify=False)
                 if r.status_code == 200 and len(r.content) > 500:
                     r.encoding = r.apparent_encoding or "utf-8"
                     return r.text, u, None
                 last = f"HTTP {r.status_code} ({len(r.content)} bytes)"
-                break
+                if r.status_code not in RETRYABLE_STATUS:
+                    break
             except Exception as e:
                 last = f"{type(e).__name__}: {str(e)[:90]}"
-                if attempt == 0:
-                    continue
+            if attempt < 2:
+                time.sleep(0.6 * (attempt + 1))
     return None, url, last
 
 
