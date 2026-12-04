@@ -2,9 +2,12 @@
 # -*- coding: utf-8 -*-
 """湘考雷达 · 信源扫描与增量更新器
 
-设计原则：**抓取到的只是线索，不自动发布**。
-政府网站是唯一报考依据，任何新增公告都必须由人工 / Agent 核对原文与附件后，
-才会从 data/inbox.json 进入 data/content.json 并重建站点。
+设计原则（2026-12-04 用户授权「信源渠道来的信息可以直接发布」）：
+扫描到的公告线索会**自动发布**为正式招考条目（data/inbox.json → data/content.json），
+按原文 URL 幂等去重，并标记 autoPublished、保留原文链接与地域推断。
+自动条目在页面「收录方式」筛选里可与人工核验条目分开查看；详情明确提示
+「未经人工核对，请以官方原文为准」，不伪造报名时间、岗位表、招录人数等字段。
+「官方辟谣 / 防骗提醒」是唯一例外：误发风险最高，仍保持人工核对，不自动发布。
 
 「官方辟谣 / 防骗提醒」是准入最严的一类信源：扫描器只用官方域名识别
 「严正声明 / 澄清 / 谨防 / 合规提示 / 特别提醒」等标题，命中后写入线索池并标记
@@ -14,14 +17,17 @@ content.json 的 antiFraud 区。任何情况下都不会自动发布成正式�
 用法：
     python3 scripts/update_data.py daily              # 每日：扫描 1—2 类信源 + 辟谣关键词
     python3 scripts/update_data.py weekly             # 每周：重算统计 + 重打包 Skill
-    python3 scripts/update_data.py daily --apply      # 把 inbox 中 verified 的线索并入站点
-    python3 scripts/update_data.py daily --dry-run    # 只扫描、不写文件（不加此参数则默认写文件）
+    python3 scripts/update_data.py daily --apply         # 旧的人工核验并入路径（保留兼容）
+    python3 scripts/update_data.py daily --publish-only  # 不扫描，只把线索池公告自动发布并重建
+    python3 scripts/update_data.py daily --dry-run       # 只扫描、不写文件（不加此参数则默认写文件）
 
 输出：
-    data/inbox.json       待核实线索（新增公告候选 / 辟谣线索）
+    data/inbox.json       信源线索（公告线索会自动发布；辟谣线索留在人工核对池）
     data/scan-log.json    每次扫描的时间、信源、成功/失败、新增数
+    data/content.json     招考公告（含自动发布条目）
 """
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -297,8 +303,11 @@ def scan(mode, dry_run):
         (DATA / "scan-log.json").write_text(json.dumps(logs[-60:], ensure_ascii=False, indent=2), encoding="utf-8")
         log(f"\n已写入 inbox.json（累计 {len(inbox['items'])} 条线索）与 scan-log.json")
 
+        # 用户已授权：线索池中的公告直接发布为正式招考条目（按 URL 幂等去重）
+        auto_publish_inbox(rebuild=False)
+
         # 关键：扫描后必须重建页面，否则定时任务跑了站点也不会变。
-        # 快照日表示「截至今天已完成一次扫描 + 核对」，不代表新增公告已上线。
+        # 快照日表示「截至今天已完成一次扫描 + 自动发布」。
         now = datetime.now(timezone(timedelta(hours=8)))
         cp = DATA / "content.json"
         try:
@@ -332,11 +341,112 @@ def scan(mode, dry_run):
             sys.exit(1)
         if alert_items:
             log("辟谣线索 %d 条已进人工核对池（autoPublish=false）；核对发布主体与原文链接后才可写入 antiFraud 区。" % alert_items)
-        log("完成：本站每日自动更新链路已跑通（新公告仍需核对原文后 --apply 上线）")
+        log("完成：扫描 → 自动发布 → 重建 已跑通（辟谣类仍留人工核对池）")
     else:
         log(f"\n[dry-run] 未写文件；本次会新增 {new_items} 条线索（其中辟谣线索 {alert_items} 条）")
 
     return new_items
+
+
+def _infer_region(title):
+    """从标题推断地域；判断不了就如实标注，不硬凑成湖南。"""
+    t = title or ""
+    if any(k in t for k in ("长沙", "湘江新区", "湖南", "湘", "岳麓", "望城", "浏阳", "宁乡")):
+        return "湖南 / 长沙相关"
+    return "省外 / 未标注"
+
+
+def _infer_source_type(source):
+    s = source or ""
+    official = ("人社", "人民政府", "红星网", "公务员局", "教育部", "中国政府网", "政府网")
+    return "官方" if any(k in s for k in official) else "机构"
+
+
+def notice_from_inbox(it):
+    """把一条信源线索转成页面可渲染的招考公告（不编造未采集到的字段）。"""
+    url = str(it.get("url") or "").strip()
+    title = str(it.get("title") or "").strip()
+    if not url.startswith("http") or len(title) < 6:
+        return None
+    source = str(it.get("source") or "").strip() or "见原文"
+    found = str(it.get("foundAt") or "").strip()
+    captured = found[:10]
+    pub = str(it.get("date") or "").strip()
+    shown_date = pub or captured
+    date_note = ("公告发布日期 " + pub) if pub else (
+        "页面未标注发布日期，按信源捕获日 " + (captured or "—") + " 展示")
+    kind = str(it.get("kind") or "公告")
+    # 政策新闻 / 表彰类不是招考公告，单独归类，避免混进公告列表被误读
+    category = "自动收录" if kind in ("公告", "公示") else "信源资讯"
+    kind_note = {"公告": "招考公告", "公示": "招录公示",
+                 "其他": "政策 / 资讯（非招考公告）"}.get(kind, "信源线索")
+    kind_tag = {"公告": "公告", "公示": "公示", "其他": "资讯"}.get(kind, "线索")
+    return {
+        "id": "AUTO-" + hashlib.md5(url.encode("utf-8")).hexdigest()[:10].upper(),
+        "title": title,
+        "org": source,
+        "region": _infer_region(title),
+        "category": category,
+        "publishDate": shown_date,
+        "status": "upcoming",
+        "applyStart": "", "applyEnd": "", "examDate": "",
+        "recruits": 0, "positions": 0,
+        "itFriendly": False,
+        "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+        "summary": ("由「%s」每日自动扫描收录，类型为%s。%s。本条未经人工核对，"
+                    "报名时间、招录人数、岗位表与专业要求均以官方原文为准。"
+                    % (source, kind_note, date_note)),
+        "examSubjects": "", "applyMethod": "",
+        "sourceName": source,
+        "sourceUrl": url,
+        "extraSources": [],
+        "sourceType": _infer_source_type(source),
+        "tags": ["自动收录", kind_tag, "原文待核验"],
+        "tip": ("本条由信源自动收录、未经人工核对。请先确认是否属于长沙 / 湖南，"
+                "再点击官方原文核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。"),
+        "autoPublished": True,
+        "capturedAt": found,
+    }
+
+
+def auto_publish_inbox(rebuild=False):
+    """把线索池中的公告直接发布为正式招考条目（用户已授权 2026-12-04）。
+
+    幂等：以 sourceUrl 去重，重复运行不会新增重复条目。
+    辟谣类（kind=辟谣 / autoPublish=false）保持人工核对，不自动发布。
+    """
+    inbox = load_inbox()
+    cp = DATA / "content.json"
+    content = json.loads(cp.read_text(encoding="utf-8"))
+    existing = {str(n.get("sourceUrl") or "").strip() for n in content["notices"]}
+    added = 0
+    for it in inbox["items"]:
+        kind = str(it.get("kind") or "公告")
+        if kind == "辟谣" or it.get("autoPublish") is False:
+            continue
+        url = str(it.get("url") or "").strip()
+        if not url or url in existing:
+            continue
+        notice = notice_from_inbox(it)
+        if not notice:
+            continue
+        content["notices"].append(notice)
+        existing.add(url)
+        it["published"] = True
+        it["verified"] = True
+        added += 1
+    if added:
+        cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+        (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
+    log("自动发布：新增 %d 条招考公告（线索池累计 %d 条，按原文 URL 幂等去重）"
+        % (added, len(inbox["items"])))
+    if rebuild and added:
+        import subprocess
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
+        if r.returncode != 0:
+            log("[错误] 发布后重建失败，退出")
+            sys.exit(1)
+    return added
 
 
 def apply_inbox():
@@ -376,9 +486,14 @@ def apply_inbox():
 def main():
     ap = argparse.ArgumentParser(description="湘考雷达信源扫描器")
     ap.add_argument("mode", choices=["daily", "weekly"], help="daily=每日；weekly=每周")
-    ap.add_argument("--apply", action="store_true", help="把已核实的 inbox 线索并入站点")
+    ap.add_argument("--apply", action="store_true", help="把已核实的 inbox 线索并入站点（旧人工路径）")
+    ap.add_argument("--publish-only", action="store_true", help="不扫描，只把线索池公告自动发布并重建")
     ap.add_argument("--dry-run", action="store_true", help="只扫描不写文件")
     args = ap.parse_args()
+
+    if args.publish_only:
+        auto_publish_inbox(rebuild=True)
+        return
 
     if args.apply:
         apply_inbox()
