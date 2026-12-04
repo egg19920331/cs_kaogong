@@ -5,7 +5,7 @@
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
     "snapshotDate": "2026-12-04",
-    "snapshotTime": "19:31",
+    "snapshotTime": "20:08",
     "dataWindow": "2026-11-28 ~ 2027-11-28（未来 1 年）",
     "hotWindow": "近 1 年（2025-11-28 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
@@ -13,7 +13,7 @@
     "weeklyCron": "每周一 09:00（Asia/Shanghai）扫描 3、4 类信源并更新知识结构与答疑 Skill",
     "disclaimer": "本站为资讯聚合与备考参考，不构成报考依据。招录条件、时间、岗位以招录机关官方网站发布的公告及附件为准；第三方站点内容仅作线索，请点击「原文」核验。 凡要求加微信、先付费、承诺「内部名额 / 保过」的岗位信息，本站一律不收录。",
     "antiFraudIntro": "本区只收录已人工核对来源的官方声明、监管提示、执法通报与权威媒体调查。发布主体、日期、原文链接均逐条标注；扫描器命中的新线索先进人工核对池，不自动发布。",
-    "generatedAt": "2026-12-04 19:33:06"
+    "generatedAt": "2026-12-04 12:08:02"
   },
   "statusMap": {
     "open": {
@@ -15938,9 +15938,9 @@
     }
   ],
   "antiFraudCheck": {
-    "checkedAt": "2026-12-04 19:31",
+    "checkedAt": "2026-12-04 20:08",
     "total": 7,
-    "ok": 7,
+    "ok": 6,
     "items": [
       {
         "id": "AF-01",
@@ -15967,8 +15967,9 @@
         "id": "AF-04",
         "title": "官方考录公告自带防骗提醒：不轻信任何机构或个人发布的招考信息，不委托任何机构办辅导班",
         "url": "http://www.yjgx.gov.cn/zwgk/gwyzk/content/post_993439.html",
-        "ok": true,
-        "status": 200
+        "ok": false,
+        "status": 0,
+        "error": "ConnectionError"
       },
       {
         "id": "AF-05",
@@ -15995,16 +15996,16 @@
   },
   "scanSummary": {
     "lastScan": {
-      "time": "2026-12-04 19:31:17 +0800",
+      "time": "2026-12-04 20:08:02 +0800",
       "mode": "daily",
       "targets": 36,
-      "ok": 32,
-      "failed": 4,
-      "newCandidates": 8,
+      "ok": 17,
+      "failed": 19,
+      "newCandidates": 0,
       "antiFraudCandidates": 0,
       "cityTargets": 24,
-      "cityOk": 24,
-      "cityNew": 8,
+      "cityOk": 10,
+      "cityNew": 0,
       "results": [
         {
           "name": "湖南省人社厅 · 事业单位招聘",
@@ -16046,12 +16047,9 @@
         {
           "name": "湖南中公教育网",
           "url": "https://hn.offcn.com/",
-          "ok": true,
+          "ok": false,
           "city": false,
-          "district": "",
-          "candidates": 40,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
         },
         {
           "name": "易考吧",
@@ -16114,102 +16112,72 @@
         {
           "name": "长沙市人社局 · 事业单位公开招聘（选调）",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 12,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人社局 · 公务员录用（选调）考试",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 22,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人社局 · 人事考试（汇总）",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 21,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人社局 · 通知公告",
           "url": "http://rsj.changsha.gov.cn/zxzx_0/tzgg_131288/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人民政府 · 招考资讯",
           "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 10,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
         },
         {
           "name": "长沙市教育局 · 教师招聘",
           "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 6,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市教育局 · 人事信息",
           "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/rsxx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市卫健委 · 人事信息",
           "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 7,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
         },
         {
           "name": "长沙市卫健委 · 通知公告",
           "url": "http://wsjkw.changsha.gov.cn/zfxxgk/tzgg_1150/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
         },
         {
           "name": "芙蓉区 · 人事信息",
           "url": "http://www.furong.gov.cn/affairs/fdzdgknr/personnel/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "芙蓉区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "HTTP 418 (3224 bytes)"
         },
         {
           "name": "芙蓉区 · 通知公告",
@@ -16244,12 +16212,9 @@
         {
           "name": "岳麓区 / 湘江新区 · 人事信息",
           "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "岳麓区 / 湘江新区",
-          "candidates": 5,
-          "new": 0,
-          "alerts": 0
+          "reason": "SSLError: HTTPSConnectionPool(host='www.yuelu.gov.cn', port=443): Max retries exceeded with url: /yl"
         },
         {
           "name": "岳麓区 · 通知公告",
@@ -16284,12 +16249,9 @@
         {
           "name": "雨花区 · 通知公告",
           "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/qtfdxx/tzgg19_1/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "雨花区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded with url: /zw"
         },
         {
           "name": "雨花区 · 人事信息",
@@ -16298,18 +16260,15 @@
           "city": true,
           "district": "雨花区",
           "candidates": 5,
-          "new": 5,
+          "new": 0,
           "alerts": 0
         },
         {
           "name": "望城区 · 招考录用",
           "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "望城区",
-          "candidates": 10,
-          "new": 0,
-          "alerts": 0
+          "reason": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded with url:"
         },
         {
           "name": "望城区 · 通知公告",
@@ -16338,23 +16297,20 @@
           "city": true,
           "district": "浏阳市",
           "candidates": 3,
-          "new": 3,
+          "new": 0,
           "alerts": 0
         },
         {
           "name": "宁乡市 · 部门通知公告",
           "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "宁乡市",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "HTTP 418 (3224 bytes)"
         }
       ],
       "antiFraudLinks": {
         "total": 7,
-        "ok": 7
+        "ok": 6
       }
     },
     "pending": [
@@ -16413,7 +16369,7 @@
     "cityLocalTotal": 85
   },
   "feed": {
-    "generatedAt": "2026-12-04 19:33:06",
+    "generatedAt": "2026-12-04 12:08:02",
     "snapshotDate": "2026-12-04",
     "total": 552,
     "byType": {
@@ -16523,16 +16479,16 @@
       "2021-12-13": 1
     },
     "lastScan": {
-      "time": "2026-12-04 19:31:17 +0800",
+      "time": "2026-12-04 20:08:02 +0800",
       "mode": "daily",
       "targets": 36,
-      "ok": 32,
-      "failed": 4,
-      "newCandidates": 8,
+      "ok": 17,
+      "failed": 19,
+      "newCandidates": 0,
       "antiFraudCandidates": 0,
       "cityTargets": 24,
-      "cityOk": 24,
-      "cityNew": 8,
+      "cityOk": 10,
+      "cityNew": 0,
       "results": [
         {
           "name": "湖南省人社厅 · 事业单位招聘",
@@ -16574,12 +16530,9 @@
         {
           "name": "湖南中公教育网",
           "url": "https://hn.offcn.com/",
-          "ok": true,
+          "ok": false,
           "city": false,
-          "district": "",
-          "candidates": 40,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
         },
         {
           "name": "易考吧",
@@ -16642,102 +16595,72 @@
         {
           "name": "长沙市人社局 · 事业单位公开招聘（选调）",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 12,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人社局 · 公务员录用（选调）考试",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 22,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人社局 · 人事考试（汇总）",
           "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 21,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人社局 · 通知公告",
           "url": "http://rsj.changsha.gov.cn/zxzx_0/tzgg_131288/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市人民政府 · 招考资讯",
           "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 10,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
         },
         {
           "name": "长沙市教育局 · 教师招聘",
           "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 6,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市教育局 · 人事信息",
           "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/rsxx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
         },
         {
           "name": "长沙市卫健委 · 人事信息",
           "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 7,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
         },
         {
           "name": "长沙市卫健委 · 通知公告",
           "url": "http://wsjkw.changsha.gov.cn/zfxxgk/tzgg_1150/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "市直",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
         },
         {
           "name": "芙蓉区 · 人事信息",
           "url": "http://www.furong.gov.cn/affairs/fdzdgknr/personnel/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "芙蓉区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "HTTP 418 (3224 bytes)"
         },
         {
           "name": "芙蓉区 · 通知公告",
@@ -16772,12 +16695,9 @@
         {
           "name": "岳麓区 / 湘江新区 · 人事信息",
           "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "岳麓区 / 湘江新区",
-          "candidates": 5,
-          "new": 0,
-          "alerts": 0
+          "reason": "SSLError: HTTPSConnectionPool(host='www.yuelu.gov.cn', port=443): Max retries exceeded with url: /yl"
         },
         {
           "name": "岳麓区 · 通知公告",
@@ -16812,12 +16732,9 @@
         {
           "name": "雨花区 · 通知公告",
           "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/qtfdxx/tzgg19_1/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "雨花区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded with url: /zw"
         },
         {
           "name": "雨花区 · 人事信息",
@@ -16826,18 +16743,15 @@
           "city": true,
           "district": "雨花区",
           "candidates": 5,
-          "new": 5,
+          "new": 0,
           "alerts": 0
         },
         {
           "name": "望城区 · 招考录用",
           "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "望城区",
-          "candidates": 10,
-          "new": 0,
-          "alerts": 0
+          "reason": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded with url:"
         },
         {
           "name": "望城区 · 通知公告",
@@ -16866,26 +16780,341 @@
           "city": true,
           "district": "浏阳市",
           "candidates": 3,
-          "new": 3,
+          "new": 0,
           "alerts": 0
         },
         {
           "name": "宁乡市 · 部门通知公告",
           "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/",
-          "ok": true,
+          "ok": false,
           "city": true,
-          "district": "宁乡市",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
+          "reason": "HTTP 418 (3224 bytes)"
         }
       ],
       "antiFraudLinks": {
         "total": 7,
-        "ok": 7
+        "ok": 6
       }
     },
     "updateLog": [
+      {
+        "time": "2026-12-04 20:08:02 +0800",
+        "mode": "daily",
+        "targets": 36,
+        "ok": 17,
+        "failed": 19,
+        "newCandidates": 0,
+        "antiFraudCandidates": 0,
+        "cityTargets": 24,
+        "cityOk": 10,
+        "cityNew": 0,
+        "results": [
+          {
+            "name": "湖南省人社厅 · 事业单位招聘",
+            "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 20,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "湖南省人民政府 · 考录招聘信息",
+            "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+            "ok": false,
+            "city": false,
+            "reason": "HTTP 200 (142 bytes)"
+          },
+          {
+            "name": "红星网",
+            "url": "https://www.hxw.gov.cn/",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 11,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "国家公务员局",
+            "url": "http://www.scs.gov.cn/",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "湖南中公教育网",
+            "url": "https://hn.offcn.com/",
+            "ok": false,
+            "city": false,
+            "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
+          },
+          {
+            "name": "易考吧",
+            "url": "https://www.etest8.com/",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "高校人才网",
+            "url": "https://www.gaoxiaojob.com/",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 40,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "中国政府网 · 政策 / 声明",
+            "url": "https://www.gov.cn/zhengce/",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "教育部 · 新闻发布 / 提示",
+            "url": "http://www.moe.gov.cn/jyb_xwfb/",
+            "ok": true,
+            "city": false,
+            "district": "",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "知乎 · 湖南省考讨论",
+            "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "小红书 · 湖南省考",
+            "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "微博 · 湖南省考话题",
+            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
+            "ok": false,
+            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
+          },
+          {
+            "name": "长沙市人社局 · 事业单位公开招聘（选调）",
+            "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "长沙市人社局 · 公务员录用（选调）考试",
+            "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "长沙市人社局 · 人事考试（汇总）",
+            "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "长沙市人社局 · 通知公告",
+            "url": "http://rsj.changsha.gov.cn/zxzx_0/tzgg_131288/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "长沙市人民政府 · 招考资讯",
+            "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
+          },
+          {
+            "name": "长沙市教育局 · 教师招聘",
+            "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "长沙市教育局 · 人事信息",
+            "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/rsxx/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+          },
+          {
+            "name": "长沙市卫健委 · 人事信息",
+            "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
+          },
+          {
+            "name": "长沙市卫健委 · 通知公告",
+            "url": "http://wsjkw.changsha.gov.cn/zfxxgk/tzgg_1150/",
+            "ok": false,
+            "city": true,
+            "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
+          },
+          {
+            "name": "芙蓉区 · 人事信息",
+            "url": "http://www.furong.gov.cn/affairs/fdzdgknr/personnel/",
+            "ok": false,
+            "city": true,
+            "reason": "HTTP 418 (3224 bytes)"
+          },
+          {
+            "name": "芙蓉区 · 通知公告",
+            "url": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/",
+            "ok": true,
+            "city": true,
+            "district": "芙蓉区",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "天心区 · 考录招聘",
+            "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/",
+            "ok": true,
+            "city": true,
+            "district": "天心区",
+            "candidates": 10,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "天心区 · 人事信息",
+            "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/",
+            "ok": true,
+            "city": true,
+            "district": "天心区",
+            "candidates": 5,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "岳麓区 / 湘江新区 · 人事信息",
+            "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/",
+            "ok": false,
+            "city": true,
+            "reason": "SSLError: HTTPSConnectionPool(host='www.yuelu.gov.cn', port=443): Max retries exceeded with url: /yl"
+          },
+          {
+            "name": "岳麓区 · 通知公告",
+            "url": "http://www.yuelu.gov.cn/yl_xxgk/tzgg/",
+            "ok": true,
+            "city": true,
+            "district": "岳麓区",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "开福区 · 招考招录",
+            "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/",
+            "ok": true,
+            "city": true,
+            "district": "开福区",
+            "candidates": 10,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "开福区 · 人事信息",
+            "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/",
+            "ok": true,
+            "city": true,
+            "district": "开福区",
+            "candidates": 5,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "雨花区 · 通知公告",
+            "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/qtfdxx/tzgg19_1/",
+            "ok": false,
+            "city": true,
+            "reason": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded with url: /zw"
+          },
+          {
+            "name": "雨花区 · 人事信息",
+            "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/",
+            "ok": true,
+            "city": true,
+            "district": "雨花区",
+            "candidates": 5,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "望城区 · 招考录用",
+            "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/",
+            "ok": false,
+            "city": true,
+            "reason": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded with url:"
+          },
+          {
+            "name": "望城区 · 通知公告",
+            "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/",
+            "ok": true,
+            "city": true,
+            "district": "望城区",
+            "candidates": 6,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "浏阳市 · 通知公告",
+            "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/qtfdxx/tzgg/",
+            "ok": true,
+            "city": true,
+            "district": "浏阳市",
+            "candidates": 0,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "浏阳市 · 人事信息",
+            "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/rsxx/",
+            "ok": true,
+            "city": true,
+            "district": "浏阳市",
+            "candidates": 3,
+            "new": 0,
+            "alerts": 0
+          },
+          {
+            "name": "宁乡市 · 部门通知公告",
+            "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/",
+            "ok": false,
+            "city": true,
+            "reason": "HTTP 418 (3224 bytes)"
+          }
+        ],
+        "antiFraudLinks": {
+          "total": 7,
+          "ok": 6
+        }
+      },
       {
         "time": "2026-12-04 19:31:17 +0800",
         "mode": "daily",
@@ -18121,121 +18350,6 @@
             "ok": true,
             "candidates": 40,
             "new": 2,
-            "alerts": 0
-          },
-          {
-            "name": "中国政府网 · 政策 / 声明",
-            "url": "https://www.gov.cn/zhengce/",
-            "ok": true,
-            "candidates": 0,
-            "new": 0,
-            "alerts": 0
-          },
-          {
-            "name": "教育部 · 新闻发布 / 提示",
-            "url": "http://www.moe.gov.cn/jyb_xwfb/",
-            "ok": true,
-            "candidates": 0,
-            "new": 0,
-            "alerts": 0
-          },
-          {
-            "name": "知乎 · 湖南省考讨论",
-            "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-            "ok": false,
-            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-          },
-          {
-            "name": "小红书 · 湖南省考",
-            "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-            "ok": false,
-            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-          },
-          {
-            "name": "微博 · 湖南省考话题",
-            "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-            "ok": false,
-            "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-          }
-        ],
-        "antiFraudLinks": {
-          "total": 7,
-          "ok": 6
-        }
-      },
-      {
-        "time": "2026-12-01 09:11:20 +0800",
-        "mode": "daily",
-        "targets": 14,
-        "ok": 8,
-        "failed": 6,
-        "newCandidates": 9,
-        "antiFraudCandidates": 0,
-        "results": [
-          {
-            "name": "湖南省人社厅 · 事业单位招聘",
-            "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
-            "ok": true,
-            "candidates": 20,
-            "new": 0,
-            "alerts": 0
-          },
-          {
-            "name": "长沙市人社局 · 事业单位招考",
-            "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-            "ok": false,
-            "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-          },
-          {
-            "name": "湖南省人民政府 · 考录招聘信息",
-            "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
-            "ok": false,
-            "reason": "HTTP 200 (142 bytes)"
-          },
-          {
-            "name": "长沙市人民政府 · 部门人力招考",
-            "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-            "ok": false,
-            "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
-          },
-          {
-            "name": "红星网",
-            "url": "https://www.hxw.gov.cn/",
-            "ok": true,
-            "candidates": 11,
-            "new": 0,
-            "alerts": 0
-          },
-          {
-            "name": "国家公务员局",
-            "url": "http://www.scs.gov.cn/",
-            "ok": true,
-            "candidates": 0,
-            "new": 0,
-            "alerts": 0
-          },
-          {
-            "name": "湖南中公教育网",
-            "url": "http://hn.offcn.com/",
-            "ok": true,
-            "candidates": 40,
-            "new": 9,
-            "alerts": 0
-          },
-          {
-            "name": "易考吧",
-            "url": "https://www.etest8.com/",
-            "ok": true,
-            "candidates": 0,
-            "new": 0,
-            "alerts": 0
-          },
-          {
-            "name": "高校人才网",
-            "url": "https://www.gaoxiaojob.com/",
-            "ok": true,
-            "candidates": 40,
-            "new": 0,
             "alerts": 0
           },
           {
