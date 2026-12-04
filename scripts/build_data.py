@@ -30,9 +30,9 @@ def load(name, default=None):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def scan_summary():
-    """把最近一次信源扫描结果注入站点数据，让「每日更新」在页面上可见。"""
-    empty = {"lastScan": None, "pending": [], "pendingTotal": 0}
+def scan_summary(content):
+    """把最近一次扫描与「最近自动发布的公告」注入站点数据，让每日更新在页面上可见。"""
+    empty = {"lastScan": None, "pending": [], "pendingTotal": 0, "autoPublishedTotal": 0}
     lp, ip = D / "scan-log.json", D / "inbox.json"
     if not lp.exists() or not ip.exists():
         return empty
@@ -42,14 +42,18 @@ def scan_summary():
     except Exception:
         return empty
     last = logs[-1] if logs else None
-    notices = [i for i in inbox.get("items", []) if i.get("kind") == "公告" and not i.get("verified")]
     af_pending = [i for i in inbox.get("items", []) if i.get("kind") == "辟谣" and not i.get("verified")]
+    # 用户已授权自动发布：扫描面板改展示「最近自动收录的公告」，而不是待核对线索
+    published = [n for n in content.get("notices", []) if n.get("autoPublished")]
+    # 展示上本地优先：先按捕获时间倒序，再用稳定排序把湖南 / 长沙相关提到前面
+    published.sort(key=lambda x: str(x.get("capturedAt") or ""), reverse=True)
+    published.sort(key=lambda x: 0 if "省外" not in str(x.get("region") or "") else 1)
     pending = [{
-        "title": i["title"], "url": i.get("url", ""), "date": i.get("date", ""),
-        "source": i.get("source", ""),
-    } for i in notices[:6]]
-    return {"lastScan": last, "pending": pending, "pendingTotal": len(notices),
-            "antiFraudPending": len(af_pending)}
+        "title": n["title"], "url": n.get("sourceUrl", ""), "date": n.get("publishDate", ""),
+        "source": n.get("sourceName", ""),
+    } for n in published[:6]]
+    return {"lastScan": last, "pending": pending, "pendingTotal": len(published),
+            "autoPublishedTotal": len(published), "antiFraudPending": len(af_pending)}
 
 
 def main():
@@ -73,7 +77,7 @@ def main():
         "antiFraud": content.get("antiFraud", []),
         "antiFraudChecklist": content.get("antiFraudChecklist", []),
         "antiFraudCheck": load("anti-fraud-check.json", None),
-        "scanSummary": scan_summary(),
+        "scanSummary": scan_summary(content),
     }
 
     # 先写一次基础数据，再生成统一信息流，最后把 feed 合并进最终产物
