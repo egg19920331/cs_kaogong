@@ -39,6 +39,7 @@ import json
 import re
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
@@ -145,6 +146,122 @@ CS_LOCAL_TARGETS = [
     {"name": "宁乡市 · 部门通知公告", "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/", "type": "官方", "mode": "list", "city": True, "district": "宁乡市", "strict": "core"},
 ]
 # 长沙县政府门户（www.csx.gov.cn）目前是纯 JS 壳页，无静态可解析列表，如实不纳入扫描。
+
+# ---------- 准入过滤：湖南地域 + 公务员 / 事业单位（2026-12-04 用户要求去噪） ----------
+# 用户反馈：自动收录里混进了外省信息，以及不是公务员 / 事业单位的内容。
+# 下面这套规则同时用于「抓取时过滤」「自动发布前校验」和「存量清理」，
+# 保证清完之后每天 08:00 的定时任务也不会再把噪音带回来。
+HUNAN_PLACE = re.compile(
+    r"湖南|湘江新区|长沙|株洲|湘潭|衡阳|邵阳|岳阳|常德|张家界|益阳|郴州|"
+    r"永州|怀化|娄底|湘西|岳麓|望城|浏阳|宁乡|芙蓉|天心|开福|雨花|长沙县|星沙"
+)
+# 湖南官方信源（名称或域名）：这些栏目抓到的内容默认属于湖南范围，
+# 即使标题里没写「湖南」二字（例：南华大学附属第二医院招聘，来源是省人社厅）。
+HUNAN_OFFICIAL_SRC = re.compile(
+    r"湖南|长沙|红星网|湘江新区|岳麓|望城|浏阳|宁乡|芙蓉|天心|开福|雨花|"
+    r"hunan\.gov\.cn|changsha\.gov\.cn|hxw\.gov\.cn|furong\.gov\.cn|tianxin\.gov\.cn|"
+    r"yuelu\.gov\.cn|kaifu\.gov\.cn|yuhua\.gov\.cn|wangcheng\.gov\.cn|"
+    r"liuyang\.gov\.cn|nxcity\.gov\.cn|csx\.gov\.cn"
+)
+# 全国性聚合 / 培训机构：来源名含「湖南」也只算机构，必须靠标题里的湖南地名判定地域
+AGENCY_SRC = re.compile(r"高校人才网|中公|易考吧|gaoxiaojob|offcn|etest8")
+# 公务员 / 事业单位主体信号（自动收录条目必须命中）
+PUBLIC_BODY = re.compile(
+    r"公务员|参公|参照公务员|选调生|选调|省考|国考|人民警察|招警|公安|遴选|机关|党校|"
+    r"事业单位|事业编|事业编制|编制内|公办|公立|教师招聘|教职工|人才选拔|适岗能力|"
+    r"人民医院|附属医院|医院|大学|学院|学校|中学|小学|幼儿园|职业技术学院|职业学院|"
+    r"疾控|卫生健康|卫生|研究院|研究所|图书馆|文化馆|博物馆|档案馆|"
+    r"街道|乡镇|社区|财政|人社|气象|水文|地质|师范|高等专科学校"
+)
+# 聚合站条目要求更严格：必须明确写出事业单位 / 公务员 / 公开招聘主体
+STRICT_BODY = re.compile(
+    r"公务员|参公|选调生|选调|省考|国考|人民警察|招警|公安|遴选|机关|"
+    r"事业单位|事业编|编制|公办|公立|直属事业单位|公开招聘"
+)
+# 招录行为词
+RECRUIT_WORD = re.compile(
+    r"招聘|招录|招考|录用|公开选调|选调|遴选|资格复审|资格审查|体检|考察|递补|"
+    r"拟聘用|拟录用|拟聘|岗位表|职位表|报名|笔试|面试|公示|公告"
+)
+# 明确不属于公务员 / 事业单位招录的内容，优先级最高
+OFF_TOPIC = re.compile(
+    # 培训 / 备考资料 / 考务杂项（不是招录公告）
+    r"教资|教师资格考试|教师资格认定|教师资格证|面试示范课|逐字稿|知识点|导图|题训|试题汇编|题库|课程|辅导|"
+    r"系统班|班次|网校|领取|加群|优惠|手册|真题|备考|考情|题型|预测|解读|"
+    # 机构软文 / 备考分析：不是招录公告
+    r"何时发布|在哪发布|会涨吗|趋势分析|避坑|选岗|怎么找|时间规律|发布入口|前瞻|"
+    r"竞争格局|数据对比|专业需求结构|身份门槛|性别比例|客观呈现|具体特征|"
+    r"^(20\d{2})?(湖南|国考|省考).{0,12}(解析|指南|前瞻|分析|解读)|近5年|备考指南|报考指南|"
+    r"考点地图|考试纪律|告知书|准考证|成绩查询|合格标准|证书领取|"
+    # 职业资格 / 专业技术考试（不是公务员或事业单位招录）
+    r"专业技术资格|执业资格|水平考试|职称考试|职称评审|统计专业技术|卫生专业技术|"
+    r"护士执业|执业医师|计算机应用能力|外语水平|学业水平|资格考试通知|数字技术应用能力|"
+    # 非编 / 非事业编 / 企业化用人
+    r"编外|非事业编制|非在编|不在编|劳务派遣|合同制|临聘|项目聘用|非全日制|"
+    r"警务辅助人员|辅警|社区专职工作人员|社区工作者|公益性岗位|"
+    r"博士后|博后|课题组|助理研究员|研究助理|海外优青|学术新秀|学科带头人|"
+    r"教授招聘|系主任|中高层干部|科研助理|年薪|安家费|奖励补贴|"
+    # 企业 / 国企 / 校园招聘 / 军队文职
+    r"国有企业|央企|国企|校园招聘|宣讲会|双选会|招聘会&|引才活动|求贤公告|"
+    r"出海引才|PI大厅|博后活动|需求发布|中小创新型|企业研发|有限公司|集团公司|"
+    r"军队文职|文职人员|现役|专职消防员|消防技术服务队|"
+    # 政策新闻 / 表彰 / 队伍建设（不是招录公告）
+    r"答记者问|修订印发|制度保障|生力军|人民满意的公务员|科学谋划|锻造|"
+    r"队伍建设|表彰|专访|综述|答问|管理办法|五个办法|"
+    # 栏目导航 / 泛聚合（以这些词开头的都是频道页，不是具体公告）
+    r"^招聘会|^双一流院校人才招聘|^本科院校人才招聘|^高职高专人才招聘|"
+    r"^党校（行政学院）|^学科带头人|^校长、院长|^教学科研人才招聘|^教辅、行政|"
+    r"^中国科学院系统|^人文社科研究机构|^自然与应用科研机构|^企业研发机构|"
+    r"^机关与事业单位统一招考|^机关与事业单位自主招聘|^职业学校、中专|"
+    r"^卫生系统统一招聘|^医疗单位自主招聘|^医卫院校|^国有（政府）企业|"
+    r"^中小创新型企业|^博后公告|^出海引才|^热招|^寻找同路人|^国家公务员招录公告|"
+    r"招聘信息$|公告汇总|公告群|公告查看|试题合集|信息汇总|合集"
+)
+# 纯招录词拼成的短标题（栏目名而非公告），如「事业单位公开招聘（选调）考试」
+NAV_TITLE = re.compile(
+    r"(?:(?:公开)?(?:招聘|招录|招考|考试|录用|选调|公示|公告|信息|工作|人员|"
+    r"事业单位|公务员|教师|人才|岗位|职位|（[^）]*）|[（）、·\s]))+"
+)
+
+
+def relevance(title, source="", url="", city=False, date="", manual=False):
+    """准入判定：只保留「湖南地区 + 公务员 / 事业单位招录」条目。
+
+    返回 (是否保留, 原因)。extract_items / auto_publish_inbox / denoise_existing
+    共用同一套规则，避免清理完存量后定时任务又把噪音抓回来。
+    """
+    t = (title or "").strip()
+    s, u = source or "", url or ""
+    if len(t) < 8:
+        return False, "标题过短 / 栏目导航"
+    if OFF_TOPIC.search(t) or NAV_TITLE.fullmatch(t):
+        return False, "非公务员 / 事业单位招录内容"
+    if not RECRUIT_WORD.search(t):
+        return False, "无招录行为特征"
+    if manual:
+        return True, "人工核验条目（已确认湖南公考范围）"
+    agency = bool(AGENCY_SRC.search(s) or AGENCY_SRC.search(u))
+    official_hunan = (not agency) and (
+        city or bool(HUNAN_OFFICIAL_SRC.search(s) or HUNAN_OFFICIAL_SRC.search(u)))
+    # 湖南官方人事栏目本身就是招录栏目，靠 OFF_TOPIC 排除职业资格考试、编外用人、
+    # 军队文职、政策新闻等明显噪音即可；聚合站与来源不明的条目仍要卡主体特征。
+    if not official_hunan and not PUBLIC_BODY.search(t):
+        return False, "缺少公务员 / 事业单位主体特征"
+    if agency:
+        # 聚合站的「公告汇总 / 招录公告」导航页没有具体年份，一律不收；
+        # 日期字段可能只是列表页捕获日，不能当作具体公告的凭证。
+        if not re.search(r"20\d{2}", t):
+            return False, "全国聚合站栏目导航 / 无具体公告年份"
+        if not STRICT_BODY.search(t):
+            return False, "聚合站条目未标明事业单位 / 公务员主体"
+        if not HUNAN_PLACE.search(t):
+            return False, "非湖南地区（聚合站外省信息）"
+        return True, "聚合站中明确湖南且属事业单位 / 公务员的条目"
+    if official_hunan:
+        return True, "湖南官方栏目"
+    if HUNAN_PLACE.search(t):
+        return True, "标题含湖南地名"
+    return False, "非湖南地区"
 
 
 def classify(title):
@@ -287,6 +404,12 @@ def extract_items(html, base_url, target):
         if key in seen:
             continue
         seen.add(key)
+        # 准入过滤：外省信息与非公务员 / 事业单位内容不进线索池。
+        # alert 模式的官方辟谣哨兵是人工核对池，不适用招录准入规则。
+        if not alert_only:
+            allowed, reason = relevance(title, source_name, href, city=city, date=date)
+            if not allowed:
+                continue
         item = {"title": title, "url": href, "date": date, "source": source_name,
                 "kind": classify(title),
                 "foundAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
@@ -366,7 +489,8 @@ def check_anti_fraud_links(content):
 def scan(mode, dry_run):
     known, content = known_titles()
     inbox = load_inbox()
-    existing_urls = {i["url"] for i in inbox["items"]}
+    # 已被去噪规则剔除的 URL 记入黑名单，防止下次扫描又抓回来重新发布
+    existing_urls = {i["url"] for i in inbox["items"]} | set(inbox.get("excludedUrls") or [])
     # 长沙本市栏目与原有信源一起纳入每日 / 每周扫描
     all_targets = SCAN_TARGETS + CS_LOCAL_TARGETS
     targets = all_targets if mode == "daily" else [t for t in all_targets if t["mode"] == "list"]
@@ -513,11 +637,14 @@ def scan(mode, dry_run):
     return new_items
 
 
-def _infer_region(title):
-    """从标题推断地域；判断不了就如实标注，不硬凑成湖南。"""
+def _infer_region(title, source="", url=""):
+    """从标题 / 来源推断地域；湖南官方栏目即使标题没写「湖南」也不标成省外。"""
     t = title or ""
     if any(k in t for k in ("长沙", "湘江新区", "湖南", "湘", "岳麓", "望城", "浏阳", "宁乡")):
         return "湖南 / 长沙相关"
+    if not AGENCY_SRC.search(source or "") and (
+            HUNAN_OFFICIAL_SRC.search(source or "") or HUNAN_OFFICIAL_SRC.search(url or "")):
+        return "湖南全省（含长沙）"
     return "省外 / 未标注"
 
 
@@ -550,7 +677,7 @@ def notice_from_inbox(it):
     city = bool(it.get("cityLocal"))
     district = str(it.get("district") or "").strip()
     city_scope = ("长沙本市 · " + (district or "市直")) if city else ""
-    region = city_scope or _infer_region(title)
+    region = city_scope or _infer_region(title, source, url)
     scope_note = (("该条目来自%s官方栏目，属于长沙本市招考信息。" % city_scope) if city
                   else "该条目由信源自动收录，地域按标题推断，请以官方原文为准。")
     tags = (["长沙本市", district or "市直"] if city else []) + ["自动收录", kind_tag, "原文待核验"]
@@ -595,13 +722,24 @@ def auto_publish_inbox(rebuild=False):
     cp = DATA / "content.json"
     content = json.loads(cp.read_text(encoding="utf-8"))
     existing = {str(n.get("sourceUrl") or "").strip() for n in content["notices"]}
-    added = 0
+    excluded = set(inbox.get("excludedUrls") or [])
+    added, excluded_added = 0, 0
     for it in inbox["items"]:
         kind = str(it.get("kind") or "公告")
-        if kind == "辟谣" or it.get("autoPublish") is False:
+        if kind == "辟谣" or it.get("autoPublish") is False or it.get("excluded"):
             continue
         url = str(it.get("url") or "").strip()
-        if not url or url in existing:
+        if not url or url in existing or url in excluded:
+            continue
+        # 发布前再校验一次：外省 / 非公务员事业单位内容一律不发布
+        allowed, reason = relevance(it.get("title", ""), it.get("source", ""), url,
+                                    city=bool(it.get("cityLocal")),
+                                    date=str(it.get("date") or ""))
+        if not allowed:
+            excluded.add(url)
+            it["excluded"] = True
+            it["excludeReason"] = reason
+            excluded_added += 1
             continue
         notice = notice_from_inbox(it)
         if not notice:
@@ -611,11 +749,13 @@ def auto_publish_inbox(rebuild=False):
         it["published"] = True
         it["verified"] = True
         added += 1
-    if added:
-        cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+    if added or excluded_added:
+        inbox["excludedUrls"] = sorted(excluded)
+        if added:
+            cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
         (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
-    log("自动发布：新增 %d 条招考公告（线索池累计 %d 条，按原文 URL 幂等去重）"
-        % (added, len(inbox["items"])))
+    log("自动发布：新增 %d 条招考公告，按准入规则拦截 %d 条（线索池累计 %d 条，按原文 URL 幂等去重）"
+        % (added, excluded_added, len(inbox["items"])))
     if rebuild and added:
         import subprocess
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
@@ -659,13 +799,103 @@ def apply_inbox():
     log(f"已并入 {n} 条公告并重建站点数据。")
 
 
+def denoise_existing(dry_run=False):
+    """用同一套 relevance() 规则清理存量公告与线索池。
+
+    用户 2026-12-04 要求：外省信息、非公务员 / 事业单位内容都要去掉。
+    被剔除条目的原文 URL 写入 inbox.excludedUrls 黑名单，
+    scan() 会据此跳过，避免下次扫描又把噪音抓回来发布。
+    """
+    cp = DATA / "content.json"
+    content = json.loads(cp.read_text(encoding="utf-8"))
+    inbox = json.loads((DATA / "inbox.json").read_text(encoding="utf-8"))
+    excluded = set(inbox.get("excludedUrls") or [])
+
+    kept, removed = [], []
+    for n in content["notices"]:
+        manual = not bool(n.get("autoPublished"))
+        ok, reason = relevance(n.get("title", ""), n.get("sourceName", ""),
+                               str(n.get("sourceUrl") or ""),
+                               city=bool(n.get("cityLocal")),
+                               date=str(n.get("publishDate") or ""), manual=manual)
+        if ok:
+            # 修正历史误标：湖南官方栏目来源却被旧版逻辑标成「省外 / 未标注」
+            if n.get("region") == "省外 / 未标注":
+                fixed = _infer_region(n.get("title", ""), n.get("sourceName", ""),
+                                      str(n.get("sourceUrl") or ""))
+                if fixed != "省外 / 未标注":
+                    n["region"] = fixed
+            kept.append(n)
+        else:
+            removed.append((n.get("title", ""), reason, n.get("sourceName", "")))
+            u = str(n.get("sourceUrl") or "").strip()
+            if u:
+                excluded.add(u)
+
+    kept_items, removed_items = [], []
+    for it in inbox["items"]:
+        # 辟谣线索属于人工核对池，不在公告列表，保持原样
+        if it.get("kind") == "辟谣":
+            kept_items.append(it)
+            continue
+        ok, reason = relevance(it.get("title", ""), it.get("source", ""),
+                               str(it.get("url") or ""),
+                               city=bool(it.get("cityLocal")),
+                               date=str(it.get("date") or ""))
+        if ok:
+            kept_items.append(it)
+        else:
+            removed_items.append((it.get("title", ""), reason, it.get("source", "")))
+            u = str(it.get("url") or "").strip()
+            if u:
+                excluded.add(u)
+
+    log("存量去噪（%s）：公告 %d → %d 条（剔除 %d）；线索 %d → %d 条（剔除 %d）；URL 黑名单累计 %d"
+        % ("试跑，不写文件" if dry_run else "写入并重建",
+           len(content["notices"]), len(kept), len(removed),
+           len(inbox["items"]), len(kept_items), len(removed_items), len(excluded)))
+    log("\n公告剔除原因分布：")
+    for reason, cnt in Counter(r for _, r, _ in removed).most_common():
+        log("  %3d  %s" % (cnt, reason))
+    log("\n被剔除的公告标题：")
+    for title, reason, src in removed:
+        log("  ✗ [%s] %s" % (src[:14], title[:76]))
+    if dry_run:
+        log("\n[试跑] 未写文件。确认无误后运行：python3 scripts/update_data.py daily --denoise")
+        return
+
+    content["notices"] = kept
+    content["meta"]["dailyCron"] = (
+        "每日 08:00（Asia/Shanghai）扫描 36 个信源（含长沙本市 24 个官方栏目），"
+        "仅自动发布湖南地区公务员 / 事业单位招录公告")
+    content["meta"]["scopeNote"] = (
+        "信息流仅收录湖南地区（省直 + 长沙本市及省内市州）公务员、参公与事业单位招录公告 / 公示；"
+        "外省信息、职业资格与专业技术考试、编外及非编用人、企业招聘、培训备考资料、政策新闻均不收录。")
+    inbox["items"] = kept_items
+    inbox["excludedUrls"] = sorted(excluded)
+    cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
+    import subprocess
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
+    if r.returncode != 0:
+        log("[错误] 去噪后重建失败")
+        sys.exit(1)
+    log("已写入 content.json / inbox.json 并重建站点。")
+
+
 def main():
     ap = argparse.ArgumentParser(description="湘考雷达信源扫描器")
     ap.add_argument("mode", choices=["daily", "weekly"], help="daily=每日；weekly=每周")
     ap.add_argument("--apply", action="store_true", help="把已核实的 inbox 线索并入站点（旧人工路径）")
     ap.add_argument("--publish-only", action="store_true", help="不扫描，只把线索池公告自动发布并重建")
-    ap.add_argument("--dry-run", action="store_true", help="只扫描不写文件")
+    ap.add_argument("--denoise", action="store_true",
+                    help="按「湖南地域 + 公务员/事业单位」规则清理存量公告与线索池（可配 --dry-run 试跑）")
+    ap.add_argument("--dry-run", action="store_true", help="只扫描 / 只试跑，不写文件")
     args = ap.parse_args()
+
+    if args.denoise:
+        denoise_existing(dry_run=args.dry_run)
+        return
 
     if args.publish_only:
         auto_publish_inbox(rebuild=True)

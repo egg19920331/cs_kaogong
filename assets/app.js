@@ -783,6 +783,12 @@
       if (sec && sec.scrollIntoView) sec.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   }
+  function renderScopeNote() {
+    var sn = $("scope-note");
+    if (!sn || !D.meta || !D.meta.scopeNote) return;
+    sn.hidden = false;
+    el("scope-note", '<b>收录范围</b><span>' + esc(D.meta.scopeNote) + "</span>");
+  }
   function renderNoticeFilters() {
     var f = state.notices;
     var cats = uniq(D.notices.map(function (n) { return n.category; }));
@@ -1507,7 +1513,7 @@
   bindFeedEvents();
   renderFeed();
   renderUpdateLog();
-  renderNoticeFilters(); renderLocalCoverage(); renderNotices();
+  renderNoticeFilters(); renderLocalCoverage(); renderScopeNote(); renderNotices();
   renderPositionFilters(); renderPositions();
   renderTopicFilters(); renderTopics();
   renderKnowledge();

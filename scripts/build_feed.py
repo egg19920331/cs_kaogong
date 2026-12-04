@@ -246,7 +246,7 @@ def build():
 
     # ---------- 4. 每日扫描真实捕获：体现「每天更新」的线索流 ----------
     in_items = inbox.get("items") or []
-    announcements = [i for i in in_items if i.get("kind") != "辟谣"]
+    announcements = [i for i in in_items if i.get("kind") != "辟谣" and not i.get("excluded")]
     src_counts = Counter(i.get("source", "") for i in announcements)
     for it in announcements:
         found_at = it.get("foundAt") or ""
