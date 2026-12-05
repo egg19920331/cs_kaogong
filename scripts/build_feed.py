@@ -267,7 +267,7 @@ def build():
         feed.append(make({
             "id": it.get("id") or ("S-" + str(len(feed))),
             "type": "scan",
-            "typeLabel": "自动收录",
+            "typeLabel": "信源捕获",
             "date": captured,
             "time": found_at[11:16],
             "title": it.get("title", ""),
@@ -276,7 +276,7 @@ def build():
                        % (it.get("source", ""), src_counts.get(it.get("source", ""), 0),
                           it.get("date") or "未标注"),
             "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
-            "tip": "点击「查看原文」核对岗位表附件；本条未经人工核对，可在招考信息页用「收录方式」筛选区分自动 / 人工条目。",
+            "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
             "source": it.get("source", ""),
             "sourceUrl": it.get("url", ""),
             "sourceType": ("官方" if it.get("cityLocal") or any(k in (it.get("source") or "")

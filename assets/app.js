@@ -51,7 +51,7 @@
   var IS_PREVIEW = !!ASOF;
 
   var state = {
-    notices: { status: "all", category: "all", region: "all", it: "all", auto: "all", q: "" },
+    notices: { status: "all", category: "all", region: "all", it: "all", q: "" },
     positions: { major: "all", status: "all", category: "all", edu: "all", q: "", limit: 25 },
     topics: { cat: "all" },
     sources: { type: "all", scope: "all" },
@@ -137,7 +137,7 @@
     el("freshness", "数据快照 <b>" + esc(D.meta.snapshotDate) + " " + esc(D.meta.snapshotTime) +
       "</b> · 招考信息与考点 " + esc(D.meta.dailyCron.split("（")[0]) + "，知识结构与答疑 Skill " + esc(D.meta.weeklyCron.split("（")[0]) +
       "。<br>倒计时、报名状态、日期分组与今日日程已按当前日期 <b>" + esc(TODAY) +
-      "</b> 在浏览器内实时重算，<b>无需后台或定时任务</b>；信源线索由每日扫描自动发布为招考条目，可用「收录方式」筛选。");
+      "</b> 在浏览器内实时重算，<b>无需后台或定时任务</b>；信源线索由每日扫描自动发布为招考条目。");
     $("snapshot-badge").textContent = "数据快照 " + D.meta.snapshotDate + " " + D.meta.snapshotTime +
       (IS_PREVIEW ? " · 预览 " + TODAY : " · 时间字段已自更新");
     el("footer-disclaimer", D.meta.disclaimer);
@@ -607,7 +607,7 @@
         '<code>index.html</code>，然后推回仓库 / 平台。GitHub Actions、Vercel Cron、' +
         'Cloudflare Workers Cron、平台自带的定时构建都可以，配置见随站附带的 ' +
         '<code>.github/workflows/daily.yml</code> 与 DEPLOY.md。</p></div>' +
-        '<div class="dw-section"><p class="muted">公告线索按用户授权自动发布，条目保留原文链接并标注「自动收录」；' +
+        '<div class="dw-section"><p class="muted">公告线索按用户授权自动发布，条目保留原文链接；' +
         '报名时间、招录人数、岗位表等未采集字段一律留空，不编造岗位条件。</p></div>');
     });
 
@@ -841,7 +841,7 @@
       pr.hidden = false;
       el("position-rhythm", '<b>岗位库更新节奏</b><span>' + esc(m.positionsCron) +
         (m.positionsUpdatedAt ? " · 最近同步 " + esc(m.positionsUpdatedAt) : "") +
-        (m.positionsAutoTotal ? " · 自动收录 " + m.positionsAutoTotal + " 条" : "") +
+        (m.positionsAutoTotal ? " · 已同步 " + m.positionsAutoTotal + " 条" : "") +
         "。" + esc(m.positionsNote || "") + "</span>");
     }
   }
@@ -858,7 +858,6 @@
         { v: "长沙", l: "长沙（按标题）" },
         { v: "省直", l: "省直 / 全省" }
       ], f.region) +
-      filterRow("收录", "notices", "auto", [{ v: "all", l: "全部" }, { v: "manual", l: "人工核验" }, { v: "auto", l: "自动收录" }], f.auto) +
       filterRow("专业", "notices", "it", [{ v: "all", l: "全部" }, { v: "yes", l: "计算机 / 信息管理友好" }], f.it) +
       '<div class="filter-search"><input type="search" id="notice-q" placeholder="搜索公告标题 / 单位 / 关键词" value="' + esc(f.q) + '"></div>'
     );
@@ -872,8 +871,6 @@
     if (f.region === "csLocal" && !n.cityLocal) return false;
     if (f.region === "长沙" && n.region.indexOf("长沙") < 0) return false;
     if (f.region === "省直" && !(n.region.indexOf("省直") >= 0 || n.region.indexOf("全省") >= 0 || n.region.indexOf("湖南") >= 0)) return false;
-    if (f.auto === "manual" && n.autoPublished) return false;
-    if (f.auto === "auto" && !n.autoPublished) return false;
     if (f.it === "yes" && !n.itFriendly) return false;
     if (f.q) {
       var hay = [n.title, n.org, n.summary, n.majorHighlight, (n.tags || []).join(" ")].join(" ").toLowerCase();
@@ -1202,7 +1199,7 @@
         esc(String(l.cityOk || 0)) + " / " + esc(String(l.cityTargets || 0)) + " 个官方栏目抓取成功 · 本轮新增 " +
         esc(String(l.cityNew || 0)) + " 条 · 累计本市公告 " + esc(String(s.cityLocalTotal || 0)) + " 条</p>" : "") +
       (s.pending.length ? '<div class="scan-list-title">最近自动发布的公告（前 ' + s.pending.length + " 条 / 共 " + s.pendingTotal + " 条）" +
-        '<span class="muted">· 已由信源自动收录，请点原文核对报考条件</span></div>' +
+        '<span class="muted">· 请点原文核对报考条件</span></div>' +
         '<div class="scan-list">' + s.pending.map(function (p) {
           return '<div class="scan-item">' +
             '<span class="scan-date">' + esc(p.date || "待核") + "</span>" +

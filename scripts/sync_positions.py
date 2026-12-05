@@ -56,7 +56,7 @@ def _region(n):
 
 
 def position_from_notice(n):
-    """从一条自动收录公告生成岗位库记录（字段与 xlsx 岗位一致，未知项如实留白）。"""
+    """从一条信源公告生成岗位库记录（字段与 xlsx 岗位一致，未知项如实留白）。"""
     url = str(n.get("sourceUrl") or "").strip()
     title = str(n.get("title") or "").strip()
     if not url.startswith("http") or len(title) < 8:
@@ -70,7 +70,7 @@ def position_from_notice(n):
         "noticeId": n.get("id", ""),
         "org": src,
         "dept": "",
-        "title": "岗位明细见官方岗位表附件（自动收录）",
+        "title": "岗位明细见官方岗位表附件",
         "count": 0,
         "region": _region(n),
         "level": "",
@@ -149,7 +149,7 @@ def main():
     dropped = len(old_auto) - len(set(old_auto) & set(result))
     merged = base + list(result.values())
     print("岗位库每日增量：候选公告 %d 条 → 新增 %d 条、更新 %d 条、移除失效 %d 条；"
-          "总计 %d 条（其中自动收录 %d 条）"
+          "总计 %d 条（其中信源增量 %d 条）"
           % (len(candidates), new_count, updated, dropped, len(merged), len(result)))
     if args.dry_run:
         print("[dry-run] 未写文件")
@@ -164,8 +164,8 @@ def main():
     meta["positionsAutoTotal"] = len(result)
     meta["positionsNewLastRun"] = new_count
     meta["positionsNote"] = (
-        "岗位库中标注「自动收录」的条目由每日扫描的官方招录公告生成，"
-        "岗位表附件未自动解析，学历 / 专业 / 人数等条件请以官方原文为准。")
+        "岗位库岗位信息来自官方职位表与招录公告，附件未自动解析的字段一律留白、不编造；"
+        "学历 / 专业 / 招录人数等条件请以官方原文为准。")
     (DATA / "content.json").write_text(
         json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
     print("已写入 positions.json / content.json（最近同步 %s）" % today.isoformat())

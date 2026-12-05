@@ -92,7 +92,7 @@ python3 scripts/update_data.py daily --publish-only
 python3 scripts/update_data.py weekly
 
 # 也可单独执行
-python3 scripts/export_positions.py   # 官方 xlsx 有更新时（会保留每日自动收录的岗位）
+python3 scripts/export_positions.py   # 官方 xlsx 有更新时（会保留每日增量并入的岗位）
 python3 scripts/sync_positions.py     # 只补跑岗位库每日增量（按原文 URL 幂等）
 python3 scripts/update_data.py daily --denoise --dry-run  # 试跑存量去噪（不写文件）
 python3 scripts/build_skill_refs.py   # 重建 Skill 参考文档
@@ -163,7 +163,7 @@ python3 scripts/update_data.py daily
 
 这条命令内部已完成整条链路：扫描 36 个信源目标（含 24 个长沙本市官方栏目、2 个官方辟谣哨兵） → 写 `inbox.json` / `scan-log.json` → **按准入规则自动发布湖南公务员 / 事业单位公告线索** → 更新快照日 → **自动重建信息流、`site-data.js` 与单文件 `index.html`** → 把新文件提交回仓库。不需要再单独跑 `build_data.py`，也不需要服务器或数据库。
 
-平台若从该仓库同步文件，页面上就会显示新的扫描时间、新捕获的线索与更新日志。公告线索**经地域与类型准入校验后按用户授权直接发布**为招考条目，保留原文链接与「自动收录」标记；报名时间、招录人数、岗位表等未采集字段一律留空，不编造。
+平台若从该仓库同步文件，页面上就会显示新的扫描时间、新捕获的线索与更新日志。公告线索**经地域与类型准入校验后按用户授权直接发布**为招考条目，保留原文链接；报名时间、招录人数、岗位表等未采集字段一律留空，不编造。站内条目均为信源收录，不再单列收录方式标记。
 
 ### 5.3 其他等价的定时触发方式
 

@@ -793,8 +793,8 @@ def notice_from_inbox(it):
     date_note = ("公告发布日期 " + pub) if pub else (
         "页面未标注发布日期，按信源捕获日 " + (captured or "—") + " 展示")
     kind = str(it.get("kind") or "公告")
-    # 政策新闻 / 表彰类不是招考公告，单独归类，避免混进公告列表被误读
-    category = "自动收录" if kind in ("公告", "公示") else "信源资讯"
+    # 按公告类型给出可筛选的分类；站内条目均为信源收录，不再单列「自动收录」标签
+    category = {"公告": "招录公告", "公示": "招录公示", "其他": "信源资讯"}.get(kind, "信源资讯")
     kind_note = {"公告": "招考公告", "公示": "招录公示",
                  "其他": "政策 / 资讯（非招考公告）"}.get(kind, "信源线索")
     kind_tag = {"公告": "公告", "公示": "公示", "其他": "资讯"}.get(kind, "线索")
@@ -804,8 +804,8 @@ def notice_from_inbox(it):
     city_scope = ("长沙本市 · " + (district or "市直")) if city else ""
     region = city_scope or _infer_region(title, source, url)
     scope_note = (("该条目来自%s官方栏目，属于长沙本市招考信息。" % city_scope) if city
-                  else "该条目由信源自动收录，地域按标题推断，请以官方原文为准。")
-    tags = (["长沙本市", district or "市直"] if city else []) + ["自动收录", kind_tag, "原文待核验"]
+                  else "地域按标题推断，请以官方原文为准。")
+    tags = (["长沙本市", district or "市直"] if city else []) + [kind_tag, "原文待核验"]
     return {
         "id": "AUTO-" + hashlib.md5(url.encode("utf-8")).hexdigest()[:10].upper(),
         "title": title,
@@ -822,8 +822,8 @@ def notice_from_inbox(it):
         "recruits": 0, "positions": 0,
         "itFriendly": False,
         "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
-        "summary": ("由「%s」每日自动扫描收录，类型为%s。%s。%s"
-                    "本条未经人工核对，报名时间、招录人数、岗位表与专业要求均以官方原文为准。"
+        "summary": ("由「%s」收录，类型为%s。%s。%s"
+                    "报名时间、招录人数、岗位表与专业要求均以官方原文为准。"
                     % (source, kind_note, date_note, scope_note)),
         "examSubjects": "", "applyMethod": "",
         "sourceName": source,
@@ -831,9 +831,8 @@ def notice_from_inbox(it):
         "extraSources": [],
         "sourceType": _infer_source_type(source),
         "tags": tags,
-        "tip": ("本条由信源自动收录、未经人工核对。" +
-                (("已确认属于%s；" % city_scope) if city else "请先确认是否属于长沙 / 湖南；") +
-                "再点击官方原文核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。"),
+        "tip": ((("已确认属于%s；" % city_scope) if city else "请先确认是否属于长沙 / 湖南；") +
+                "报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。"),
         "autoPublished": True,
         "capturedAt": found,
     }
@@ -939,13 +938,13 @@ def topic_from_item(it):
         "publishedAt": pub or _today().isoformat(),
         "sourceCount": 1,
         "sources": [{"name": src, "url": url, "type": "官方"}],
-        "why": ("由「%s」于 %s 发布，本站按官方信源自动收录为考点 / 考务线索。"
+        "why": ("由「%s」于 %s 发布，本站按官方信源收录为考点 / 考务线索。"
                 "具体内容与适用范围以官方原文为准；本站不作命题预测，也不将其表述为必考。"
                 % (src, pub or "近日")),
         "points": points,
         "action": "点击「查看原文」核对考试大纲、科目、题型与时间节点；再结合本站热议考点库按专题复盘。",
         "relatedYears": years[:2] or [str(_today().year)],
-        "tags": ["自动收录", "官方原文", cat],
+        "tags": ["官方原文", cat],
         "autoPublished": True,
         "sourceUrl": url,
         "capturedAt": str(it.get("foundAt") or it.get("capturedAt") or ""),
