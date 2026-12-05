@@ -884,6 +884,8 @@
     $("notice-empty").hidden = list.length > 0;
     el("notice-list", list.map(function (n) {
       var tone = (D.statusMap[n.status] || {}).tone;
+      var atts = n.attachments || [];
+      var parsedJobs = atts.reduce(function (s, a) { return s + (a.parsed || 0); }, 0);
       return '<article class="notice-card ' + (tone === "open" ? "is-open" : tone === "urgent" ? "is-urgent" : "") + '" data-id="' + esc(n.id) + '">' +
         '<div class="nc-top">' + statusChip(n.status) +
           '<span class="nc-meta">' + (n.publishDate ? esc(n.publishDate) : "待发布") + " · " + esc(n.category) + "</span></div>" +
@@ -891,7 +893,9 @@
         '<div class="nc-org">' + esc(n.org) + " · " + esc(n.region) + "</div>" +
         '<p class="nc-summary">' + esc(n.summary) + "</p>" +
         '<div class="nc-highlight"><b>专业信号 · </b>' + esc(n.majorHighlight) + "</div>" +
-        '<div class="nc-foot">' + (n.tags || []).slice(0, 3).map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("") +
+        '<div class="nc-foot">' + (n.tags || []).slice(0, atts.length ? 2 : 3).map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("") +
+          (atts.length ? '<span class="tag">附件 ' + atts.length + " 份</span>" : "") +
+          (parsedJobs ? '<span class="tag">岗位表已解析 ' + parsedJobs + " 岗</span>" : "") +
           '<span class="nc-link">查看详情 →</span></div></article>';
     }).join(""));
     Array.prototype.forEach.call(document.querySelectorAll(".notice-card"), function (n) {
@@ -1237,6 +1241,17 @@
         link(n.sourceUrl, n.sourceName, "dw-link") +
         (n.extraSources || []).map(function (s) { return link(s.url, s.name, "dw-link"); }).join("") +
       "</div></div>" +
+      (n.attachments && n.attachments.length ?
+        '<div class="dw-section"><h4>官方附件（' + n.attachments.length + ' 份）</h4><div class="dw-links">' +
+          n.attachments.map(function (a) {
+            var label = a.name + "（" + String(a.ext || "").toUpperCase() +
+              (a.parsed ? " · 已解析 " + a.parsed + " 岗" : "") + "）" +
+              (a.note ? " · " + String(a.note).slice(0, 46) : "");
+            return link(a.url, label, "dw-link");
+          }).join("") +
+        '</div><p class="muted" style="font-size:11.5px;margin:8px 0 0">' +
+          '附件链接来自公告详情页，点击可下载官方原文；xls / et / doc / pdf / zip 等格式只登记链接，不猜测内容。' +
+        "</p></div>" : "") +
       (related.length ? '<div class="dw-section"><h4>关联岗位（' + related.length + " 条）</h4><div class=\"dw-pos-list\">" +
         related.slice(0, 14).map(function (p) {
           return '<div class="dw-pos" data-pid="' + esc(p.id) + '"><div class="p1">' + esc(p.title) + " · " + esc(p.org) + '</div><div class="p2">' + esc(p.majorTag) + " · " + esc(p.education) + " · " + p.count + " 人</div></div>";
@@ -1277,9 +1292,12 @@
         req.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</div></div>" +
       '<div class="dw-section"><h4>数据来源</h4><div class="dw-links">' +
         link(p.sourceUrl, p.source, "dw-link") +
+        (p.attachmentUrl ? link(p.attachmentUrl, "岗位表附件：" + (p.attachmentName || "下载官方附件"), "dw-link") : "") +
         (D.notices.find(function (n) { return n.id === p.noticeId; }) ? '<div class="dw-link" data-nid="' + esc(p.noticeId) + '" style="cursor:pointer">查看所属招考公告 →</div>' : "") +
       "</div></div>" +
-      '<div class="dw-section"><p class="muted">本条目字段来自官方职位表 / 岗位表附件，未做推测。' + esc(D.meta.disclaimer) + "</p></div>";
+      '<div class="dw-section"><p class="muted">' +
+        (p.parsedFrom ? "本条目由官方岗位表附件自动解析，未识别的字段一律留白；" : "本条目字段来自官方职位表 / 公告，未做推测；") +
+        esc(D.meta.disclaimer) + "</p></div>";
     openDrawer("岗位明细 · 详情", html);
     var back = $("drawer-body").querySelector("[data-nid]");
     if (back) back.addEventListener("click", function () { openNotice(back.getAttribute("data-nid")); });

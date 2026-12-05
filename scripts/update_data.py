@@ -564,6 +564,60 @@ def is_known(title, known):
     return False
 
 
+def _common_prefix(a, b):
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    return i
+
+
+def _batch_no(s):
+    m = re.search(r"第([一二三四五六七八九十\d]+)[批轮次]", s)
+    return m.group(1) if m else ""
+
+
+# 招录流程的不同阶段：招聘公告 / 拟聘用名单公示 / 资格复审通知 不是同一份公告，
+# 即使标题前缀完全一致也不能合并（公示标题常沿用招聘公告名称）。
+FLOW_STAGE = re.compile(
+    r"拟聘用|拟录用|拟聘|拟录|名单|公示|体检|资格复审|资格审查|递补|考察|"
+    r"入围|成绩|排名|结果|取消|核减|变更|调整|温馨提醒|温馨提示|常见问题"
+)
+
+
+def _flow_stage(s):
+    return tuple(sorted(set(FLOW_STAGE.findall(s))))
+
+
+def find_duplicate_notice(title, notices, manual_only=True):
+    """找与 title 指向同一份公告的已有条目，用于消除「人工版 + 自动版」重复收录。
+
+    保守匹配：规范化标题完全相等，或公共前缀 ≥14 字、占较短标题 ≥80%、长度差 ≤10；
+    并额外要求批次 / 轮次一致、招录流程阶段一致，避免把「第二批」「拟聘用名单」
+    等不同公告误合并。manual_only=True 时只在人工条目里找主条目。
+    """
+    t = norm(title or "")
+    if len(t) < 10:
+        return None
+    pool = [n for n in notices
+            if (not manual_only or not n.get("autoPublished")) and not n.get("duplicateOf")]
+    for n in pool:
+        tn = norm(str(n.get("title") or ""))
+        if len(tn) < 10:
+            continue
+        if t == tn:
+            return n
+        bt, bn = _batch_no(t), _batch_no(tn)
+        if bt and bn and bt != bn:
+            continue
+        if _flow_stage(t) != _flow_stage(tn):
+            continue
+        cp = _common_prefix(t, tn)
+        short = min(len(t), len(tn))
+        if cp >= 14 and cp / short >= 0.8 and abs(len(t) - len(tn)) <= 10:
+            return n
+    return None
+
+
 def load_inbox():
     p = DATA / "inbox.json"
     if p.exists():
@@ -736,6 +790,9 @@ def scan(mode, dry_run):
             return True
 
         ok = True
+        # 附件：每日 08:00 打开公告详情页发现附件、解析 xlsx/docx 岗位表（2026-12-05 补齐）。
+        # 必须排在 sync_positions.py 之前：已解析出真实岗位的公告不再生成占位记录。
+        ok = run_step([sys.executable, str(ROOT / "scripts" / "sync_attachments.py")], "附件发现与岗位表解析") and ok
         # 岗位库：每日 08:00 把信源抓取到的岗位类公告增量并入（2026-12-05）
         ok = run_step([sys.executable, str(ROOT / "scripts" / "sync_positions.py")], "岗位库每日增量") and ok
         # 热议考点：每日增量并入官方考点线索，每周一全量重算窗口 / 热度 / 归档
@@ -849,7 +906,7 @@ def auto_publish_inbox(rebuild=False):
     content = json.loads(cp.read_text(encoding="utf-8"))
     existing = {str(n.get("sourceUrl") or "").strip() for n in content["notices"]}
     excluded = set(inbox.get("excludedUrls") or [])
-    added, excluded_added = 0, 0
+    added, excluded_added, dup_count = 0, 0, 0
     for it in inbox["items"]:
         kind = str(it.get("kind") or "公告")
         # 考点类线索走 auto_publish_topics()，不发布成招考公告
@@ -868,6 +925,14 @@ def auto_publish_inbox(rebuild=False):
             it["excludeReason"] = reason
             excluded_added += 1
             continue
+        # 同一公告已有人工版（含附件已解析的完整条目）时不再发布自动版，
+        # 避免页面上出现「一详一略」的重复卡片；线索仍标记为已处理。
+        dup = find_duplicate_notice(it.get("title", ""), content["notices"], manual_only=True)
+        if dup:
+            it["published"] = True
+            it["duplicateOf"] = dup["id"]
+            dup_count += 1
+            continue
         notice = notice_from_inbox(it)
         if not notice:
             continue
@@ -876,13 +941,13 @@ def auto_publish_inbox(rebuild=False):
         it["published"] = True
         it["verified"] = True
         added += 1
-    if added or excluded_added:
+    if added or excluded_added or dup_count:
         inbox["excludedUrls"] = sorted(excluded)
         if added:
             cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
         (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
-    log("自动发布：新增 %d 条招考公告，按准入规则拦截 %d 条（线索池累计 %d 条，按原文 URL 幂等去重）"
-        % (added, excluded_added, len(inbox["items"])))
+    log("自动发布：新增 %d 条招考公告，按准入规则拦截 %d 条，与人工版重复跳过 %d 条（线索池累计 %d 条，按原文 URL 幂等去重）"
+        % (added, excluded_added, dup_count, len(inbox["items"])))
     if rebuild and added:
         import subprocess
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)

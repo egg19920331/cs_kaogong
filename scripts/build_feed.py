@@ -88,6 +88,8 @@ def build():
 
     # ---------- 1. 招考公告：每条直接展示招录人数、报名与考试节点、专业要求 ----------
     for n in content.get("notices", []):
+        if n.get("duplicateOf"):
+            continue  # 与人工版重复的自动副本不重复生成信息流卡片
         sid = n.get("status", "")
         label = status_map.get(sid, {}).get("label", "")
         score = 60
@@ -115,6 +117,12 @@ def build():
             tags.insert(0, label)
         if n.get("itFriendly"):
             tags.insert(1, "计算机类可报")
+        atts = n.get("attachments") or []
+        parsed_jobs = sum(int(a.get("parsed") or 0) for a in atts)
+        if atts:
+            tags.append("附件 %d 份" % len(atts))
+        if parsed_jobs:
+            tags.append("岗位表已解析")
         feed.append(make({
             "id": "N-" + n["id"],
             "type": "notice",
@@ -138,6 +146,8 @@ def build():
                 ("笔试时间", n.get("examDate")),
                 ("笔试科目", clip(n.get("examSubjects"), 28)),
                 ("报名方式", clip(n.get("applyMethod"), 28)),
+                ("官方附件", ("%d 份" % len(atts)) if atts else ""),
+                ("附件解析岗位", ("%d 条" % parsed_jobs) if parsed_jobs else ""),
             ),
             "status": sid,
             "isNew": (n.get("publishDate") or "") >= today,
@@ -149,7 +159,7 @@ def build():
     # 同一单位带编号的同类岗位（如「专任教师1…9」）聚合成一条，避免刷屏；
     # 代表岗位保留全部硬条件，其余同批岗位在摘要中列出编号并指向岗位库。
     notice_date = {n["id"]: (n.get("publishDate") or today)
-                   for n in content.get("notices", [])}
+                   for n in content.get("notices", []) if not n.get("duplicateOf")}
     STATUS_RANK = {"open": 0, "closing": 1, "exam-soon": 2, "upcoming": 3,
                    "closed": 4, "archived": 5, "exam-done": 6}
 

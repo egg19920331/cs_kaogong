@@ -117,6 +117,9 @@ def main():
         url = str(n.get("sourceUrl") or "").strip()
         if url in excluded or not POSITION_SIGNAL.search(title) or POSITION_FLOW.search(title):
             continue
+        # 已从官方岗位表附件解析出真实岗位时，不再生成「岗位明细见附件」占位记录
+        if any(a.get("parsed") for a in (n.get("attachments") or [])):
+            continue
         d = _as_date(n.get("publishDate"))
         if d and (today - d).days > WINDOW_DAYS:
             continue
@@ -159,13 +162,11 @@ def main():
         json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
     meta = content["meta"]
     meta["positionsUpdatedAt"] = today.isoformat()
-    meta["positionsCron"] = (
-        "每日 08:00（Asia/Shanghai）把信源抓取到的岗位类公告增量并入岗位库（按原文 URL 幂等）")
-    meta["positionsAutoTotal"] = len(result)
+    # positionsCron / positionsNote 由 sync_attachments.py 统一维护（含附件解析说明），
+    # 这里不再覆盖，避免每日链路里后跑的脚本把附件解析成果的说明抹掉。
+    meta["positionsAutoTotal"] = sum(1 for x in merged
+                                     if x.get("parsedFrom") or x.get("autoPublished"))
     meta["positionsNewLastRun"] = new_count
-    meta["positionsNote"] = (
-        "岗位库岗位信息来自官方职位表与招录公告，附件未自动解析的字段一律留白、不编造；"
-        "学历 / 专业 / 招录人数等条件请以官方原文为准。")
     (DATA / "content.json").write_text(
         json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
     print("已写入 positions.json / content.json（最近同步 %s）" % today.isoformat())

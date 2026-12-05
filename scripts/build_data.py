@@ -150,7 +150,8 @@ def scan_summary(content):
     last = logs[-1] if logs else None
     af_pending = [i for i in inbox.get("items", []) if i.get("kind") == "辟谣" and not i.get("verified")]
     # 用户已授权自动发布：扫描面板改展示「最近自动收录的公告」，而不是待核对线索
-    published = [n for n in content.get("notices", []) if n.get("autoPublished")]
+    published = [n for n in content.get("notices", [])
+                 if n.get("autoPublished") and not n.get("duplicateOf")]
     # 展示上本地优先：先按捕获时间倒序，再用稳定排序把湖南 / 长沙相关提到前面
     published.sort(key=lambda x: str(x.get("capturedAt") or ""), reverse=True)
     published.sort(key=lambda x: 0 if "省外" not in str(x.get("region") or "") else 1)
@@ -185,7 +186,9 @@ def main():
         "meta": {**content["meta"], "generatedAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")},
         "statusMap": content["statusMap"],
         "countdowns": content["countdowns"],
-        "notices": content["notices"],
+        # duplicateOf：与人工版指向同一份公告的自动副本，源文件保留（供管线幂等），
+        # 但页面与信息流只展示信息更全的主条目，避免一详一略的重复卡片。
+        "notices": [n for n in content["notices"] if not n.get("duplicateOf")],
         "positions": positions,
         "hotTopics": content["hotTopics"],
         "knowledge": content["knowledge"],

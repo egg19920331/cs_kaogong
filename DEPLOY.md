@@ -76,14 +76,15 @@ python3 -m http.server 8080
 
 ```bash
 # ① 每日 08:00：扫描权威信源 → 写线索池与扫描日志 → 按准入规则自动发布公告线索
+#    → 打开公告详情页发现官方附件（sync_attachments.py）→ 解析 xlsx / docx 岗位表并幂等并入岗位库
 #    → 岗位库增量并入（sync_positions.py）→ 热议考点增量并入 + 时间窗刷新
 #    → 更新快照日 → 自动重建信息流 / 站点数据 / index.html
 #    （这一条命令已包含重建，不需要再单独跑 build_data.py）
 python3 scripts/update_data.py daily
 
 # ② 公告线索已在 ① 中自动发布（按原文 URL 幂等去重）
-#    条目保留原文链接并标记 autoPublished，页面可用「收录方式」筛选
-#    报名时间、岗位表等未采集字段留空，不编造；请点原文核对
+#    条目保留原文链接；站内条目均为信源收录，不再单列收录方式标记
+#    详情页附件在公告卡片与详情弹窗中可点击下载；未解析字段留空，不编造
 # ③ 只发布不扫描（补发历史线索 / 手动重建时用）
 python3 scripts/update_data.py daily --publish-only
 
@@ -93,6 +94,7 @@ python3 scripts/update_data.py weekly
 
 # 也可单独执行
 python3 scripts/export_positions.py   # 官方 xlsx 有更新时（会保留每日增量并入的岗位）
+python3 scripts/sync_attachments.py   # 只补跑附件发现 + 岗位表解析（--force 忽略 7 天缓存）
 python3 scripts/sync_positions.py     # 只补跑岗位库每日增量（按原文 URL 幂等）
 python3 scripts/update_data.py daily --denoise --dry-run  # 试跑存量去噪（不写文件）
 python3 scripts/build_skill_refs.py   # 重建 Skill 参考文档
@@ -102,7 +104,7 @@ python3 scripts/build_data.py         # 重建信息流 + site-data.js / .json +
 
 改 `data/content.json` 里的 `meta.snapshotDate` / `snapshotTime` 后运行 `build_data.py`，页面上的数据快照、倒计时、信息流与单文件都会同步更新。
 
-> **重要**：扫描器抓到的只是线索，不会自动发布到网站。政府官网是唯一报考依据，新公告必须核对原文与附件后才能上线。
+> **重要**：按用户授权，扫描器抓到的公告线索经地域与类型准入校验后会**直接发布**为招考条目，并保留原文链接；官方辟谣类线索仍留在人工核对池。政府官网是唯一报考依据，页面所有条目都请点原文核对报考条件与附件。附件解析只做「读表头 + 映射列名」，识别不到标准表头的附件只登记链接，不猜测内容。
 
 ### 官方辟谣 / 防骗提醒信源（准入最严）
 
@@ -161,7 +163,7 @@ python3 scripts/build_data.py         # 重建信息流 + site-data.js / .json +
 python3 scripts/update_data.py daily
 ```
 
-这条命令内部已完成整条链路：扫描 36 个信源目标（含 24 个长沙本市官方栏目、2 个官方辟谣哨兵） → 写 `inbox.json` / `scan-log.json` → **按准入规则自动发布湖南公务员 / 事业单位公告线索** → 更新快照日 → **自动重建信息流、`site-data.js` 与单文件 `index.html`** → 把新文件提交回仓库。不需要再单独跑 `build_data.py`，也不需要服务器或数据库。
+这条命令内部已完成整条链路：扫描 36 个信源目标（含 24 个长沙本市官方栏目、2 个官方辟谣哨兵） → 写 `inbox.json` / `scan-log.json` → **按准入规则自动发布湖南公务员 / 事业单位公告线索** → **打开公告详情页发现官方附件、解析 xlsx / docx 岗位表并并入岗位库**（结果缓存在 `attachments.json`，7 天内不重复请求） → 岗位库增量并入 → 热议考点增量并入 → 更新快照日 → **自动重建信息流、`site-data.js` 与单文件 `index.html`** → 把新文件提交回仓库。不需要再单独跑 `build_data.py`，也不需要服务器或数据库。附件解析只用工作流已安装的 `requests / beautifulsoup4 / openpyxl` 与标准库，**不需要改 `daily.yml` 的依赖行**。
 
 平台若从该仓库同步文件，页面上就会显示新的扫描时间、新捕获的线索与更新日志。公告线索**经地域与类型准入校验后按用户授权直接发布**为招考条目，保留原文链接；报名时间、招录人数、岗位表等未采集字段一律留空，不编造。站内条目均为信源收录，不再单列收录方式标记。
 

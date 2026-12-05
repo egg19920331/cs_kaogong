@@ -1,0 +1,1805 @@
+{
+  "updatedAt": "2026-12-05 22:39:19",
+  "notices": {
+    "sydw-2027-liankao": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202602/33915310/files/a5e9234936d84118a4acc13ed067dfd6.pdf",
+      "attachments": [
+        {
+          "name": "2027 年上半年湖南省事业单位公开招聘分类考试（联考，待发布）",
+          "url": "https://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202602/33915310/files/a5e9234936d84118a4acc13ed067dfd6.pdf",
+          "ext": "pdf",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "cs-sydw-2026-1": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/t20260717_12495848.html",
+      "attachments": [
+        {
+          "name": "附件1：2026年长沙市直事业单位第一批公开招聘岗位一览表.xlsx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681263769879.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 49,
+          "note": "Sheet1 识别到 49 行"
+        },
+        {
+          "name": "附件2：2026年长沙市直事业单位第一批公开选调岗位一览表.xlsx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681268591040.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        },
+        {
+          "name": "附件3：2026年长沙市直事业单位第一批公开招聘（选调）报考指南.docx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681269142548.docx",
+          "ext": "docx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4：2026年长沙市直事业单位第一批公开招聘（选调）咨询及监督电话汇总表.xlsx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681270352524.xlsx",
+          "ext": "xlsx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件5：2026年长沙市直事业单位第一批公开招聘（选调）单位主管部门地址及官网网址汇总表.xlsx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681271850137.xlsx",
+          "ext": "xlsx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件6：事业单位公开招聘分类考试公共科目笔试考试大纲（2026年版）.pdf",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681272909087.pdf",
+          "ext": "pdf",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件7：学科专业目录汇编.pdf",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681274613912.pdf",
+          "ext": "pdf",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "gk-2027": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hnloudi.gov.cn/loudi/jdhy/hygq/202610/999870dbff894aa5bad5ddea7842c9f9.shtml",
+      "attachments": []
+    },
+    "gwy-2027-hunan": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356364.html",
+      "attachments": []
+    },
+    "gwy-2026-hunan": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+      "attachments": [
+        {
+          "name": "湖南省 2026 年考试录用公务员（10198 名，已结束）",
+          "url": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+          "ext": "xlsx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "hmlc-2026": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hmlc.edu.cn/info/1020/20241.htm",
+      "attachments": []
+    },
+    "yuelu-2026": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111901.html",
+      "attachments": [
+        {
+          "name": "附件1：岳麓山工业创新中心2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111901/files/3571df8e6c3f467a80fce81fd0c44d8e.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": "该职位表已由职位表专用解析链路处理，岗位已在岗位库"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111901/files/62b6679971774706b276bd4ab2302b85.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111901/files/5d2b1cf109554e01b430c5300615dcf6.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-0B6B8FE64D": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261127_34113429.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南城市学院2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/43627165b9dc4acd80e76c84a58f291c.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 4,
+          "note": "Sheet1 识别到 4 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/1928b295375944d4babcb0830ef792cd.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/60d85dd7964742719e3a889615386326.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-AF41EDA4F0": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261126_34112488.html",
+      "attachments": [
+        {
+          "name": "附件1：南华大学附属第二医院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34112488/files/6f027bbdf0f94bad82ae813a8e28c1c8.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 35,
+          "note": "Sheet1 识别到 35 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34112488/files/695adb383bf4438ba0571850d69f56a4.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34112488/files/9df06a750d0f4c5e8c51a61af2ce33b1.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-AAC9220419": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261126_34112486.html",
+      "attachments": []
+    },
+    "AUTO-072A01A4EE": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111869.html",
+      "attachments": []
+    },
+    "meteo-2027": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2390617.html",
+      "attachments": []
+    },
+    "hn-art-2026": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/t20261103_34093834.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南工艺美术职业大学2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/34093834/files/972d5d3ac91e43b3b5e9b8d851939905.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 10,
+          "note": "Sheet1 识别到 10 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/34093834/files/07c9647aa0964e2aa67ace9865c06a38.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/34093834/files/773f7aaa9bca4840ac32d6c10bbf5583.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "cs-edu-2026-3": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/t20260615_12407879.html",
+      "attachments": [
+        {
+          "name": "附件1：2026年长沙市教育局所属事业单位第三轮公开招聘教职工岗位表.xlsx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/P020260624607239871547.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 152,
+          "note": "汇总 识别到 152 行"
+        },
+        {
+          "name": "附件2：学科专业目录汇编.docx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/P020260615778845132229.docx",
+          "ext": "docx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：报考指南.docx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/P020260615778845356555.docx",
+          "ext": "docx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "cs-health-2026": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/t20260416_12361310.html",
+      "attachments": [
+        {
+          "name": "附件1：2026年度长沙市卫生健康委员会直属事业单位公开招聘工作人员岗位表.xlsx",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/P020260416339456806334.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 232,
+          "note": "招聘岗位 识别到 232 行"
+        },
+        {
+          "name": "附件2：学科专业目录汇编.pdf",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/P020260416339457345349.pdf",
+          "ext": "pdf",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：承诺书.docx",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/P020260416339458117339.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4：事业单位公开招聘分类考试公共科目笔试考试大纲（2026年版）.pdf",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/P020260416339458530996.pdf",
+          "ext": "pdf",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-377A0ABEC2": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261117_34103979.html",
+      "attachments": []
+    },
+    "AUTO-98A1E8BD82": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261109_34098247.html",
+      "attachments": []
+    },
+    "caijing-2026": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111896.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南财政经济学院2026年第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111896/files/0ec7f973eedd49a88da031d0aa13ede9.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": "该职位表已由职位表专用解析链路处理，岗位已在岗位库"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111896/files/66e02128b6f6419393963f41927bc91a.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111896/files/20e8648f61d54a019bd48fe804e87b4c.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-2637EE5AB0": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261117_34103986.html",
+      "attachments": []
+    },
+    "AUTO-47D27B00D7": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261109_34098249.html",
+      "attachments": []
+    },
+    "AUTO-F27A19DBA1": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261109_34098250.html",
+      "attachments": []
+    },
+    "AUTO-8842738568": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/t20261029_34090987.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南体育职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/34090987/files/47f46c70ee3d43f6b74801ac361393e6.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 9,
+          "note": "Sheet1 识别到 9 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/34090987/files/1aafdd0bd9e74a9d9566a7d0cdb3ae47.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/34090987/files/af48539c83eb447ca5d8bf86fd96df8a.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-DD72CC5ABA": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261104_34094683.html",
+      "attachments": []
+    },
+    "AUTO-795891DE62": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261109_34098013.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南工艺美术职业大学2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34098013/files/860f9e8542014dd5b7f42880f4954452.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 9,
+          "note": "Sheet1 识别到 9 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34098013/files/4daa629ed221420ba48e2909f1123814.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34098013/files/816952cfea974093bf9d848be409337e.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-C7ADDD8126": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261127_12633359.html",
+      "attachments": []
+    },
+    "AUTO-5793712DB8": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261105_34096233.html",
+      "attachments": [
+        {
+          "name": "附件：湖南省地质院直属事业单位2026年高层次人才公开招聘岗位修改报名条件一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34096233/files/2e6c3f1f6fd642cc94d118d6baa57e9c.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 5,
+          "note": "Sheet1 识别到 5 行"
+        }
+      ]
+    },
+    "nvzi-2026": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261127_34113442.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南女子学院2026年第三批公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/03966274a6074d1aa76bf7be6c0067cd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 2,
+          "note": "Sheet1 识别到 2 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/198b8f2b67b843b69e66d2fcdbd1e60b.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/c2a66cfa56f1482baf4263680ddc6f3b.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3F257365D2": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hncpu.com/info/1037/8378.htm",
+      "attachments": []
+    },
+    "AUTO-307FF76C39": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.csysgz.com/info/1323/18021.htm",
+      "attachments": []
+    },
+    "AUTO-EC01FFCE7E": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.ccsu.cn/info/1046/229854.htm",
+      "attachments": []
+    },
+    "AUTO-F3FE7FC7A5": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.zgcsswdx.cn/info/27682.html",
+      "attachments": [
+        {
+          "name": "中共长沙市委党校选拔岗位一览表.xlsx",
+          "url": "https://www.zgcsswdx.cn/uploads/file/20261113/1794534838984481.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        },
+        {
+          "name": "研究生教育学科专业目录（2022年）.pdf",
+          "url": "https://www.zgcsswdx.cn/uploads/file/20261113/1794534863634044.pdf",
+          "ext": "pdf",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-FC19296BCA": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261104_34094687.html",
+      "attachments": []
+    },
+    "AUTO-13AB51E621": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.ccsut.edu.cn/html/38/20261113/2424.html",
+      "attachments": [
+        {
+          "name": "长沙工业学院选拔岗位一览表.xlsx",
+          "url": "https://res.ccsut.edu.cn/upload/f/2026/11/c249f6c355e970dd5f65782a2904dd33.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 5,
+          "note": "Sheet1 识别到 5 行"
+        },
+        {
+          "name": "研究生教育学科专业目录（2022）",
+          "url": "https://res.ccsut.edu.cn/upload/f/2026/11/13317dbbb28bb60d031e88534ddc812c.pdf",
+          "ext": "pdf",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "《普通高等学校本科专业目录（2026）》.pdf",
+          "url": "https://res.ccsut.edu.cn/upload/f/2026/11/7d2a95d0c58c3a56ba255b1db1de61a2.pdf",
+          "ext": "pdf",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "长沙市“星斗”工程2027年教育类硕博人才选拔长沙工业学院资格核验注意事项",
+          "url": "https://res.ccsut.edu.cn/upload/f/2026/11/7ab9567f8b0c3b2e3e32a2dba7e3226f.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-6BE2F83A25": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.cszyedu.cn/info/1058/10017.htm",
+      "attachments": []
+    },
+    "AUTO-C1C14DCCF6": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261125_34111862.html",
+      "attachments": []
+    },
+    "AUTO-7D67681175": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261112_12615697.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市“星斗”工程2027年综合类硕博人才选拔适岗能力评价通过人员名单.pdf",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/P020261113595629995347.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：长沙市“星斗”工程2027年综合类硕博人才选拔笔试有关工作安排和要求.docx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/P020261113595631086747.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-665B2B0AC0": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261123_12624660.html",
+      "attachments": []
+    },
+    "AUTO-F81F8A0728": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261102_12606357.html",
+      "attachments": []
+    },
+    "AUTO-1B4637B732": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261103_12607995.html",
+      "attachments": []
+    },
+    "AUTO-FEDD63B93B": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261102_12606362.html",
+      "attachments": []
+    },
+    "AUTO-ABA2EA13B8": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/t20261021_12595311.html",
+      "attachments": []
+    },
+    "AUTO-48FB2EF191": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202611/t20261102_12606219.html",
+      "attachments": []
+    },
+    "AUTO-1DEC9655C9": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936132.html",
+      "attachments": [
+        {
+          "name": "附件1国家“双一流”建设高校名单.doc",
+          "url": "https://img.hxw.gov.cn/2026/09-19/db0aab0e-4ff6-457e-95aa-e3619ce343da.docx",
+          "ext": "docx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2湖南省2027年常规选调岗位计划表.xls",
+          "url": "https://img.hxw.gov.cn/2026/09-19/916bf040-3bb9-4066-8109-d1f396fba10b.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 109,
+          "note": "常规选调 识别到 109 行"
+        },
+        {
+          "name": "附件3湖南省2027年常规选调报考须知.doc",
+          "url": "https://img.hxw.gov.cn/2026/09-19/c573a360-d817-489a-ae0f-2311a3f3d98e.docx",
+          "ext": "docx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4湖南省2027年常规选调报名推荐表.doc",
+          "url": "https://img.hxw.gov.cn/2026/09-19/ab5f87cb-83b0-4bc5-a212-e1b271f437dc.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件5湖南省2027年选调生选拔专业指导目录.xls",
+          "url": "https://img.hxw.gov.cn/2026/09-19/0d810753-2253-4aaa-be5a-dd96df954521.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-ED68822BAF": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/t20261028_12602073.html",
+      "attachments": []
+    },
+    "AUTO-35DA9481EB": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936134.html",
+      "attachments": [
+        {
+          "name": "附件1湖南省2027年定向选调高校范围一.doc",
+          "url": "https://img.hxw.gov.cn/2026/09-19/12000e7a-20b3-4ed4-b706-1a911cb0f221.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2湖南省2027年定向选调高校范围二.docx",
+          "url": "https://img.hxw.gov.cn/2026/09-19/af03532f-32da-4cba-9281-faafa646fdf7.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3湖南省2027年A类定向选调岗位计划表.xlsx",
+          "url": "https://img.hxw.gov.cn/2026/09-19/8f56ca1d-cb68-4432-861f-a719c90161ea.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 43,
+          "note": "Sheet1 识别到 43 行"
+        },
+        {
+          "name": "附件4湖南省2027年B类定向选调岗位计划表.xlsx",
+          "url": "https://img.hxw.gov.cn/2026/09-19/3cc3ae12-fb2b-403a-ac6d-f0b556116464.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 141,
+          "note": "市州直机关 识别到 141 行"
+        },
+        {
+          "name": "附件5湖南省2027年定向选调报考须知.docx",
+          "url": "https://img.hxw.gov.cn/2026/09-19/1aada539-b7d1-46e5-8d96-bf660319fe90.docx",
+          "ext": "docx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件6湖南省2027年定向选调报名推荐表.docx",
+          "url": "https://img.hxw.gov.cn/2026/09-19/81d2feb3-a51f-42f0-8f34-e1c6870af30a.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件7湖南省2027年选调生选拔专业指导目录.xlsx",
+          "url": "https://img.hxw.gov.cn/2026/09-19/1b68fb9d-d0f1-4126-b139-113f441bc263.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-B185897190": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/t20261015_12590212.html",
+      "attachments": [
+        {
+          "name": "附件1.长沙市教育局所属事业单位公开招聘2027届公费师范毕业生岗位表.xlsx",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/P020261016407087027159.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 139,
+          "note": "公费生岗位表 识别到 139 行"
+        },
+        {
+          "name": "附件2.报考指南.doc",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/P020261015603916503069.doc",
+          "ext": "doc",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3.学科专业目录汇编.pdf",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/P020261015603916698814.pdf",
+          "ext": "pdf",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-4C5CF7C420": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261201_34115950.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南环境生物职业技术学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/1cf11b6728c0482ca0916f81e739d6e2.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/473ef7044bfd49ff843e986a1d6e98f6.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/2aeca7b60b534897a4aa52d9dc913514.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-9C310BABFB": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261204_34118647.html",
+      "attachments": [
+        {
+          "name": "附件:湖南中医药高等专科学校2026年公开招聘部分岗位修改报名条件一览表",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34118647/files/17a7961b39af46a0b8c7d6d921770139.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 2,
+          "note": "Sheet1 识别到 2 行"
+        }
+      ]
+    },
+    "AUTO-1F92AA6C4F": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261202_34116992.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南省地方志编纂院所属事业单位2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116992/files/21b834df37c44ba9be017ba16a0f921d.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116992/files/7d527e8b6bb9409e8c9dcccbb45ac58a.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116992/files/b20b55fc278846f6ac64d3c247a72a07.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-CD3864551C": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261202_34116998.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南省林业局所属事业单位2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/d989e461b8ed4847b969853f8ca44396.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 9,
+          "note": "Sheet1 识别到 9 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/ad12a74cf22744fe87f29cbe5c020e6b.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/e98280a0454b4f21945d913f0b6d4337.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-7E7E1D12B8": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "https://www.hxw.gov.cn/content/2026/01/13/14851200.html",
+      "attachments": [
+        {
+          "name": "湖南省2026年考试录用公务员职位表",
+          "url": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": "该职位表已由职位表专用解析链路处理，岗位已在岗位库"
+        },
+        {
+          "name": "湖南省2026年考试录用公务员专业指导目录",
+          "url": "https://img.hxw.gov.cn/2026/01-13/132e1d04-2c6c-4e22-ae81-1f05e8551f9a.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年考试录用公务员报考指南",
+          "url": "https://img.hxw.gov.cn/2026/01-13/36fdda0d-08b4-4762-97e7-fcb239d69d1a.docx",
+          "ext": "docx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年定向招录公务员报名推荐表",
+          "url": "https://img.hxw.gov.cn/2026/01-13/861702cf-1392-4faa-bb72-927e8f4e2142.xlsx",
+          "ext": "xlsx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年考试录用公务员考试大纲",
+          "url": "https://img.hxw.gov.cn/2026/01-13/a591e9c1-7f16-4530-b226-91c453a3cafe.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年考试录用公务员咨询电话和信息发布网址",
+          "url": "https://img.hxw.gov.cn/2026/01-13/8cc0c660-b0ec-4a08-b345-f59e3787e0f5.xlsx",
+          "ext": "xlsx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-71AE40BB47": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261201_34115952.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/78e4ca30407d4bcda4a00634e41676ff.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 6,
+          "note": "Sheet1 识别到 6 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/9f1c090b43db4a689184b1d1266772d1.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/f060f0c6c1b94b7d821b01b05c8012f9.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-6F934C67A5": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/202609/t20260920_12572283.html",
+      "attachments": []
+    },
+    "AUTO-35A7FE0BA4": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/202609/t20260920_12572287.html",
+      "attachments": [
+        {
+          "name": "2026年长沙市教育局所属事业单位第三轮公开招聘教职工拟聘用人员名单（共143人）.xlsx",
+          "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/202609/P020260920635889202062.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-95810E2A4D": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/t20260915_12567355.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市天心区2026年公开招聘特需岗位教师和名优特教师拟录取人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/P020260915643715304629.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：长沙市天心区2026年公开招聘特需岗位教师和名优特教师因怀孕待录取人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/P020260915643718049472.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-CCE5F19048": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/t20260915_12565741.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市天心区2026年公开招聘教育人才拟录取人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/P020260915595314201057.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：长沙市天心区2026年公开招聘教育人才因怀孕待录取人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/P020260915616825519165.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-09F91A5282": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260709_12483153.html",
+      "attachments": [
+        {
+          "name": "长沙市天心区2026年公开招聘教师体检入围人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/P020260709666376166361.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-81A93DF9D9": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260707_12440589.html",
+      "attachments": [
+        {
+          "name": "长沙市天心区2026年公开招聘特需岗位教师和名优特教师体检入围人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/P020260707595825110604.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-4FD0514F02": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/zkxx_1158/202611/t20261103_12607478.html",
+      "attachments": [
+        {
+          "name": "附件：2026年引进卫生健康高层次专业人才第三批入围资格审查人员名单.xlsx",
+          "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/zkxx_1158/202611/P020261103437808337945.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3D5A3CC5C4": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/zkxx_1158/202611/t20261112_12615128.html",
+      "attachments": []
+    },
+    "AUTO-4DD6F50833": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260708_12453687.html",
+      "attachments": [
+        {
+          "name": "长沙市天心区2026年公开招聘教育人才体检入围人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/P020260708553164527429.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-15A883FEF0": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260701_12429944.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市天心区2026年公开招聘教育人才实操测试入围人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/P020260701600854046487.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-680A0610C2": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/t20260917_12569377.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市天心区2026年公开招聘教师拟录取人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/P020260917556040110452.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：长沙市天心区2026年公开招聘教师因怀孕保留资格待录取人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202609/P020260917556040486686.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-350C642953": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260701_12429403.html",
+      "attachments": []
+    },
+    "AUTO-69A088CFAE": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261130_34114440.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南中医药大学第二附属医院2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114440/files/7983fa6d142b4e0e94df2d8d91a94214.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 13,
+          "note": "Sheet1 识别到 13 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114440/files/229a26ff9c684296a6183971376cffac.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114440/files/22364ee9429f40658f73278020b3a1ad.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-BBF26C0F7E": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202611/t20261105_12609870.html",
+      "attachments": [
+        {
+          "name": "附件 2026年湖南湘江新区面向社会公开招聘中学教师拟聘用人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202611/P020261105579319362761.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-B4737BF761": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261117_34103994.html",
+      "attachments": []
+    },
+    "AUTO-E7D0CE4167": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/bmxxgkml/qjyj/tzgg/202606/t20260624_12420428.html",
+      "attachments": [
+        {
+          "name": "附件 2026年湖南湘江新区面向社会公开招聘中学教师面试入围人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/bmxxgkml/qjyj/tzgg/202606/P020260624365517793892.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-F789A9C514": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/t20260819_12528421.html",
+      "attachments": [
+        {
+          "name": "附件1 2026年湖南湘江新区面向社会公开招聘中学教师体检合格人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260819556086073350.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2 2026年湖南湘江新区面向社会公开招聘中学教师放弃体检人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260819506345527596.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3 2026年湖南湘江新区面向社会公开招聘中学教师递补入围体检人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260819506346046331.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4 2026年湖南湘江新区面向社会公开招聘中学教师因怀孕保留体检资格人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260819506346255882.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-93D61E2830": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202611/t20261124_12627019.html",
+      "attachments": []
+    },
+    "AUTO-0115B32F95": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202611/t20261110_12613408.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市开福区2026年面向社会公开招聘基层医疗卫生机构工作人员入围面试人员名单.xlsx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202611/P020261110561769266192.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-16FB56AF1E": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260702_12431104.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市天心区2026年公开招聘教师实操测试入围人员名单.pdf",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/P020260702602624838858.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-2348EA8C5C": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202611/t20261124_12627005.html",
+      "attachments": []
+    },
+    "AUTO-6DC10BE8F4": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/t20261028_12602201.html",
+      "attachments": [
+        {
+          "name": "长沙市开福区2026年面向社会公开招聘基层医疗卫生机构工作人员资格审查第二轮递补人员名单.xlsx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/P020261028499208604461.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3FCF03F135": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/bmxxgkml/qjyj/tzgg/202606/t20260618_12414831.html",
+      "attachments": [
+        {
+          "name": "附件 2026年湖南湘江新区面向社会公开招聘中学教师资格复审递补入围人员名单.pdf",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/bmxxgkml/qjyj/tzgg/202606/P020260618689193002202.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-A980A8C631": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202611/t20261109_12611976.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市开福区2026年面向社会公开招聘事业单位工作人员入围面试人员名单.xlsx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202611/P020261109407116789856.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-E50E0AC198": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/t20260928_12577159.html",
+      "attachments": []
+    },
+    "AUTO-C4D97D8835": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/t20260909_12546569.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市开福区2026年面向社会公开招聘基层医疗卫生机构工作人员资格审查人员名单.xlsx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/P020260909506294497631.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：长沙市开福区关于2026年面向社会公开招聘基层医疗卫生机构工作人员资格审查需提供的材料要求.docx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/P020260909506296166133.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-84FB7E110D": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/t20261028_12602198.html",
+      "attachments": [
+        {
+          "name": "长沙市开福区2026年面向社会公开招聘事业单位工作人员资格审查第二轮递补人员名单.xls",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/P020261028498200953696.xls",
+          "ext": "xls",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3C93816679": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/t20261010_12584868.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市开福区2026年面向社会公开招聘事业单位工作人员资格审查递补人员名单.xls",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/P020261028512111425018.xls",
+          "ext": "xls",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-E39B54D20C": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/t20260909_12546559.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市开福区2026年面向社会公开招聘事业单位工作人员资格审查人员名单.xls",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/P020261028510252695984.xls",
+          "ext": "xls",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：长沙市开福区关于2026年面向社会公开招聘事业单位工作人员资格审查需提供的材料要求.docx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202609/P020260909503867719270.docx",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-D9B2A64DD2": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/t20260814_12524950.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市望城区2026年拟引进卫健人才名单.xlsx",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/W020260814409467697818.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-1A34CD1FCB": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/t20260825_12532502.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市望城区卫健系统事业单位2026年面向社会公开招聘专业技术人员和2025年因怀孕推迟体检对象拟聘人员名单.xls",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/P020260825399367244473.xls",
+          "ext": "xls",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-2A29CD3848": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/t20260814_12524691.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市望城区2026年拟引进教育人才名单.docx",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/P020260817334195124218.docx",
+          "ext": "docx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-1974562F03": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/t20260825_12532793.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市望城区2026年拟引进事业博士名单（第一批）.docx",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/P020260825520907544716.docx",
+          "ext": "docx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-A1177C99C9": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260703_12431874.html",
+      "attachments": [
+        {
+          "name": "长沙市天心区2026年面向全国公开引进选拔生拟聘用人员名单（三）.docx",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/P020260703546320356249.docx",
+          "ext": "docx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-74550A69D4": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/t20260818_12527099.html",
+      "attachments": [
+        {
+          "name": "附件1-湖南湘江新区2026年公开招聘医疗卫生机构事业单位工作人员资格复审人员名单（笔试岗位）(1).xlsx",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260818546475738353.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2-湖南湘江新区2026年公开招聘医疗卫生机构事业单位工作人员资格复审人员名单（免笔试岗位）.xlsx",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260818403361074186.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3-同意报考证明（模板）.doc",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260818403361278581.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4-湖南湘江新区2026年公开招聘医疗卫生机构事业单位工作人员工作经历证明（模板）.doc",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/1174558/202608/P020260818403514421551.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-B9856A8D22": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/t20260821_12530553.html",
+      "attachments": [
+        {
+          "name": "附件：2026年长沙市雨花区公开招聘教师拟聘用人员名单（第一批次）.pdf",
+          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/P020260821538572557160.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-F7EA661C5D": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/t20260818_12527124.html",
+      "attachments": [
+        {
+          "name": "2026年雨花区所属事业单位公开招聘工作人员入围考核名单",
+          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/P020260818413133145847.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-9C4E88A9B0": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/t20260821_12530592.html",
+      "attachments": [
+        {
+          "name": "附件：2025年长沙市雨花区公开招聘教师拟聘用人员名单（第三批次）.pdf",
+          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/P020260821544468706440.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-2608D82527": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/t20260804_12517670.html",
+      "attachments": [
+        {
+          "name": "附件.长沙市望城区2026年面向社会公开招聘事业单位工作人员拟聘人员名单.et",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/202608/W020260804599551332591.et",
+          "ext": "et",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-A1DD24ADF1": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202609/t20260902_12540856.html",
+      "attachments": []
+    },
+    "AUTO-A59830FAD7": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/rsxx/zkzl/202607/t20260717_12495068.html",
+      "attachments": []
+    },
+    "AUTO-3098F899B5": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/t20260812_12523385.html",
+      "attachments": [
+        {
+          "name": "2026年长沙市雨花区公开招聘教师递补体检人员名单（三）.pdf",
+          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/zkzp/202608/P020260812498314363583.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-CF7C1EDAD5": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261130_34114439.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南科技职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/e642d0b7bf744fb4883fdcfe7d233098.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 5,
+          "note": "Sheet1 识别到 5 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/14b589e2d06f4117800a36b52a7c69f2.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/547456d89464478bb0e62c295288bb7f.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-9FD8B52EB4": {
+      "checkedAt": "2026-12-05",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/t20261010_12584869.html",
+      "attachments": [
+        {
+          "name": "附件：长沙市开福区2026年面向社会公开招聘基层医疗卫生机构工作人员资格审查递补人员名单.xlsx",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202610/P020261010507366212062.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    }
+  },
+  "parsed": {
+    "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681268591040.xlsx": {
+      "note": "Sheet1 识别到 1 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "cs-sydw-2026-1",
+      "attachmentName": "附件2：2026年长沙市直事业单位第一批公开选调岗位一览表.xlsx",
+      "ext": "xlsx",
+      "count": 1
+    },
+    "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/P020260416339456806334.xlsx": {
+      "note": "招聘岗位 识别到 232 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "cs-health-2026",
+      "attachmentName": "附件1：2026年度长沙市卫生健康委员会直属事业单位公开招聘工作人员岗位表.xlsx",
+      "ext": "xlsx",
+      "count": 232
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/43627165b9dc4acd80e76c84a58f291c.xlsx": {
+      "note": "Sheet1 识别到 4 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-0B6B8FE64D",
+      "attachmentName": "附件1：湖南城市学院2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 4
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34112488/files/6f027bbdf0f94bad82ae813a8e28c1c8.xlsx": {
+      "note": "Sheet1 识别到 35 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-AF41EDA4F0",
+      "attachmentName": "附件1：南华大学附属第二医院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 35
+    },
+    "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/34093834/files/972d5d3ac91e43b3b5e9b8d851939905.xlsx": {
+      "note": "Sheet1 识别到 10 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "hn-art-2026",
+      "attachmentName": "附件1：湖南工艺美术职业大学2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 10
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/34090987/files/47f46c70ee3d43f6b74801ac361393e6.xlsx": {
+      "note": "Sheet1 识别到 9 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-8842738568",
+      "attachmentName": "附件1：湖南体育职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 9
+    },
+    "https://www.zgcsswdx.cn/uploads/file/20261113/1794534838984481.xlsx": {
+      "note": "Sheet1 识别到 1 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-F3FE7FC7A5",
+      "attachmentName": "中共长沙市委党校选拔岗位一览表.xlsx",
+      "ext": "xlsx",
+      "count": 1
+    },
+    "https://res.ccsut.edu.cn/upload/f/2026/11/c249f6c355e970dd5f65782a2904dd33.xlsx": {
+      "note": "Sheet1 识别到 5 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-13AB51E621",
+      "attachmentName": "长沙工业学院选拔岗位一览表.xlsx",
+      "ext": "xlsx",
+      "count": 5
+    },
+    "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681263769879.xlsx": {
+      "note": "Sheet1 识别到 49 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "cs-sydw-2026-1",
+      "attachmentName": "附件1：2026年长沙市直事业单位第一批公开招聘岗位一览表.xlsx",
+      "ext": "xlsx",
+      "count": 49
+    },
+    "https://img.hxw.gov.cn/2026/09-19/916bf040-3bb9-4066-8109-d1f396fba10b.xlsx": {
+      "note": "常规选调 识别到 109 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-1DEC9655C9",
+      "attachmentName": "附件2湖南省2027年常规选调岗位计划表.xls",
+      "ext": "xlsx",
+      "count": 109
+    },
+    "https://img.hxw.gov.cn/2026/09-19/8f56ca1d-cb68-4432-861f-a719c90161ea.xlsx": {
+      "note": "Sheet1 识别到 43 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-35DA9481EB",
+      "attachmentName": "附件3湖南省2027年A类定向选调岗位计划表.xlsx",
+      "ext": "xlsx",
+      "count": 43
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114440/files/7983fa6d142b4e0e94df2d8d91a94214.xlsx": {
+      "note": "Sheet1 识别到 13 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-69A088CFAE",
+      "attachmentName": "附件1：湖南中医药大学第二附属医院2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 13
+    },
+    "https://img.hxw.gov.cn/2026/09-19/3cc3ae12-fb2b-403a-ac6d-f0b556116464.xlsx": {
+      "note": "市州直机关 识别到 141 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-35DA9481EB",
+      "attachmentName": "附件4湖南省2027年B类定向选调岗位计划表.xlsx",
+      "ext": "xlsx",
+      "count": 141
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/e642d0b7bf744fb4883fdcfe7d233098.xlsx": {
+      "note": "Sheet1 识别到 5 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-CF7C1EDAD5",
+      "attachmentName": "附件1：湖南科技职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 5
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/1cf11b6728c0482ca0916f81e739d6e2.xlsx": {
+      "note": "Sheet1 识别到 1 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-4C5CF7C420",
+      "attachmentName": "附件1：湖南环境生物职业技术学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 1
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/03966274a6074d1aa76bf7be6c0067cd.xlsx": {
+      "note": "Sheet1 识别到 2 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "nvzi-2026",
+      "attachmentName": "附件1：湖南女子学院2026年第三批公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 2
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116992/files/21b834df37c44ba9be017ba16a0f921d.xlsx": {
+      "note": "Sheet1 识别到 1 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-1F92AA6C4F",
+      "attachmentName": "附件1：湖南省地方志编纂院所属事业单位2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 1
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34118647/files/17a7961b39af46a0b8c7d6d921770139.xlsx": {
+      "note": "Sheet1 识别到 2 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-9C310BABFB",
+      "attachmentName": "附件:湖南中医药高等专科学校2026年公开招聘部分岗位修改报名条件一览表",
+      "ext": "xlsx",
+      "count": 2
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/d989e461b8ed4847b969853f8ca44396.xlsx": {
+      "note": "Sheet1 识别到 9 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-CD3864551C",
+      "attachmentName": "附件1：湖南省林业局所属事业单位2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 9
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/78e4ca30407d4bcda4a00634e41676ff.xlsx": {
+      "note": "Sheet1 识别到 6 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-71AE40BB47",
+      "attachmentName": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 6
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34096233/files/2e6c3f1f6fd642cc94d118d6baa57e9c.xlsx": {
+      "note": "Sheet1 识别到 5 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-5793712DB8",
+      "attachmentName": "附件：湖南省地质院直属事业单位2026年高层次人才公开招聘岗位修改报名条件一览表.xlsx",
+      "ext": "xlsx",
+      "count": 5
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34098013/files/860f9e8542014dd5b7f42880f4954452.xlsx": {
+      "note": "Sheet1 识别到 9 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-795891DE62",
+      "attachmentName": "附件1：湖南工艺美术职业大学2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx",
+      "count": 9
+    },
+    "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/P020261016407087027159.xlsx": {
+      "note": "公费生岗位表 识别到 139 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "AUTO-B185897190",
+      "attachmentName": "附件1.长沙市教育局所属事业单位公开招聘2027届公费师范毕业生岗位表.xlsx",
+      "ext": "xlsx",
+      "count": 139
+    },
+    "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/P020260624607239871547.xlsx": {
+      "note": "汇总 识别到 152 行",
+      "parsedAt": "2026-12-05",
+      "noticeId": "cs-edu-2026-3",
+      "attachmentName": "附件1：2026年长沙市教育局所属事业单位第三轮公开招聘教职工岗位表.xlsx",
+      "ext": "xlsx",
+      "count": 152
+    }
+  },
+  "failures": {}
+}
