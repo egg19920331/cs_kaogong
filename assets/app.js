@@ -830,6 +830,21 @@
     sn.hidden = false;
     el("scope-note", '<b>收录范围</b><span>' + esc(D.meta.scopeNote) + "</span>");
   }
+  /* 岗位库 / 热议考点的更新节奏：由 meta 驱动，避免页面写死「每日 08:00 更新」却实际不更新 */
+  function renderRhythm() {
+    var m = D.meta || {}, tr = $("topic-rhythm"), pr = $("position-rhythm");
+    if (tr) {
+      tr.textContent = "每日 08:00 增量 · 每周一 09:00 全量重算" +
+        (m.hotTopicsUpdatedAt ? " · 最近更新 " + m.hotTopicsUpdatedAt : "");
+    }
+    if (pr && m.positionsCron) {
+      pr.hidden = false;
+      el("position-rhythm", '<b>岗位库更新节奏</b><span>' + esc(m.positionsCron) +
+        (m.positionsUpdatedAt ? " · 最近同步 " + esc(m.positionsUpdatedAt) : "") +
+        (m.positionsAutoTotal ? " · 自动收录 " + m.positionsAutoTotal + " 条" : "") +
+        "。" + esc(m.positionsNote || "") + "</span>");
+    }
+  }
   function renderNoticeFilters() {
     var f = state.notices;
     var cats = uniq(D.notices.map(function (n) { return n.category; }));
@@ -1554,7 +1569,7 @@
   bindFeedEvents();
   renderFeed();
   renderUpdateLog();
-  renderNoticeFilters(); renderLocalCoverage(); renderScopeNote(); renderNotices();
+  renderNoticeFilters(); renderLocalCoverage(); renderScopeNote(); renderRhythm(); renderNotices();
   renderPositionFilters(); renderPositions();
   renderTopicFilters(); renderTopics();
   renderKnowledge();

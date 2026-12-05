@@ -323,10 +323,28 @@ def main():
             continue
         seen.add(key)
         uniq.append(r)
+    # 保留每日 08:00 由 sync_positions.py 自动收录的岗位线索：
+    # weekly 重跑职位表统计时会重建本文件，若不并入就会把岗位库的增量更新抹掉。
+    try:
+        prev = json.loads((OUT / "positions.json").read_text(encoding="utf-8"))
+    except Exception:
+        prev = []
+    seen_urls = {str(x.get("sourceUrl") or "") for x in uniq}
+    kept_auto = 0
+    for r in prev:
+        if not r.get("autoPublished"):
+            continue
+        u = str(r.get("sourceUrl") or "")
+        if not u or u in seen_urls:
+            continue
+        uniq.append(r)
+        seen_urls.add(u)
+        kept_auto += 1
     stats = build_stats(a, it)
     (OUT / "positions.json").write_text(json.dumps(uniq, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"岗位 {len(uniq)} 条，统计：全量 {stats['totalPositions']} 职位 / {stats['totalRecruits']} 人；"
+    print(f"岗位 {len(uniq)} 条（保留每日自动收录 {kept_auto} 条），统计："
+          f"全量 {stats['totalPositions']} 职位 / {stats['totalRecruits']} 人；"
           f"IT 口径 {stats['itPositions']} 职位 / {stats['itRecruits']} 人；"
           f"长沙+省直 {stats['changshaProvincePositions']} 职位")
 

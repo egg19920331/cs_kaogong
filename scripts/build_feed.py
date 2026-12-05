@@ -256,7 +256,10 @@ def build():
 
     # ---------- 4. 每日扫描真实捕获：体现「每天更新」的线索流 ----------
     in_items = inbox.get("items") or []
-    announcements = [i for i in in_items if i.get("kind") != "辟谣" and not i.get("excluded")]
+    # 考点类线索已由 hotTopics 生成 type=topic 卡片（热议考点），这里不再重复生成 scan 卡片，
+    # 避免同一条考点信息在信息流里出现两次、或仍被当成招考公告展示。
+    announcements = [i for i in in_items
+                     if i.get("kind") not in ("辟谣", "考点") and not i.get("excluded")]
     src_counts = Counter(i.get("source", "") for i in announcements)
     for it in announcements:
         found_at = it.get("foundAt") or ""

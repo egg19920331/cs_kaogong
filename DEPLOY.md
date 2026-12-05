@@ -75,7 +75,9 @@ python3 -m http.server 8080
 ## 4. 内容更新流程
 
 ```bash
-# ① 每日：扫描权威信源 → 写线索池与扫描日志 → 自动发布公告线索 → 更新快照日 → 自动重建 index.html
+# ① 每日 08:00：扫描权威信源 → 写线索池与扫描日志 → 按准入规则自动发布公告线索
+#    → 岗位库增量并入（sync_positions.py）→ 热议考点增量并入 + 时间窗刷新
+#    → 更新快照日 → 自动重建信息流 / 站点数据 / index.html
 #    （这一条命令已包含重建，不需要再单独跑 build_data.py）
 python3 scripts/update_data.py daily
 
@@ -85,11 +87,14 @@ python3 scripts/update_data.py daily
 # ③ 只发布不扫描（补发历史线索 / 手动重建时用）
 python3 scripts/update_data.py daily --publish-only
 
-# ④ 每周：重跑官方职位表统计 + 重建 Skill 包 + 重建站点数据
+# ④ 每周一 09:00：热议考点全量重算（归档超 1 年条目 / 自动条目热度时间衰减）
+#    + 重跑官方职位表统计 + 重建 Skill 包 + 重建站点数据
 python3 scripts/update_data.py weekly
 
 # 也可单独执行
-python3 scripts/export_positions.py   # 官方 xlsx 有更新时
+python3 scripts/export_positions.py   # 官方 xlsx 有更新时（会保留每日自动收录的岗位）
+python3 scripts/sync_positions.py     # 只补跑岗位库每日增量（按原文 URL 幂等）
+python3 scripts/update_data.py daily --denoise --dry-run  # 试跑存量去噪（不写文件）
 python3 scripts/build_skill_refs.py   # 重建 Skill 参考文档
 python3 scripts/pack_skill.py         # 重新打包 zip
 python3 scripts/build_data.py         # 重建信息流 + site-data.js / .json + 单文件 index.html
@@ -132,7 +137,7 @@ python3 scripts/build_data.py         # 重建信息流 + site-data.js / .json +
 `assets/app.js` 里的自更新引擎以 **Asia/Shanghai 当前日期**为基准（不再是写死的快照日），每次打开页面自动执行：
 
 - 重算全部倒计时、报名状态、日期分组、时间范围筛选与 `NEW` 标记；
-- 按日期**解锁当天的预排期备考日程**：每日考点轮换（取自 17 个真实热议考点）、每周一主攻知识域、每月 1 日核对报考清单、每月 15 日复盘、考务关键节点；全部在浏览器本地生成，**明确标注「预排期 · 非实时公告」**，不冒充抓取结果；
+- 按日期**解锁当天的预排期备考日程**：每日考点轮换（取自 18 个真实热议考点）、每周一主攻知识域、每月 1 日核对报考清单、每月 15 日复盘、考务关键节点；全部在浏览器本地生成，**明确标注「预排期 · 非实时公告」**，不冒充抓取结果；
 - 显示数据新鲜度：快照距今 0—1 天绿、2—7 天黄、超过 7 天红，并直白提示「静态页不会自动抓取新公告」；
 - 页面开着跨过零点会自动重渲染；
 - 加 `?as-of=2026-12-31` 可预览任意一天的页面状态（方便验收）；

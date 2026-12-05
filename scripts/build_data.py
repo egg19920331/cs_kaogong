@@ -64,10 +64,44 @@ def derive_status(o, today):
     return cur
 
 
+# 与 update_data.FLOW_ONLY 同规则：公示 / 流程类信息不是「正在报名」的公告
+FLOW_ONLY = re.compile(
+    r"公示|拟聘用|拟录用|名单|体检|资格复审|资格审查|递补|考察|成绩|入围|"
+    r"取消|核减|修改|变更|温馨提醒|温馨提示|常见问题|面试公告|考核公告|实际操作"
+)
+
+
+def auto_notice_status(o, today):
+    """自动收录公告不再一律「预告 / 待发布」，按发布日期派生（2026-12-05）。
+
+    与 update_data.auto_status() 同规则：近 30 天 open、30—90 天 closed、
+    90 天以上 archived；公示 / 流程类不派生为 open；真预告只留给人工
+    「公告待发布」条目。每次构建都重算，保证自愈且幂等。
+    """
+    d = as_date(o.get("publishDate"))
+    if not d:
+        return "upcoming"
+    days = (today - d).days
+    if FLOW_ONLY.search(str(o.get("title") or "")):
+        return "archived" if days > 90 else "closed"
+    if days <= 30:
+        return "open"
+    if days <= 90:
+        return "closed"
+    return "archived"
+
+
 def normalize_status(content, positions, today):
     """每日构建时回写状态，保证导出的静态数据也不残留过期状态标签。"""
     changed = {"notices": 0, "positions": 0}
     for n in content.get("notices", []):
+        # 历史误标：112 条自动收录公告曾被硬编码成 upcoming「预告」；
+        # 公示 / 流程类也不能显示成「正在报名」，这里每次构建都按标题 + 日期重算。
+        if n.get("autoPublished"):
+            want = auto_notice_status(n, today)
+            if n.get("status") != want:
+                n["status"] = want
+                changed["notices"] += 1
         new = derive_status(n, today)
         if new != n.get("status"):
             n["status"] = new

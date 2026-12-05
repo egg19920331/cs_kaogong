@@ -223,8 +223,108 @@ NAV_TITLE = re.compile(
     r"事业单位|公务员|教师|人才|岗位|职位|（[^）]*）|[（）、·\s]))+"
 )
 
+# ---------- 时效性 / 面向社会招录 / 考点线索（2026-12-05 用户要求） ----------
+# ① 只收录近 12 个月的公告：政务站的列表页常把 2022—2024 年的历史归档也吐出来，
+#    旧公告被当成新公告发布、还一律标「预告」，这里按发布日期设硬门槛。
+NOTICE_WINDOW_DAYS = 365
+TOPIC_WINDOW_DAYS = 365
+# ② 面向体制内部 / 非面向社会招录：在职遴选、在职选调、职称评审、内部交流等，
+#    不属于「公务员 / 事业单位面向大众的招考」，优先级最高。
+#    注意：选调生（常规选调 / 定向选调公告）与「公开招聘（选调）」不受影响。
+INTERNAL_ONLY = re.compile(
+    r"公开遴选|遴选公务员|遴选工作人员|遴选面试|遴选体检|遴选综合成绩|遴选成绩|"
+    r"拟调入|拟选调人员|公开选调\s*公务员|选调公务员|"
+    r"人才交流|内部交流|内部竞聘|竞聘上岗|竞争上岗|轮岗|转任|跟班学习|挂职锻炼|"
+    r"职称评审|职称面试|副高职称|高级职称|专业技术资格|执业资格|"
+    r"任前公示|职务任免|干部调整|领导班子成员"
+)
+# ③ 考点 / 考务类线索：不进招考公告列表，单独沉淀到「热议考点」板块
+TOPIC_SIGNAL = re.compile(
+    r"考点|大纲|真题|命题|时政|政治理论|申论|行测|公基|公共基础知识|"
+    r"备考|复习|模考|题型|高频|考情|常见问题|温馨提醒|考试说明|答题技巧|"
+    r"命题趋势|试卷结构|分值分布|素材|热点专题|考试科目|考试内容"
+)
+TOPIC_NOISE = re.compile(
+    r"课程|辅导|系统班|班次|网校|教材|一对一|咨询电话|报名入口|加群|领取|优惠|购课|协议班|"
+    r"保过|内部名额|包过|押题|密卷|付费|微信|直播|体验课|题库|试题汇编|"
+    r"拟聘用|资格复审|资格审查|体检|递补|公示|岗位表|职位表|公开招聘公告"
+)
+# 只有官方信源的考点 / 考务信息才自动进入热议考点，机构与社媒研判只作线索，不自动收录
+TOPIC_OFFICIAL_SRC = re.compile(
+    r"人社|人民政府|政府网|红星网|公务员局|教育部|中国政府网|考试院|人事考试|党校|"
+    r"hunan\.gov\.cn|changsha\.gov\.cn|hxw\.gov\.cn|scs\.gov\.cn|gov\.cn"
+)
 
-def relevance(title, source="", url="", city=False, date="", manual=False):
+
+def _today():
+    """Asia/Shanghai 当天，供所有时效判定使用（避免依赖本地时区）。"""
+    return datetime.now(timezone(timedelta(hours=8))).date()
+
+
+def _as_date(v):
+    """宽松解析 YYYY-MM-DD，解析失败返回 None（不把文案里的日期误判成节点）。"""
+    s = str(v or "")[:10]
+    try:
+        return datetime.strptime(s, "%Y-%m-%d").date()
+    except Exception:
+        return None
+
+
+FLOW_ONLY = re.compile(
+    r"公示|拟聘用|拟录用|名单|体检|资格复审|资格审查|递补|考察|成绩|入围|"
+    r"取消|核减|修改|变更|温馨提醒|温馨提示|常见问题|面试公告|考核公告|实际操作"
+)
+
+
+def auto_status(pub_date, today=None, title=""):
+    """自动收录公告的状态：不再一律标「预告 / 待发布」。
+
+    只有真正「公告待发布」的人工条目才用 upcoming；自动条目按发布日期距今天数
+    派生，避免 2022 / 2023 年的历史公告仍显示「预告」。公示 / 流程类信息本身
+    不是「正在报名」的公告，一律不派生为 open。报名时间以官方原文为准。
+    """
+    d = _as_date(pub_date)
+    if not d:
+        return "upcoming"
+    days = ((today or _today()) - d).days
+    if FLOW_ONLY.search(str(title or "")):
+        return "archived" if days > 90 else "closed"
+    if days <= 30:
+        return "open"
+    if days <= 90:
+        return "closed"
+    return "archived"
+
+
+def topic_relevance(title, source="", url="", date="", today=None):
+    """考点类线索准入：只收湖南官方信源发布的考点 / 考务 / 备考提示。
+
+    机构软文、外省内容、招录公告本身、超出时窗的历史信息一律不收，
+    避免把培训广告或旧公告带回「热议考点」。
+    """
+    t = (title or "").strip()
+    if not (8 <= len(t) <= 70):
+        return False, "标题长度异常"
+    if not TOPIC_SIGNAL.search(t):
+        return False, "非考点 / 考务类内容"
+    if TOPIC_NOISE.search(t) or INTERNAL_ONLY.search(t):
+        return False, "培训软文 / 招录公告 / 内部信息"
+    if not (TOPIC_OFFICIAL_SRC.search(source or "") or TOPIC_OFFICIAL_SRC.search(url or "")):
+        return False, "非官方信源（机构 / 社媒考点线索不自动收录）"
+    if not (HUNAN_PLACE.search(t) or HUNAN_OFFICIAL_SRC.search(source or "")
+            or HUNAN_OFFICIAL_SRC.search(url or "")):
+        return False, "非湖南地区"
+    d = _as_date(date)
+    if d:
+        delta = ((today or _today()) - d).days
+        if delta > TOPIC_WINDOW_DAYS:
+            return False, "考点信息超过收录时窗"
+        if delta < -30:
+            return False, "日期明显超前"
+    return True, "湖南官方栏目考点 / 考务信息"
+
+
+def relevance(title, source="", url="", city=False, date="", manual=False, today=None):
     """准入判定：只保留「湖南地区 + 公务员 / 事业单位招录」条目。
 
     返回 (是否保留, 原因)。extract_items / auto_publish_inbox / denoise_existing
@@ -234,10 +334,17 @@ def relevance(title, source="", url="", city=False, date="", manual=False):
     s, u = source or "", url or ""
     if len(t) < 8:
         return False, "标题过短 / 栏目导航"
+    # 面向体制内部（在职遴选 / 在职选调 / 职称评审 / 内部交流）不是面向大众的招录
+    if INTERNAL_ONLY.search(t):
+        return False, "面向体制内部 / 非面向社会招录"
     if OFF_TOPIC.search(t) or NAV_TITLE.fullmatch(t):
         return False, "非公务员 / 事业单位招录内容"
     if not RECRUIT_WORD.search(t):
         return False, "无招录行为特征"
+    # 只收录近 12 个月：拦截政务站历史归档页里的 2022—2024 年旧公告
+    d = _as_date(date)
+    if d and ((today or _today()) - d).days > NOTICE_WINDOW_DAYS:
+        return False, "公告超过收录时窗（仅收录近 12 个月）"
     if manual:
         return True, "人工核验条目（已确认湖南公考范围）"
     agency = bool(AGENCY_SRC.search(s) or AGENCY_SRC.search(u))
@@ -406,13 +513,23 @@ def extract_items(html, base_url, target):
         seen.add(key)
         # 准入过滤：外省信息与非公务员 / 事业单位内容不进线索池。
         # alert 模式的官方辟谣哨兵是人工核对池，不适用招录准入规则。
+        item_kind = classify(title)
         if not alert_only:
-            allowed, reason = relevance(title, source_name, href, city=city, date=date)
-            if not allowed:
-                continue
+            # 先判考点：官方考点 / 考务信息（大纲、题型、温馨提醒、常见问题等）
+            # 不是招录公告，直接进「热议考点」线索池，不再当成招考公告发布，
+            # 避免出现「信息流里明明是考点，却没进热议考点」。
+            tok, _ = topic_relevance(title, source_name, href, date=date)
+            if tok:
+                item_kind = "考点"
+            else:
+                allowed, reason = relevance(title, source_name, href, city=city, date=date)
+                if not allowed:
+                    continue
         item = {"title": title, "url": href, "date": date, "source": source_name,
-                "kind": classify(title),
+                "kind": item_kind,
                 "foundAt": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
+        if item_kind == "考点":
+            item["topicOnly"] = True
         if city:
             item["cityLocal"] = True
             item["district"] = target.get("district", "市直")
@@ -619,6 +736,14 @@ def scan(mode, dry_run):
             return True
 
         ok = True
+        # 岗位库：每日 08:00 把信源抓取到的岗位类公告增量并入（2026-12-05）
+        ok = run_step([sys.executable, str(ROOT / "scripts" / "sync_positions.py")], "岗位库每日增量") and ok
+        # 热议考点：每日增量并入官方考点线索，每周一全量重算窗口 / 热度 / 归档
+        try:
+            refresh_hot_topics(mode)
+        except Exception as e:
+            log("[错误] 热议考点刷新失败：%s" % e)
+            ok = False
         if mode == "weekly":
             log("[weekly] 重算统计与 Skill 包 …")
             ok = run_step([sys.executable, str(ROOT / "scripts" / "export_positions.py")], "重算岗位表") and ok
@@ -690,7 +815,9 @@ def notice_from_inbox(it):
         "district": district,
         "category": category,
         "publishDate": shown_date,
-        "status": "upcoming",
+        # 自动收录条目不再一律标「预告 / 待发布」：按发布日期派生状态，
+        # 真预告只留给「公告待发布」的人工条目。
+        "status": auto_status(shown_date, title=title),
         "applyStart": "", "applyEnd": "", "examDate": "",
         "recruits": 0, "positions": 0,
         "itFriendly": False,
@@ -726,7 +853,8 @@ def auto_publish_inbox(rebuild=False):
     added, excluded_added = 0, 0
     for it in inbox["items"]:
         kind = str(it.get("kind") or "公告")
-        if kind == "辟谣" or it.get("autoPublish") is False or it.get("excluded"):
+        # 考点类线索走 auto_publish_topics()，不发布成招考公告
+        if kind in ("辟谣", "考点") or it.get("autoPublish") is False or it.get("excluded"):
             continue
         url = str(it.get("url") or "").strip()
         if not url or url in existing or url in excluded:
@@ -762,6 +890,162 @@ def auto_publish_inbox(rebuild=False):
         if r.returncode != 0:
             log("[错误] 发布后重建失败，退出")
             sys.exit(1)
+    return added
+
+
+def _topic_category(title):
+    """从标题推断考点模块，只归类、不编造具体考点内容。"""
+    if re.search(r"行测|资料分析|判断推理|言语理解|数量关系|常识判断", title):
+        return "行测"
+    if re.search(r"申论|大作文|应用文|公文", title):
+        return "申论"
+    if re.search(r"公共基础知识|公基", title):
+        return "公共基础知识"
+    if re.search(r"时政|政治理论|十五五|规划|会议精神", title):
+        return "时政政治"
+    if re.search(r"面试|结构化|无领导", title):
+        return "面试"
+    if re.search(r"大纲|考试科目|考试内容|试卷结构|分值", title):
+        return "考纲与试卷"
+    if re.search(r"真题|题型|命题|高频|素材", title):
+        return "真题与命题"
+    return "考务与备考"
+
+
+def topic_from_item(it):
+    """把一条官方考点 / 考务线索转成「热议考点」条目（字段与人工条目一致）。
+
+    不编造「必考 / 预测 / 命题趋势」：why 与 action 只说明来源与核对方式，
+    points 仅从标题里已出现的词提取，未知信息一律留空并指向原文。
+    """
+    url = str(it.get("url") or it.get("sourceUrl") or "").strip()
+    title = str(it.get("title") or "").strip()
+    if not url.startswith("http") or len(title) < 8:
+        return None
+    src = str(it.get("source") or it.get("sourceName") or "").strip() or "见原文"
+    pub = (str(it.get("date") or it.get("publishDate") or "").strip()[:10]
+           or str(it.get("foundAt") or it.get("capturedAt") or "")[:10])
+    years = re.findall(r"20\d{2}", title)
+    cat = _topic_category(title)
+    keys = ["大纲", "考试科目", "题型", "时政", "政治理论", "申论", "行测", "真题",
+            "考务", "备考", "报名", "笔试", "面试", "温馨提醒", "常见问题"]
+    points = [k for k in keys if k in title][:4] or ["以官方原文为准"]
+    return {
+        "id": "HT-AUTO-" + hashlib.md5(url.encode("utf-8")).hexdigest()[:8].upper(),
+        "title": title,
+        "heat": 72,
+        "category": cat,
+        "examType": (years[0] + " 年度考试" if years else "湖南公务员 / 事业单位考试"),
+        "publishedAt": pub or _today().isoformat(),
+        "sourceCount": 1,
+        "sources": [{"name": src, "url": url, "type": "官方"}],
+        "why": ("由「%s」于 %s 发布，本站按官方信源自动收录为考点 / 考务线索。"
+                "具体内容与适用范围以官方原文为准；本站不作命题预测，也不将其表述为必考。"
+                % (src, pub or "近日")),
+        "points": points,
+        "action": "点击「查看原文」核对考试大纲、科目、题型与时间节点；再结合本站热议考点库按专题复盘。",
+        "relatedYears": years[:2] or [str(_today().year)],
+        "tags": ["自动收录", "官方原文", cat],
+        "autoPublished": True,
+        "sourceUrl": url,
+        "capturedAt": str(it.get("foundAt") or it.get("capturedAt") or ""),
+    }
+
+
+def auto_publish_topics(rebuild=False):
+    """把官方考点 / 考务线索按 URL 幂等并入 content.hotTopics（2026-12-05）。
+
+    只发布 topic_relevance() 通过的官方线索；机构与社媒研判不自动收录，
+    避免培训软文混进「热议考点」。
+    """
+    inbox = load_inbox()
+    cp = DATA / "content.json"
+    content = json.loads(cp.read_text(encoding="utf-8"))
+    topics = content.setdefault("hotTopics", [])
+    existing = {str(t.get("sourceUrl") or "").strip() for t in topics}
+    titles = {norm(str(t.get("title") or "")) for t in topics}
+    excluded = set(inbox.get("excludedUrls") or [])
+    added, blocked = 0, 0
+    for it in inbox["items"]:
+        if it.get("kind") != "考点" or it.get("excluded") or it.get("publishedTopic"):
+            continue
+        url = str(it.get("url") or "").strip()
+        if not url or url in existing or url in excluded:
+            continue
+        ok, reason = topic_relevance(it.get("title", ""), it.get("source", ""), url,
+                                     date=str(it.get("date") or ""))
+        if not ok:
+            excluded.add(url)
+            it["excluded"] = True
+            it["excludeReason"] = reason
+            blocked += 1
+            continue
+        title_key = norm(str(it.get("title") or ""))
+        if title_key in titles:
+            it["publishedTopic"] = True
+            continue
+        t = topic_from_item(it)
+        if not t:
+            continue
+        topics.append(t)
+        existing.add(url)
+        titles.add(title_key)
+        it["publishedTopic"] = True
+        added += 1
+    if added or blocked:
+        inbox["excludedUrls"] = sorted(excluded)
+        cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+        (DATA / "inbox.json").write_text(json.dumps(inbox, ensure_ascii=False, indent=2), encoding="utf-8")
+    log("热议考点增量：新增 %d 条官方考点 / 考务线索，按准入规则拦截 %d 条" % (added, blocked))
+    if rebuild and added:
+        import subprocess
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_data.py")], check=False)
+    return added
+
+
+def refresh_hot_topics(mode="daily"):
+    """按设计的时间点维护「热议考点」（2026-12-05）。
+
+      每日 08:00（daily）  ：增量并入官方考点线索 + 滚动更新时间窗 / 最近更新时间
+      每周一 09:00（weekly）：额外归档超 1 年的旧考点、对自动条目做热度时间衰减、
+                              重算窗口文案，再交给 pack_skill.py 同步 Skill 文档
+
+    过去 hotTopics 是 17 条写死的数据，weekly 只重算岗位表与打包 Skill，
+    从未真正更新过考点，这里补上这条链。
+    """
+    added = auto_publish_topics(rebuild=False)
+    cp = DATA / "content.json"
+    content = json.loads(cp.read_text(encoding="utf-8"))
+    today = _today()
+    cutoff = (today - timedelta(days=365)).isoformat()
+    archived = 0
+    if mode == "weekly":
+        kept = []
+        for t in content.get("hotTopics", []):
+            d = str(t.get("publishedAt") or "")[:10]
+            if d and d < cutoff:
+                archived += 1
+                continue
+            # 自动收录条目按时间衰减热度，越旧越低（下限 55）；人工条目保持人工研判分值
+            if t.get("autoPublished"):
+                age = max(0, (today - (_as_date(d) or today)).days)
+                t["heat"] = max(55, round(72 * max(0.75, 1 - age / 900.0)))
+            kept.append(t)
+        content["hotTopics"] = kept
+    # 滚动时间窗与更新节奏，避免页面显示写死的「2025-11-28 起」
+    nxt = today + timedelta(days=(7 - today.weekday()) % 7 or 7)
+    meta = content["meta"]
+    meta["hotWindow"] = "近 1 年（%s 起）" % cutoff
+    meta["dataWindow"] = "%s ~ %s（未来 1 年）" % (cutoff, (today + timedelta(days=365)).isoformat())
+    meta["knowledgeWindow"] = "近 3 年（%d—%d 职位表 / 大纲 / 真题）" % (today.year - 2, today.year)
+    meta["hotTopicsUpdatedAt"] = today.isoformat()
+    meta["hotTopicsNextUpdate"] = nxt.isoformat() + " 09:00"
+    meta["hotTopicsCron"] = "每日 08:00 增量并入官方考点线索；每周一 09:00 全量重算窗口、热度与归档"
+    meta["hotTopicsAutoTotal"] = sum(1 for t in content.get("hotTopics", []) if t.get("autoPublished"))
+    meta["hotTopicsArchivedLastWeek"] = archived
+    cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+    log("热议考点按 %s 节奏刷新：新增 %d 条、归档 %d 条，窗口 %s，下次全量 %s"
+        % (mode, added, archived, cutoff, nxt.isoformat()))
     return added
 
 
@@ -811,26 +1095,48 @@ def denoise_existing(dry_run=False):
     inbox = json.loads((DATA / "inbox.json").read_text(encoding="utf-8"))
     excluded = set(inbox.get("excludedUrls") or [])
 
-    kept, removed = [], []
+    kept, removed, migrated_urls = [], [], set()
+    today = _today()
+    content.setdefault("hotTopics", [])
+    topic_urls = {str(t.get("sourceUrl") or "") for t in content["hotTopics"]}
     for n in content["notices"]:
+        title = n.get("title", "")
         manual = not bool(n.get("autoPublished"))
-        ok, reason = relevance(n.get("title", ""), n.get("sourceName", ""),
-                               str(n.get("sourceUrl") or ""),
+        url = str(n.get("sourceUrl") or "").strip()
+        # 考点 / 考务类内容不是招考公告：合规的官方线索迁到「热议考点」，
+        # 而不是继续混在公告列表里被当成招录信息。
+        if not manual and TOPIC_SIGNAL.search(title):
+            tok, _ = topic_relevance(title, n.get("sourceName", ""), url,
+                                     date=str(n.get("publishDate") or ""), today=today)
+            if tok:
+                t = topic_from_item(n)
+                if t and url and url not in topic_urls:
+                    content["hotTopics"].append(t)
+                    topic_urls.add(url)
+                    migrated_urls.add(url)
+                removed.append((title, "考点 / 考务信息 → 迁入热议考点", n.get("sourceName", "")))
+                continue
+            removed.append((title, "考点 / 考务信息（非招考公告）", n.get("sourceName", "")))
+            if url:
+                excluded.add(url)
+            continue
+        ok, reason = relevance(title, n.get("sourceName", ""), url,
                                city=bool(n.get("cityLocal")),
-                               date=str(n.get("publishDate") or ""), manual=manual)
+                               date=str(n.get("publishDate") or ""), manual=manual, today=today)
         if ok:
             # 修正历史误标：湖南官方栏目来源却被旧版逻辑标成「省外 / 未标注」
             if n.get("region") == "省外 / 未标注":
-                fixed = _infer_region(n.get("title", ""), n.get("sourceName", ""),
-                                      str(n.get("sourceUrl") or ""))
+                fixed = _infer_region(title, n.get("sourceName", ""), url)
                 if fixed != "省外 / 未标注":
                     n["region"] = fixed
+            # 修正历史误标：自动收录条目不再一律「预告 / 待发布」
+            if n.get("autoPublished"):
+                n["status"] = auto_status(n.get("publishDate"), today, title=title)
             kept.append(n)
         else:
-            removed.append((n.get("title", ""), reason, n.get("sourceName", "")))
-            u = str(n.get("sourceUrl") or "").strip()
-            if u:
-                excluded.add(u)
+            removed.append((title, reason, n.get("sourceName", "")))
+            if url:
+                excluded.add(url)
 
     kept_items, removed_items = [], []
     for it in inbox["items"]:
@@ -838,21 +1144,37 @@ def denoise_existing(dry_run=False):
         if it.get("kind") == "辟谣":
             kept_items.append(it)
             continue
-        ok, reason = relevance(it.get("title", ""), it.get("source", ""),
-                               str(it.get("url") or ""),
+        u = str(it.get("url") or "").strip()
+        # 已迁到热议考点的线索：改归类，避免下次又被当成公告重新发布
+        if u in migrated_urls:
+            it["kind"] = "考点"
+            it["topicOnly"] = True
+            it["publishedTopic"] = True
+            kept_items.append(it)
+            continue
+        ok, reason = relevance(it.get("title", ""), it.get("source", ""), u,
                                city=bool(it.get("cityLocal")),
-                               date=str(it.get("date") or ""))
+                               date=str(it.get("date") or ""), today=today)
         if ok:
             kept_items.append(it)
         else:
+            # 不是招录公告，但属于官方考点 / 考务信息 → 改为考点线索交给热议考点链
+            tok, _ = topic_relevance(it.get("title", ""), it.get("source", ""), u,
+                                     date=str(it.get("date") or ""), today=today)
+            if tok:
+                it["kind"] = "考点"
+                it["topicOnly"] = True
+                if u in topic_urls:
+                    it["publishedTopic"] = True
+                kept_items.append(it)
+                continue
             removed_items.append((it.get("title", ""), reason, it.get("source", "")))
-            u = str(it.get("url") or "").strip()
             if u:
                 excluded.add(u)
 
-    log("存量去噪（%s）：公告 %d → %d 条（剔除 %d）；线索 %d → %d 条（剔除 %d）；URL 黑名单累计 %d"
+    log("存量去噪（%s）：公告 %d → %d 条（剔除 %d，其中迁入热议考点 %d）；线索 %d → %d 条（剔除 %d）；URL 黑名单累计 %d"
         % ("试跑，不写文件" if dry_run else "写入并重建",
-           len(content["notices"]), len(kept), len(removed),
+           len(content["notices"]), len(kept), len(removed), len(migrated_urls),
            len(inbox["items"]), len(kept_items), len(removed_items), len(excluded)))
     log("\n公告剔除原因分布：")
     for reason, cnt in Counter(r for _, r, _ in removed).most_common():
@@ -867,10 +1189,18 @@ def denoise_existing(dry_run=False):
     content["notices"] = kept
     content["meta"]["dailyCron"] = (
         "每日 08:00（Asia/Shanghai）扫描 36 个信源（含长沙本市 24 个官方栏目），"
-        "仅自动发布湖南地区公务员 / 事业单位招录公告")
+        "仅自动发布近 12 个月湖南地区面向社会的公务员 / 事业单位招录公告；"
+        "同时增量更新岗位库与热议考点")
+    content["meta"]["weeklyCron"] = (
+        "每周一 09:00（Asia/Shanghai）全量重算热议考点窗口 / 热度 / 归档，"
+        "重跑职位表统计并重建答疑 Skill")
+    content["meta"]["positionsCron"] = (
+        "每日 08:00（Asia/Shanghai）把信源抓取到的岗位类公告增量并入岗位库（按原文 URL 幂等）")
     content["meta"]["scopeNote"] = (
-        "信息流仅收录湖南地区（省直 + 长沙本市及省内市州）公务员、参公与事业单位招录公告 / 公示；"
-        "外省信息、职业资格与专业技术考试、编外及非编用人、企业招聘、培训备考资料、政策新闻均不收录。")
+        "信息流仅收录近 12 个月湖南地区（省直 + 长沙本市及省内市州）面向社会招录的"
+        "公务员、参公与事业单位公告 / 公示；外省信息、职业资格与专业技术考试、编外及非编用人、"
+        "企业招聘、面向体制内部的遴选 / 在职选调 / 职称评审 / 内部交流、培训备考资料与政策新闻均不收录。"
+        "考点 / 考务类信息单独收录到「热议考点」板块。")
     inbox["items"] = kept_items
     inbox["excludedUrls"] = sorted(excluded)
     cp.write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
