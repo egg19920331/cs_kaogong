@@ -5,7 +5,7 @@
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
     "snapshotDate": "2026-12-07",
-    "snapshotTime": "08:46",
+    "snapshotTime": "10:09",
     "dataWindow": "2025-12-07 ~ 2027-12-07（未来 1 年）",
     "hotWindow": "近 1 年（2025-12-07 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
@@ -21,12 +21,12 @@
     "hotTopicsAutoTotal": 1,
     "hotTopicsArchivedLastWeek": 0,
     "positionsUpdatedAt": "2026-12-07",
-    "positionsAutoTotal": 1002,
-    "positionsNewLastRun": 7,
-    "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 148 份官方附件，解析 25 份岗位表、生成 987 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
+    "positionsAutoTotal": 1005,
+    "positionsNewLastRun": 0,
+    "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 167 份官方附件，解析 26 份岗位表、生成 993 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
     "attachmentsCron": "每日 08:00（Asia/Shanghai）检查公告详情页附件，解析 xlsx / docx 岗位表并按附件 URL 幂等并入岗位库",
     "attachmentsUpdatedAt": "2026-12-07",
-    "attachmentsNote": "已登记 148 份官方附件，解析 25 份岗位表、生成 987 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。"
+    "attachmentsNote": "已登记 167 份官方附件，解析 26 份岗位表、生成 993 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。"
   },
   "statusMap": {
     "open": {
@@ -4707,7 +4707,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-3C58E867BE",
@@ -4740,7 +4741,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-F9E039D14B",
@@ -4773,7 +4775,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-595CD600E1",
@@ -4806,7 +4809,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-D69C53EF13",
@@ -4839,7 +4843,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-2D020CA8D9",
@@ -4872,7 +4877,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-00BA582A9B",
@@ -4905,7 +4911,65 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：益阳市赫山区卫健系统事业单位2026年度公开招聘工作人员岗位需求一览表.xls",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216393771735.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：益阳市赫山区区直事业单位2026年度公开招聘工作人员岗位需求一览表.xls",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216394727366.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：2026年度益阳市赫山区公开招聘事业单位工作人员报名表.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216395759101.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4：诚信考试承诺书.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216401027853.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件5：工作经历证明.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216401778509.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件6：同意报考证明.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216402321935.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件7：湖南省2026考试录用公务员专业指导目录.xlsx",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216403166540.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-AB0C9BC585",
@@ -4938,7 +5002,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：湖南省林业局所属事业单位2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/d989e461b8ed4847b969853f8ca44396.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 9,
+          "note": "Sheet1 识别到 9 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/ad12a74cf22744fe87f29cbe5c020e6b.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/e98280a0454b4f21945d913f0b6d4337.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-18298BA0CD",
@@ -4971,7 +5061,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "张家界市2026年公开招聘大学生村医岗位、计划及要求",
+          "url": "https://rs.zjj.gov.cn/DFS/file/2026/12/02/20261202144935381z8tn6d.doc",
+          "ext": "doc",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年考试录用公务员专业指导目录",
+          "url": "https://rs.zjj.gov.cn/DFS/file/2026/12/02/20261202144935121fepm99.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "张家界事业单位公开招聘人员报名表",
+          "url": "https://rs.zjj.gov.cn/DFS/file/2026/12/02/20261202144935565g2nuti.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-A6EDFA269C",
@@ -5004,7 +5120,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-4A36E1BE33",
@@ -5037,7 +5154,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-23DA3B093F",
@@ -5070,7 +5188,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：湖南环境生物职业技术学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/1cf11b6728c0482ca0916f81e739d6e2.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/473ef7044bfd49ff843e986a1d6e98f6.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/2aeca7b60b534897a4aa52d9dc913514.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-01CC3381F2",
@@ -5103,7 +5247,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-380CE74696",
@@ -5136,7 +5281,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/78e4ca30407d4bcda4a00634e41676ff.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 6,
+          "note": "Sheet1 识别到 6 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/9f1c090b43db4a689184b1d1266772d1.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/f060f0c6c1b94b7d821b01b05c8012f9.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-7EF29014F6",
@@ -5169,7 +5340,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-CD10AF2083",
@@ -5202,7 +5374,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-07"
     },
     {
       "id": "AUTO-82D411D03A",

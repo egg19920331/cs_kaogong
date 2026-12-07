@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 08:47:53",
+  "updatedAt": "2026-12-07 10:09:08",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -1800,6 +1800,243 @@
       "checkedAt": "2026-12-07",
       "sourceUrl": "https://hn.offcn.com/html/2026/09/354579.html",
       "attachments": []
+    },
+    "AUTO-D69C53EF13": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356566.html",
+      "attachments": []
+    },
+    "AUTO-595CD600E1": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356569.html",
+      "attachments": []
+    },
+    "AUTO-AB0C9BC585": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356561.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南省林业局所属事业单位2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/d989e461b8ed4847b969853f8ca44396.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 9,
+          "note": "Sheet1 识别到 9 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/ad12a74cf22744fe87f29cbe5c020e6b.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/e98280a0454b4f21945d913f0b6d4337.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3C58E867BE": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356574.html",
+      "attachments": []
+    },
+    "AUTO-00BA582A9B": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356564.html",
+      "attachments": [
+        {
+          "name": "附件1：益阳市赫山区卫健系统事业单位2026年度公开招聘工作人员岗位需求一览表.xls",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216393771735.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：益阳市赫山区区直事业单位2026年度公开招聘工作人员岗位需求一览表.xls",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216394727366.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：2026年度益阳市赫山区公开招聘事业单位工作人员报名表.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216395759101.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4：诚信考试承诺书.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216401027853.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件5：工作经历证明.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216401778509.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件6：同意报考证明.doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216402321935.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件7：湖南省2026考试录用公务员专业指导目录.xlsx",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216403166540.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-7FBB7D56FE": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356581.html",
+      "attachments": []
+    },
+    "AUTO-2D020CA8D9": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356565.html",
+      "attachments": []
+    },
+    "AUTO-F9E039D14B": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356570.html",
+      "attachments": []
+    },
+    "AUTO-01CC3381F2": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356544.html",
+      "attachments": []
+    },
+    "AUTO-23DA3B093F": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356545.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南环境生物职业技术学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/1cf11b6728c0482ca0916f81e739d6e2.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/473ef7044bfd49ff843e986a1d6e98f6.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/2aeca7b60b534897a4aa52d9dc913514.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-4A36E1BE33": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356551.html",
+      "attachments": []
+    },
+    "AUTO-A6EDFA269C": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356552.html",
+      "attachments": []
+    },
+    "AUTO-18298BA0CD": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356560.html",
+      "attachments": [
+        {
+          "name": "张家界市2026年公开招聘大学生村医岗位、计划及要求",
+          "url": "https://rs.zjj.gov.cn/DFS/file/2026/12/02/20261202144935381z8tn6d.doc",
+          "ext": "doc",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年考试录用公务员专业指导目录",
+          "url": "https://rs.zjj.gov.cn/DFS/file/2026/12/02/20261202144935121fepm99.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "张家界事业单位公开招聘人员报名表",
+          "url": "https://rs.zjj.gov.cn/DFS/file/2026/12/02/20261202144935565g2nuti.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-380CE74696": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356543.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/78e4ca30407d4bcda4a00634e41676ff.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 6,
+          "note": "Sheet1 识别到 6 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/9f1c090b43db4a689184b1d1266772d1.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/f060f0c6c1b94b7d821b01b05c8012f9.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-7EF29014F6": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356536.html",
+      "attachments": []
+    },
+    "AUTO-CD10AF2083": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356512.html",
+      "attachments": []
     }
   },
   "parsed": {
@@ -2002,24 +2239,15 @@
       "noticeId": "AUTO-82D411D03A",
       "attachmentName": "附件1：湖南城市学院2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
       "ext": "xlsx"
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/78e4ca30407d4bcda4a00634e41676ff.xlsx": {
+      "count": 6,
+      "note": "Sheet1 识别到 6 行",
+      "parsedAt": "2026-12-07",
+      "noticeId": "AUTO-380CE74696",
+      "attachmentName": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
     }
   },
-  "failures": {
-    "AUTO-00BA582A9B": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-595CD600E1": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-3C58E867BE": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-AB0C9BC585": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-D69C53EF13": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-F9E039D14B": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-2D020CA8D9": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-7FBB7D56FE": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-CD10AF2083": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-01CC3381F2": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-23DA3B093F": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-18298BA0CD": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-A6EDFA269C": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-7EF29014F6": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-4A36E1BE33": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-380CE74696": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:"
-  }
+  "failures": {}
 }
