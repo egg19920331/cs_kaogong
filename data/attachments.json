@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 08:46:46",
+  "updatedAt": "2026-12-07 08:47:53",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -1605,6 +1605,201 @@
           "note": ""
         }
       ]
+    },
+    "AUTO-FD1E76C174": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356384.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南财政经济学院2026年第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111896/files/0ec7f973eedd49a88da031d0aa13ede9.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": "该职位表已由职位表专用解析链路处理，岗位已在岗位库"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111896/files/66e02128b6f6419393963f41927bc91a.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34111896/files/20e8648f61d54a019bd48fe804e87b4c.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-D089E5088E": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356359.html",
+      "attachments": []
+    },
+    "AUTO-C883576B32": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356440.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南女子学院2026年第三批公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/03966274a6074d1aa76bf7be6c0067cd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 2,
+          "note": "Sheet1 识别到 2 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/198b8f2b67b843b69e66d2fcdbd1e60b.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/c2a66cfa56f1482baf4263680ddc6f3b.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-82D411D03A": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356439.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南城市学院2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/43627165b9dc4acd80e76c84a58f291c.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 4,
+          "note": "Sheet1 识别到 4 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/1928b295375944d4babcb0830ef792cd.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/60d85dd7964742719e3a889615386326.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-7C1A3590C0": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/09/354585.html",
+      "attachments": []
+    },
+    "AUTO-F72FB3B6FE": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2024/07/328087.html",
+      "attachments": [
+        {
+          "name": "《桑植县2024年事业单位安置和定向选调符合政府安排工作条件的退役士兵计划职位表》",
+          "url": "http://www.sangzhi.gov.cn/DFS/file/2024/07/12/202407121820545179wjbet.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "《桑植县事业单位安置和定向选调符合政府安排工作条件的退役士兵报名登记表》",
+          "url": "http://www.sangzhi.gov.cn/DFS/file/2024/07/12/20240712182126963hw24fw.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-2A169459BA": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356411.html",
+      "attachments": []
+    },
+    "AUTO-E35EA3C570": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/09/354582.html",
+      "attachments": []
+    },
+    "AUTO-604991BB86": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/09/354581.html",
+      "attachments": []
+    },
+    "AUTO-0A8B74D9B1": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/450625.html",
+      "attachments": [
+        {
+          "name": "娄底市市直医疗卫生单位 2026 年高层次和急需紧缺人才招聘（第二批）岗位需求目录表",
+          "url": "https://wjw.hnloudi.gov.cn/ldjkh/06/202612/a9703b273729419780daee5a74e4e286/files/1a365af40ec1482da82864c6c1aae71a.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "娄底市市直医疗卫生单位 2026 年高层次和急需紧缺人才招聘（第二批）报名登记表",
+          "url": "https://wjw.hnloudi.gov.cn/ldjkh/06/202612/a9703b273729419780daee5a74e4e286/files/b153a1eb590b4f4885413d288d776634.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "承诺书",
+          "url": "https://wjw.hnloudi.gov.cn/ldjkh/06/202612/a9703b273729419780daee5a74e4e286/files/517d3546c6c8487184fe6e6f94c7264a.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省 2026 年考试录用公务员专业指导目录",
+          "url": "https://wjw.hnloudi.gov.cn/ldjkh/06/202612/a9703b273729419780daee5a74e4e286/files/414a9b3fcef04074949ab7356a29c41e.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-7331038DD9": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/450189.html",
+      "attachments": []
+    },
+    "AUTO-3A7E506839": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/09/354580.html",
+      "attachments": []
+    },
+    "AUTO-46BD227551": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/09/354576.html",
+      "attachments": []
+    },
+    "AUTO-9265287F40": {
+      "checkedAt": "2026-12-07",
+      "sourceUrl": "https://hn.offcn.com/html/2026/09/354579.html",
+      "attachments": []
     }
   },
   "parsed": {
@@ -1799,7 +1994,32 @@
       "attachmentName": "附件1：2026年长沙市教育局所属事业单位第三轮公开招聘教职工岗位表.xlsx",
       "ext": "xlsx",
       "count": 152
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/43627165b9dc4acd80e76c84a58f291c.xlsx": {
+      "count": 4,
+      "note": "Sheet1 识别到 4 行",
+      "parsedAt": "2026-12-07",
+      "noticeId": "AUTO-82D411D03A",
+      "attachmentName": "附件1：湖南城市学院2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
     }
   },
-  "failures": {}
+  "failures": {
+    "AUTO-00BA582A9B": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-595CD600E1": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-3C58E867BE": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-AB0C9BC585": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-D69C53EF13": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-F9E039D14B": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-2D020CA8D9": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-7FBB7D56FE": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-CD10AF2083": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-01CC3381F2": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-23DA3B093F": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-18298BA0CD": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-A6EDFA269C": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-7EF29014F6": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-4A36E1BE33": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-380CE74696": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:"
+  }
 }
