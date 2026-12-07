@@ -89,7 +89,9 @@ python3 scripts/update_data.py daily
 python3 scripts/update_data.py daily --publish-only
 
 # ④ 每周一 09:00：热议考点全量重算（归档超 1 年条目 / 自动条目热度时间衰减）
-#    + 重跑官方职位表统计 + 重建 Skill 包 + 重建站点数据
+#    + 重跑官方职位表统计 + 周更 Skill（升 patch 版本、刷新快照、追加更新记录、
+#      给全部参考文档打周更标记、重新打包 zip 与 SKILL.md）+ 重建站点数据
+#    pack_skill.py --bump 按 ISO 周幂等，同一周重复跑不会连升版本
 python3 scripts/update_data.py weekly
 
 # 也可单独执行

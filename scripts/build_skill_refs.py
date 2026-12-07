@@ -76,7 +76,7 @@ def build_sources():
         "## 更新规则",
         "",
         f"- **每日 08:00（Asia/Shanghai）**：{C['meta']['dailyCron']}，扫描 1—2 类信源并增量更新网站。",
-        f"- **每周一 09:00（Asia/Shanghai）**：{C['meta']['weeklyCron']}，扫描 3、4 类信源，重跑职位表统计、更新知识结构与本 Skill。",
+        f"- **每周一 09:00（Asia/Shanghai）**：{C['meta']['weeklyCron']}，扫描 3、4 类信源，重跑职位表统计、更新知识结构与本 Skill，并升 patch 版本号后重新打包（版本号与快照日见 SKILL.md）。",
         "- 重大公告（省考公告、职位表、大纲修订）发布后 24 小时内追加说明并提升版本号。",
         "- 扫描结果写入 `data/scan-log.json`，包含抓取时间、信源、新增条目数与失败项。",
         "",

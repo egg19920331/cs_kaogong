@@ -485,8 +485,12 @@ def main():
                 a["parsed"] = e["count"]
                 a["note"] = e.get("note", "")
 
-    # 3. 挑选需要解析的岗位表附件（新 URL 或此前下载失败）
+    # 3. 挑选需要解析的岗位表附件（新 URL / 此前下载失败 / 岗位库缺失需自愈）
     parse_jobs = []
+    parsed_in_positions = {
+        str((p.get("parsedFrom") or {}).get("attachmentUrl") or "").strip()
+        for p in positions if p.get("parsedFrom")
+    }
     for n in notices:
         if n.get("duplicateOf"):
             continue
@@ -499,6 +503,14 @@ def main():
                 continue
             old = cache["parsed"].get(a["url"])
             if old and old.get("count") is not None:
+                # 自愈：缓存记得这份附件曾解析出岗位，但岗位库里已没有对应记录
+                # （历史上 weekly 重跑 export_positions.py 会整体抹掉 parsedFrom 岗位）。
+                # 此时必须重新下载解析补回，否则缓存命中会让岗位永久缺失。
+                if (old.get("count") or 0) > 0 and a["url"] not in parsed_in_positions:
+                    log("自愈重解析：%s（缓存 %d 岗，岗位库缺失）"
+                        % (str(a.get("name") or a["url"])[:36], old["count"]))
+                    parse_jobs.append((n, a))
+                    continue
                 # count=0 表示「文件有效但未识别到表头」，属于确定性结论，不再重复下载
                 a["parsed"] = old["count"]
                 a["note"] = old.get("note", "")

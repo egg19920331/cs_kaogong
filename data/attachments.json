@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 10:09:08",
+  "updatedAt": "2026-12-07 11:07:57",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -2041,196 +2041,196 @@
   },
   "parsed": {
     "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681268591040.xlsx": {
+      "count": 1,
       "note": "Sheet1 识别到 1 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "cs-sydw-2026-1",
       "attachmentName": "附件2：2026年长沙市直事业单位第一批公开选调岗位一览表.xlsx",
-      "ext": "xlsx",
-      "count": 1
+      "ext": "xlsx"
     },
     "https://www.changsha.gov.cn/bmrl/bmrlzkzx/202604/P020260416339456806334.xlsx": {
+      "count": 232,
       "note": "招聘岗位 识别到 232 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "cs-health-2026",
       "attachmentName": "附件1：2026年度长沙市卫生健康委员会直属事业单位公开招聘工作人员岗位表.xlsx",
-      "ext": "xlsx",
-      "count": 232
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/43627165b9dc4acd80e76c84a58f291c.xlsx": {
+      "count": 4,
       "note": "Sheet1 识别到 4 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-0B6B8FE64D",
       "attachmentName": "附件1：湖南城市学院2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 4
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34112488/files/6f027bbdf0f94bad82ae813a8e28c1c8.xlsx": {
+      "count": 35,
       "note": "Sheet1 识别到 35 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-AF41EDA4F0",
       "attachmentName": "附件1：南华大学附属第二医院2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 35
+      "ext": "xlsx"
     },
     "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/34093834/files/972d5d3ac91e43b3b5e9b8d851939905.xlsx": {
+      "count": 10,
       "note": "Sheet1 识别到 10 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "hn-art-2026",
       "attachmentName": "附件1：湖南工艺美术职业大学2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 10
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202610/34090987/files/47f46c70ee3d43f6b74801ac361393e6.xlsx": {
+      "count": 9,
       "note": "Sheet1 识别到 9 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-8842738568",
       "attachmentName": "附件1：湖南体育职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 9
+      "ext": "xlsx"
     },
     "https://www.zgcsswdx.cn/uploads/file/20261113/1794534838984481.xlsx": {
+      "count": 1,
       "note": "Sheet1 识别到 1 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-F3FE7FC7A5",
       "attachmentName": "中共长沙市委党校选拔岗位一览表.xlsx",
-      "ext": "xlsx",
-      "count": 1
+      "ext": "xlsx"
     },
     "https://res.ccsut.edu.cn/upload/f/2026/11/c249f6c355e970dd5f65782a2904dd33.xlsx": {
+      "count": 5,
       "note": "Sheet1 识别到 5 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-13AB51E621",
       "attachmentName": "长沙工业学院选拔岗位一览表.xlsx",
-      "ext": "xlsx",
-      "count": 5
+      "ext": "xlsx"
     },
     "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202607/P020260717681263769879.xlsx": {
+      "count": 49,
       "note": "Sheet1 识别到 49 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "cs-sydw-2026-1",
       "attachmentName": "附件1：2026年长沙市直事业单位第一批公开招聘岗位一览表.xlsx",
-      "ext": "xlsx",
-      "count": 49
+      "ext": "xlsx"
     },
     "https://img.hxw.gov.cn/2026/09-19/916bf040-3bb9-4066-8109-d1f396fba10b.xlsx": {
+      "count": 109,
       "note": "常规选调 识别到 109 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-1DEC9655C9",
       "attachmentName": "附件2湖南省2027年常规选调岗位计划表.xls",
-      "ext": "xlsx",
-      "count": 109
+      "ext": "xlsx"
     },
     "https://img.hxw.gov.cn/2026/09-19/8f56ca1d-cb68-4432-861f-a719c90161ea.xlsx": {
+      "count": 43,
       "note": "Sheet1 识别到 43 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-35DA9481EB",
       "attachmentName": "附件3湖南省2027年A类定向选调岗位计划表.xlsx",
-      "ext": "xlsx",
-      "count": 43
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114440/files/7983fa6d142b4e0e94df2d8d91a94214.xlsx": {
+      "count": 13,
       "note": "Sheet1 识别到 13 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-69A088CFAE",
       "attachmentName": "附件1：湖南中医药大学第二附属医院2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 13
+      "ext": "xlsx"
     },
     "https://img.hxw.gov.cn/2026/09-19/3cc3ae12-fb2b-403a-ac6d-f0b556116464.xlsx": {
+      "count": 141,
       "note": "市州直机关 识别到 141 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-35DA9481EB",
       "attachmentName": "附件4湖南省2027年B类定向选调岗位计划表.xlsx",
-      "ext": "xlsx",
-      "count": 141
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/e642d0b7bf744fb4883fdcfe7d233098.xlsx": {
+      "count": 5,
       "note": "Sheet1 识别到 5 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-CF7C1EDAD5",
       "attachmentName": "附件1：湖南科技职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 5
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115950/files/1cf11b6728c0482ca0916f81e739d6e2.xlsx": {
+      "count": 1,
       "note": "Sheet1 识别到 1 行",
-      "parsedAt": "2026-12-05",
-      "noticeId": "AUTO-4C5CF7C420",
+      "parsedAt": "2026-12-07",
+      "noticeId": "AUTO-23DA3B093F",
       "attachmentName": "附件1：湖南环境生物职业技术学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 1
+      "ext": "xlsx"
     },
     "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113442/files/03966274a6074d1aa76bf7be6c0067cd.xlsx": {
+      "count": 2,
       "note": "Sheet1 识别到 2 行",
-      "parsedAt": "2026-12-05",
-      "noticeId": "nvzi-2026",
+      "parsedAt": "2026-12-07",
+      "noticeId": "AUTO-C883576B32",
       "attachmentName": "附件1：湖南女子学院2026年第三批公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 2
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116992/files/21b834df37c44ba9be017ba16a0f921d.xlsx": {
+      "count": 1,
       "note": "Sheet1 识别到 1 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-1F92AA6C4F",
       "attachmentName": "附件1：湖南省地方志编纂院所属事业单位2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 1
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34118647/files/17a7961b39af46a0b8c7d6d921770139.xlsx": {
+      "count": 2,
       "note": "Sheet1 识别到 2 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-9C310BABFB",
       "attachmentName": "附件:湖南中医药高等专科学校2026年公开招聘部分岗位修改报名条件一览表",
-      "ext": "xlsx",
-      "count": 2
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34116998/files/d989e461b8ed4847b969853f8ca44396.xlsx": {
+      "count": 9,
       "note": "Sheet1 识别到 9 行",
-      "parsedAt": "2026-12-05",
-      "noticeId": "AUTO-CD3864551C",
+      "parsedAt": "2026-12-07",
+      "noticeId": "AUTO-AB0C9BC585",
       "attachmentName": "附件1：湖南省林业局所属事业单位2026年下半年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 9
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34115952/files/78e4ca30407d4bcda4a00634e41676ff.xlsx": {
+      "count": 6,
       "note": "Sheet1 识别到 6 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-71AE40BB47",
       "attachmentName": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 6
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34096233/files/2e6c3f1f6fd642cc94d118d6baa57e9c.xlsx": {
+      "count": 5,
       "note": "Sheet1 识别到 5 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-5793712DB8",
       "attachmentName": "附件：湖南省地质院直属事业单位2026年高层次人才公开招聘岗位修改报名条件一览表.xlsx",
-      "ext": "xlsx",
-      "count": 5
+      "ext": "xlsx"
     },
     "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34098013/files/860f9e8542014dd5b7f42880f4954452.xlsx": {
+      "count": 9,
       "note": "Sheet1 识别到 9 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-795891DE62",
       "attachmentName": "附件1：湖南工艺美术职业大学2026年第二批公开招聘岗位、计划数及要求一览表.xlsx",
-      "ext": "xlsx",
-      "count": 9
+      "ext": "xlsx"
     },
     "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/202610/P020261016407087027159.xlsx": {
+      "count": 139,
       "note": "公费生岗位表 识别到 139 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "AUTO-B185897190",
       "attachmentName": "附件1.长沙市教育局所属事业单位公开招聘2027届公费师范毕业生岗位表.xlsx",
-      "ext": "xlsx",
-      "count": 139
+      "ext": "xlsx"
     },
     "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/202606/P020260624607239871547.xlsx": {
+      "count": 152,
       "note": "汇总 识别到 152 行",
-      "parsedAt": "2026-12-05",
+      "parsedAt": "2026-12-07",
       "noticeId": "cs-edu-2026-3",
       "attachmentName": "附件1：2026年长沙市教育局所属事业单位第三轮公开招聘教职工岗位表.xlsx",
-      "ext": "xlsx",
-      "count": 152
+      "ext": "xlsx"
     },
     "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34113429/files/43627165b9dc4acd80e76c84a58f291c.xlsx": {
       "count": 4,

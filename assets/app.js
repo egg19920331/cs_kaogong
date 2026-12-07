@@ -1072,6 +1072,9 @@
   function renderSkill() {
     var k = D.skill;
     $("skill-version").textContent = k.version;
+    $("skill-updated").textContent = "最近周更 " + (k.updatedAt || "—") +
+      " · 数据快照 " + ((D.meta && D.meta.skillSnapshotDate) || k.updatedAt || "—") +
+      " · 每周一 09:00 自动更新（Asia/Shanghai）";
     $("skill-title").textContent = k.title;
     $("skill-summary").textContent = k.summary;
     $("skill-install-cmd").textContent = "unzip changsha-gongkao-qa.zip -d ~/.codebuddy/skills/ && 重启 agent";

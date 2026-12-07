@@ -15,6 +15,7 @@
 import json
 import re
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
@@ -290,7 +291,7 @@ def build_stats(a, it):
                 words[w] += 1
     exams = Counter(it["笔试考试科目"].fillna("").astype(str))
     return {
-        "snapshotDate": "2026-11-28",
+        "snapshotDate": datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d"),
         "source": "湖南省2026年考试录用公务员职位表（红星网附件，7080 个职位全量解析）",
         "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
         "totalPositions": int(len(a)),
@@ -323,15 +324,24 @@ def main():
             continue
         seen.add(key)
         uniq.append(r)
-    # 保留每日 08:00 由 sync_positions.py 自动收录的岗位线索：
-    # weekly 重跑职位表统计时会重建本文件，若不并入就会把岗位库的增量更新抹掉。
+    # 保留两类由 daily 链路增量写入的岗位：
+    #  ① sync_positions.py 自动收录的公告岗位（autoPublished）
+    #  ② sync_attachments.py 从官方附件解析出的岗位（parsedFrom）
+    # 过去只保留 ①，导致每周一重建职位表时把 983 条附件解析岗位全部抹掉，
+    # 而附件缓存只记 count、不记 rows，daily 又因缓存命中跳过重解析，岗位永久丢失。
+    # ② 不能用 sourceUrl 去重：同一份附件会解析出上百条岗位，必须整体保留，
+    #    其幂等由 sync_attachments.py 按「附件 URL + 原表行号」保证。
     try:
         prev = json.loads((OUT / "positions.json").read_text(encoding="utf-8"))
     except Exception:
         prev = []
     seen_urls = {str(x.get("sourceUrl") or "") for x in uniq}
-    kept_auto = 0
+    kept_auto = kept_parsed = 0
     for r in prev:
+        if r.get("parsedFrom"):
+            uniq.append(r)
+            kept_parsed += 1
+            continue
         if not r.get("autoPublished"):
             continue
         u = str(r.get("sourceUrl") or "")
@@ -343,7 +353,7 @@ def main():
     stats = build_stats(a, it)
     (OUT / "positions.json").write_text(json.dumps(uniq, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"岗位 {len(uniq)} 条（保留每日自动收录 {kept_auto} 条），统计："
+    print(f"岗位 {len(uniq)} 条（保留每日自动收录 {kept_auto} 条、附件解析 {kept_parsed} 条），统计："
           f"全量 {stats['totalPositions']} 职位 / {stats['totalRecruits']} 人；"
           f"IT 口径 {stats['itPositions']} 职位 / {stats['itRecruits']} 人；"
           f"长沙+省直 {stats['changshaProvincePositions']} 职位")

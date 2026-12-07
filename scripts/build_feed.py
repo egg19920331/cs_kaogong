@@ -428,7 +428,9 @@ def build():
                         len(sk.get("triggers") or []), len(sk.get("capabilities") or []),
                         len(sk.get("files") or [])),
             "summary": sk.get("summary", ""),
-            "why": "每周一 09:00 扫描近 3 年真题、大纲与考情信源，增量更新 references/ 并提升版本号。",
+            "why": "每周一 09:00 自动周更：重算热议考点窗口与热度、重跑岗位表统计、刷新信源快照，"
+                   "同步更新 SKILL.md 与全部 references/、升 patch 版本号并重新打包。"
+                   "最近一次周更 " + (sk.get("updatedAt") or "—") + "。",
             "tip": "安装方式：" + sk.get("install", ""),
             "source": "本站整理 · 真题 / 大纲 / 官方职位表",
             "sourceUrl": "",
@@ -437,6 +439,7 @@ def build():
             "heatLabel": "更新分",
             "tags": ["可下载", "每周更新", "Agent Skill"],
             "kpis": kpis(("版本", "v" + str(sk.get("version"))),
+                         ("最近周更", str(sk.get("updatedAt") or "—")),
                          ("触发词", str(len(sk.get("triggers") or [])) + " 个"),
                          ("参考文件", str(len(sk.get("files") or [])) + " 个")),
             "ref": {"kind": "anchor", "id": "skill"},

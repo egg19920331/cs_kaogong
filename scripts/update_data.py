@@ -804,7 +804,10 @@ def scan(mode, dry_run):
         if mode == "weekly":
             log("[weekly] 重算统计与 Skill 包 …")
             ok = run_step([sys.executable, str(ROOT / "scripts" / "export_positions.py")], "重算岗位表") and ok
-            ok = run_step([sys.executable, str(ROOT / "scripts" / "pack_skill.py")], "重建 Skill 包") and ok
+            # --bump：升 patch 版本、刷新数据快照、写更新记录、给全部参考文档打周更标记，
+            # 再重新打包 zip / SKILL.md。过去只重建两份 references，版本号与日期永远不变，
+            # 用户看到的「每周一更新」毫无变化；按 ISO 周幂等，重复跑不会连升版本。
+            ok = run_step([sys.executable, str(ROOT / "scripts" / "pack_skill.py"), "--bump"], "周更 Skill（升版本并重新打包）") and ok
         log("重建站点数据 / 信息流 / 单文件 index.html …")
         ok = run_step([sys.executable, str(ROOT / "scripts" / "build_data.py")], "重建站点数据") and ok
         if not ok:

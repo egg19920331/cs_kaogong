@@ -26,7 +26,12 @@
     "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 167 份官方附件，解析 26 份岗位表、生成 993 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
     "attachmentsCron": "每日 08:00（Asia/Shanghai）检查公告详情页附件，解析 xlsx / docx 岗位表并按附件 URL 幂等并入岗位库",
     "attachmentsUpdatedAt": "2026-12-07",
-    "attachmentsNote": "已登记 167 份官方附件，解析 26 份岗位表、生成 993 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。"
+    "attachmentsNote": "已登记 167 份官方附件，解析 26 份岗位表、生成 993 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
+    "skillVersion": "1.0.1",
+    "skillUpdatedAt": "2026-12-07",
+    "skillSnapshotDate": "2026-12-07",
+    "lastWeeklyRun": "2026-12-07 11:04（Asia/Shanghai）",
+    "skillLastWeek": "2026-W50"
   },
   "statusMap": {
     "open": {
@@ -7640,8 +7645,8 @@
   ],
   "skill": {
     "name": "changsha-gongkao-qa",
-    "version": "1.0.0",
-    "updatedAt": "2026-11-28",
+    "version": "1.0.1",
+    "updatedAt": "2026-12-07",
     "title": "长沙 & 湖南公考答疑 Skill",
     "summary": "把本站的信源、岗位要求、知识结构与近 3 年真题考点打包成一个可安装的 Agent Skill。安装到自己的 agent 后，可直接问「我计算机本科能报哪些长沙岗位」「行政执法卷怎么准备」「2026 行测考了什么」等问题。",
     "install": "下载 zip → 解压到 agent 的 skills 目录（如 ~/.codebuddy/skills/ 或项目 .codebuddy/skills/）→ 重启 / 刷新 agent → 用触发词提问",
@@ -7713,6 +7718,11 @@
         "date": "2026-11-28",
         "version": "1.0.0",
         "note": "首次发布：纳入 2026 官方职位表 7080 职位全量解析、2024—2026 真题、2026 版事业单位分类考试大纲、35 个信源"
+      },
+      {
+        "date": "2026-12-07",
+        "version": "1.0.1",
+        "note": "每周一 09:00 自动周更：重算热议考点窗口与热度、重跑岗位表统计，信源快照刷新至 2026-12-07（62 个信源 / 18 条热议考点 / 126 条公告）；SKILL.md、全部参考文档与 zip 包同步重新打包。"
       }
     ],
     "updateRule": "每周一 09:00 扫描真题 / 大纲 / 考情信源，增量更新 references/ 并提升版本号；重大公告（省考公告、大纲修订）发布后 24 小时内追加。"
