@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 11:07:57",
+  "updatedAt": "2026-12-08 08:54:13",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -2036,6 +2036,88 @@
     "AUTO-CD10AF2083": {
       "checkedAt": "2026-12-07",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356512.html",
+      "attachments": []
+    },
+    "AUTO-B67C7DB6BD": {
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261207_34120532.html",
+      "attachments": []
+    },
+    "AUTO-7D27390ADF": {
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/450967.html",
+      "attachments": [
+        {
+          "name": "益阳市赫山区卫健系统事业单位 2026 年度公开招聘工作人员岗位需求一览表 .xls",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216393771735.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "益阳市赫山区区直事业单位 2026 年度公开招聘工作人员岗位需求一览表 .xls",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216394727366.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "2026 年度益阳市赫山区公开招聘事业单位工作人员报名表 .doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216395759101.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "诚信考试承诺书 .doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216401027853.doc",
+          "ext": "doc",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "工作经历证明 .doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216401778509.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "同意报考证明 .doc",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216402321935.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省 2026 考试录用公务员专业指导目录 .xlsx",
+          "url": "https://www.hnhs.gov.cn/uploadfiles/202612/2026120216403166540.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-46E9BE0657": {
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356604.html",
+      "attachments": []
+    },
+    "AUTO-36431EA8FA": {
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356530.html",
+      "attachments": []
+    },
+    "AUTO-32AFAF9339": {
+      "checkedAt": "2026-12-08",
+      "sourceUrl": "https://hn.offcn.com/html/2026/11/356531.html",
       "attachments": []
     }
   },
