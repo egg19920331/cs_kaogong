@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 08:54:13",
+  "updatedAt": "2026-12-09 08:59:14",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -2118,6 +2118,93 @@
     "AUTO-32AFAF9339": {
       "checkedAt": "2026-12-08",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356531.html",
+      "attachments": []
+    },
+    "AUTO-57E9FF426D": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356619.html",
+      "attachments": []
+    },
+    "AUTO-917E0110D0": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356626.html",
+      "attachments": []
+    },
+    "AUTO-60EEDAE6E4": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356623.html",
+      "attachments": []
+    },
+    "AUTO-CE8D243FEF": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356624.html",
+      "attachments": []
+    },
+    "AUTO-C6AD6BF97D": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356627.html",
+      "attachments": []
+    },
+    "AUTO-EB6395CD01": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356620.html",
+      "attachments": []
+    },
+    "AUTO-DC1A304C8E": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356622.html",
+      "attachments": [
+        {
+          "name": "2026年湘潭县医疗卫生事业单位急需紧缺专业人才引进综合成绩表.pdf",
+          "url": "https://www.xtx.gov.cn/uploadfiles/202612/2026120811412522072.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-AC9D36FF53": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356617.html",
+      "attachments": [
+        {
+          "name": "邵阳市2026年大学生乡村医生公开招聘拟聘用人员名单",
+          "url": "https://rsj.shaoyang.gov.cn/syrsj/sydwgkzp/202612/d957702cfae14967846446ff2dd46048/files/ec510fdd07c34e82a1d799bc5889cd9d.xlsx",
+          "ext": "xlsx",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-9C5E2C1758": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/202612/t20261208_12642616.html",
+      "attachments": [
+        {
+          "name": "附件1：长沙市芙蓉区马王堆街道社区卫生服务中心公开招聘编外合同制工作人员报名表.docx",
+          "url": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/202612/P020261208516635878637.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-09B62255C8": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356615.html",
+      "attachments": []
+    },
+    "AUTO-B05C6BCF30": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356612.html",
+      "attachments": []
+    },
+    "AUTO-B54AB8C414": {
+      "checkedAt": "2026-12-09",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356611.html",
       "attachments": []
     }
   },
