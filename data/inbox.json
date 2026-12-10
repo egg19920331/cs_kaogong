@@ -1723,6 +1723,44 @@
       "mode": "daily",
       "id": "INBOX-0136",
       "published": true
+    },
+    {
+      "title": "湖南城市学院2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261209_34122554.html",
+      "date": "2026-12-09",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2026-12-10 01:15:32",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0137",
+      "published": true
+    },
+    {
+      "title": "2026湖南财政经济学院第二批专任教师公开招聘资格审查通过人员公示及直接考核安排通知",
+      "url": "https://hn.offcn.com/html/2026/12/356634.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公示",
+      "foundAt": "2026-12-10 01:15:32",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0138",
+      "published": true
+    },
+    {
+      "title": "长沙市开福区2026年面向社会公开招聘事业单位工作人员体检递补人员公示",
+      "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202612/t20261209_12643939.html",
+      "date": "2026-12-09",
+      "source": "开福区 · 招考招录",
+      "kind": "公示",
+      "foundAt": "2026-12-10 01:15:33",
+      "cityLocal": true,
+      "district": "开福区",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0139",
+      "published": true
     }
   ],
   "excludedUrls": [

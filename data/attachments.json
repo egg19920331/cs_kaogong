@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 08:59:14",
+  "updatedAt": "2026-12-10 09:15:49",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -2206,6 +2206,16 @@
       "checkedAt": "2026-12-09",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356611.html",
       "attachments": []
+    },
+    "AUTO-91932E7EF3": {
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261209_34122554.html",
+      "attachments": []
+    },
+    "AUTO-007D946A45": {
+      "checkedAt": "2026-12-10",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356634.html",
+      "attachments": []
     }
   },
   "parsed": {
@@ -2418,5 +2428,7 @@
       "ext": "xlsx"
     }
   },
-  "failures": {}
+  "failures": {
+    "AUTO-6A83B7DAA1": "SSLError: HTTPSConnectionPool(host='www.kaifu.gov.cn', port=443): Max retries exceeded wit"
+  }
 }
