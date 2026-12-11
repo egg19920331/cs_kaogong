@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 09:15:49",
+  "updatedAt": "2026-12-11 09:07:09",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-05",
@@ -2216,6 +2216,90 @@
       "checkedAt": "2026-12-10",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356634.html",
       "attachments": []
+    },
+    "AUTO-68D6556E5E": {
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356674.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南科技职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/e642d0b7bf744fb4883fdcfe7d233098.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 5,
+          "note": "Sheet1 识别到 5 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/14b589e2d06f4117800a36b52a7c69f2.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/547456d89464478bb0e62c295288bb7f.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3AB20DB3B4": {
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356669.html",
+      "attachments": []
+    },
+    "AUTO-DC523A4EE0": {
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356668.html",
+      "attachments": [
+        {
+          "name": "2026年湘潭县医疗卫生事业单位急需紧缺专业人才引进入围体检人员名单.pdf",
+          "url": "https://www.xtx.gov.cn/uploadfiles/202612/2026121009323024809.pdf",
+          "ext": "pdf",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "体检纪律要求.wps",
+          "url": "https://www.xtx.gov.cn/uploadfiles/202612/2026121009335296654.wps",
+          "ext": "wps",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-08CBB62D51": {
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356670.html",
+      "attachments": []
+    },
+    "AUTO-C7853F2518": {
+      "checkedAt": "2026-12-11",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/390606.html",
+      "attachments": [
+        {
+          "name": "官方附件",
+          "url": "https://img.gaoxiaojob.com/uploads/job_appendix/20260403103555_57806.docx?attname=%E9%99%84%E4%BB%B62%EF%BC%9A%E6%B9%96%E5%8D%97%E7%9C%81%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E4%BA%BA%E5%91%98%E6%8A%A5%E5%90%8D%E8%A1%A8.docx&download",
+          "ext": "docx",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "官方附件",
+          "url": "https://img.gaoxiaojob.com/uploads/job_appendix/20260403103606_36978.zip?attname=%E9%99%84%E4%BB%B63%EF%BC%9A%E6%95%99%E8%82%B2%E9%83%A8%E5%AD%A6%E7%A7%91%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95%E6%B1%87%E6%80%BB.zip&download",
+          "ext": "zip",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
     }
   },
   "parsed": {
@@ -2426,9 +2510,17 @@
       "noticeId": "AUTO-380CE74696",
       "attachmentName": "附件1：湖南司法警官职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
       "ext": "xlsx"
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/34114439/files/e642d0b7bf744fb4883fdcfe7d233098.xlsx": {
+      "count": 5,
+      "note": "Sheet1 识别到 5 行",
+      "parsedAt": "2026-12-11",
+      "noticeId": "AUTO-68D6556E5E",
+      "attachmentName": "附件1：湖南科技职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
     }
   },
   "failures": {
-    "AUTO-6A83B7DAA1": "SSLError: HTTPSConnectionPool(host='www.kaifu.gov.cn', port=443): Max retries exceeded wit"
+    "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)"
   }
 }
