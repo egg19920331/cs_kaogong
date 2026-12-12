@@ -1821,6 +1821,44 @@
       "mode": "daily",
       "id": "INBOX-0144",
       "published": true
+    },
+    {
+      "title": "2027湖南省气象部门事业单位公开招聘应届毕业生资格复审公告",
+      "url": "https://hn.offcn.com/html/2026/12/356693.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-12 01:09:15",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0145",
+      "published": true
+    },
+    {
+      "title": "2026湖南邵阳市新邵县交通运输局、林业局所属事业单位公开选调工作人员4人公告",
+      "url": "https://hn.offcn.com/html/2026/12/356686.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-12 01:09:15",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0146",
+      "published": true
+    },
+    {
+      "title": "2026年芙蓉区韭菜园街道社区卫生服务中心招聘公告",
+      "url": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/202612/t20261210_12644847.html",
+      "date": "2026-12-10",
+      "source": "芙蓉区 · 通知公告",
+      "kind": "公告",
+      "foundAt": "2026-12-12 01:09:15",
+      "cityLocal": true,
+      "district": "芙蓉区",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0147",
+      "published": true
     }
   ],
   "excludedUrls": [
