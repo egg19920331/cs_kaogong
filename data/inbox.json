@@ -1885,6 +1885,30 @@
       "mode": "weekly",
       "id": "INBOX-0149",
       "published": true
+    },
+    {
+      "title": "湖南工程学院第二批专任教师公开招聘公告",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126367.html",
+      "date": "2026-12-14",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公告",
+      "foundAt": "2026-12-15 01:12:16",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0150",
+      "published": true
+    },
+    {
+      "title": "湖南省发展和改革委员会所属事业单位2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126363.html",
+      "date": "2026-12-14",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2026-12-15 01:12:16",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0151",
+      "published": true
     }
   ],
   "excludedUrls": [

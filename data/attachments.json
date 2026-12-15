@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 10:48:45",
+  "updatedAt": "2026-12-15 09:13:37",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-12",
@@ -1166,7 +1166,7 @@
       "attachments": []
     },
     "AUTO-E7D0CE4167": {
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-15",
       "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/bmxxgkml/qjyj/tzgg/202606/t20260624_12420428.html",
       "attachments": [
         {
@@ -2039,12 +2039,12 @@
       "attachments": []
     },
     "AUTO-B67C7DB6BD": {
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-15",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261207_34120532.html",
       "attachments": []
     },
     "AUTO-7D27390ADF": {
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-15",
       "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/450967.html",
       "attachments": [
         {
@@ -2106,17 +2106,17 @@
       ]
     },
     "AUTO-46E9BE0657": {
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-15",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356604.html",
       "attachments": []
     },
     "AUTO-36431EA8FA": {
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-15",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356530.html",
       "attachments": []
     },
     "AUTO-32AFAF9339": {
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-15",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356531.html",
       "attachments": []
     },
@@ -2328,6 +2328,41 @@
     "AUTO-F2DBAD3865": {
       "checkedAt": "2026-12-14",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356695.html",
+      "attachments": []
+    },
+    "AUTO-1EC3D8B9F7": {
+      "checkedAt": "2026-12-15",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126367.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 14,
+          "note": "Sheet1 识别到 14 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/20e989a476604dff9d1b1384fa749a40.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/7bfe635753fa41e096ff744bff1130c5.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-E09CF2E894": {
+      "checkedAt": "2026-12-15",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126363.html",
       "attachments": []
     }
   },
@@ -2547,11 +2582,19 @@
       "noticeId": "AUTO-68D6556E5E",
       "attachmentName": "附件1：湖南科技职业学院2026年公开招聘岗位、计划数及要求一览表.xlsx",
       "ext": "xlsx"
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx": {
+      "count": 14,
+      "note": "Sheet1 识别到 14 行",
+      "parsedAt": "2026-12-15",
+      "noticeId": "AUTO-1EC3D8B9F7",
+      "attachmentName": "附件1：湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
     }
   },
   "failures": {
     "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)",
-    "gk-2027": "ReadTimeout: HTTPSConnectionPool(host='www.hnloudi.gov.cn', port=443): Read timed out. (read ",
+    "gk-2027": "HTTP 503 (5786 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -2574,8 +2617,7 @@
     "AUTO-6F934C67A5": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded ",
     "AUTO-3D5A3CC5C4": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceede",
     "AUTO-4FD0514F02": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceede",
-    "AUTO-74550A69D4": "SSLError: HTTPSConnectionPool(host='www.yuelu.gov.cn', port=443): Max retries exceeded wit",
-    "AUTO-E7D0CE4167": "SSLError: HTTPSConnectionPool(host='www.yuelu.gov.cn', port=443): Max retries exceeded wit",
+    "AUTO-74550A69D4": "HTTP 418 (3224 bytes)",
     "AUTO-2348EA8C5C": "HTTP 418 (3224 bytes)",
     "AUTO-A980A8C631": "HTTP 418 (3224 bytes)",
     "AUTO-93D61E2830": "HTTP 418 (3224 bytes)",
@@ -2583,7 +2625,7 @@
     "AUTO-0115B32F95": "HTTP 418 (3224 bytes)",
     "AUTO-9FD8B52EB4": "HTTP 418 (3224 bytes)",
     "AUTO-E50E0AC198": "HTTP 418 (3223 bytes)",
-    "AUTO-3C93816679": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+    "AUTO-3C93816679": "HTTP 418 (3224 bytes)",
     "AUTO-C4D97D8835": "HTTP 418 (3224 bytes)",
     "AUTO-2608D82527": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-2A29CD3848": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
