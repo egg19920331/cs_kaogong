@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 09:13:37",
+  "updatedAt": "2026-12-16 08:58:39",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-12",
@@ -1029,7 +1029,7 @@
       ]
     },
     "AUTO-81A93DF9D9": {
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-16",
       "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260707_12440589.html",
       "attachments": [
         {
@@ -2364,6 +2364,124 @@
       "checkedAt": "2026-12-15",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126363.html",
       "attachments": []
+    },
+    "AUTO-DA1DA7F087": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261215_34126967.html",
+      "attachments": [
+        {
+          "name": "附件1：南华大学第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/1cf002dbef284024b4097bd0ff09ffd6.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 7,
+          "note": "Sheet1 识别到 7 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/b834d448088d442487abbb80e1fe490c.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/70e633a071d64cab89f00756fff61b72.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-93A3E30CCD": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261215_34126965.html",
+      "attachments": [
+        {
+          "name": "附件1：南华大学附属南华医院公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/92072acb312748c690285fadc665c2de.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 46,
+          "note": "Sheet1 识别到 46 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/429344ed2bce4601b996c7c31f996985.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/be76b59538334aad8e932bdd2a527b51.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-D3B1FD0606": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "http://www.yuelu.gov.cn/yl_xxgk/tzgg/202612/t20261215_12649029.html",
+      "attachments": []
+    },
+    "AUTO-96B1E1A519": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356724.html",
+      "attachments": []
+    },
+    "AUTO-C8C40FD757": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356720.html",
+      "attachments": [
+        {
+          "name": "益阳职业技术学院2026年第二批公开招聘事业单位工作人员岗位计划及要求一览表",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026121411070749242.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省2026年考试录用公务员专业指导目录",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026121411071976933.xlsx",
+          "ext": "xlsx",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "益阳职业技术学院平面图",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026121411073657191.pdf",
+          "ext": "pdf",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "湖南省事业单位公开招聘人员报名表",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026121411080291209.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-6C20432508": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356718.html",
+      "attachments": []
+    },
+    "AUTO-7208883B6E": {
+      "checkedAt": "2026-12-16",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356715.html",
+      "attachments": []
     }
   },
   "parsed": {
@@ -2590,11 +2708,27 @@
       "noticeId": "AUTO-1EC3D8B9F7",
       "attachmentName": "附件1：湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
       "ext": "xlsx"
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/1cf002dbef284024b4097bd0ff09ffd6.xlsx": {
+      "count": 7,
+      "note": "Sheet1 识别到 7 行",
+      "parsedAt": "2026-12-16",
+      "noticeId": "AUTO-DA1DA7F087",
+      "attachmentName": "附件1：南华大学第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/92072acb312748c690285fadc665c2de.xlsx": {
+      "count": 46,
+      "note": "Sheet1 识别到 46 行",
+      "parsedAt": "2026-12-16",
+      "noticeId": "AUTO-93A3E30CCD",
+      "attachmentName": "附件1：南华大学附属南华医院公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
     }
   },
   "failures": {
     "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)",
-    "gk-2027": "HTTP 503 (5786 bytes)",
+    "gk-2027": "HTTP 503 (5783 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -2613,7 +2747,6 @@
     "AUTO-ABA2EA13B8": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "AUTO-B185897190": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "AUTO-35A7FE0BA4": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded ",
-    "AUTO-81A93DF9D9": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
     "AUTO-6F934C67A5": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded ",
     "AUTO-3D5A3CC5C4": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceede",
     "AUTO-4FD0514F02": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceede",
@@ -2634,6 +2767,23 @@
     "AUTO-D9B2A64DD2": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-1974562F03": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-B9856A8D22": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
-    "AUTO-F9294C4D7E": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded"
+    "AUTO-F9294C4D7E": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
+    "AUTO-917E0110D0": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-C6AD6BF97D": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-60EEDAE6E4": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-CE8D243FEF": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-DC1A304C8E": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-EB6395CD01": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-57E9FF426D": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-AC9D36FF53": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-9C5E2C1758": "HTTP 418 (3224 bytes)",
+    "AUTO-09B62255C8": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-B54AB8C414": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-B05C6BCF30": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-74334A9DC4": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-3231DF487A": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-B658354BF3": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-EC4B0A0F17": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
+    "AUTO-3C357C0943": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:"
   }
 }
