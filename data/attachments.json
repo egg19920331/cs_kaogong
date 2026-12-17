@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 08:58:39",
+  "updatedAt": "2026-12-17 08:38:56",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-12",
@@ -2121,37 +2121,37 @@
       "attachments": []
     },
     "AUTO-57E9FF426D": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356619.html",
       "attachments": []
     },
     "AUTO-917E0110D0": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356626.html",
       "attachments": []
     },
     "AUTO-60EEDAE6E4": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356623.html",
       "attachments": []
     },
     "AUTO-CE8D243FEF": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356624.html",
       "attachments": []
     },
     "AUTO-C6AD6BF97D": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356627.html",
       "attachments": []
     },
     "AUTO-EB6395CD01": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356620.html",
       "attachments": []
     },
     "AUTO-DC1A304C8E": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356622.html",
       "attachments": [
         {
@@ -2165,7 +2165,7 @@
       ]
     },
     "AUTO-AC9D36FF53": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356617.html",
       "attachments": [
         {
@@ -2193,27 +2193,27 @@
       ]
     },
     "AUTO-09B62255C8": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356615.html",
       "attachments": []
     },
     "AUTO-B05C6BCF30": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356612.html",
       "attachments": []
     },
     "AUTO-B54AB8C414": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356611.html",
       "attachments": []
     },
     "AUTO-91932E7EF3": {
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261209_34122554.html",
       "attachments": []
     },
     "AUTO-007D946A45": {
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-17",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356634.html",
       "attachments": []
     },
@@ -2482,6 +2482,141 @@
       "checkedAt": "2026-12-16",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356715.html",
       "attachments": []
+    },
+    "AUTO-74334A9DC4": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356749.html",
+      "attachments": [
+        {
+          "name": "附件1：南华大学第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/1cf002dbef284024b4097bd0ff09ffd6.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 7,
+          "note": "Sheet1 识别到 7 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/b834d448088d442487abbb80e1fe490c.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/70e633a071d64cab89f00756fff61b72.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-B658354BF3": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356748.html",
+      "attachments": [
+        {
+          "name": "附件1：南华大学附属南华医院公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/92072acb312748c690285fadc665c2de.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 46,
+          "note": "Sheet1 识别到 46 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/429344ed2bce4601b996c7c31f996985.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/be76b59538334aad8e932bdd2a527b51.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-EC4B0A0F17": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356737.html",
+      "attachments": [
+        {
+          "name": "附件1：湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": "下载失败：ConnectionError: HTTPConnectionPool(host='rst.hunan.gov.cn', port=80): Read timed out.（下次重试）"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/20e989a476604dff9d1b1384fa749a40.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/7bfe635753fa41e096ff744bff1130c5.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-3231DF487A": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356747.html",
+      "attachments": []
+    },
+    "AUTO-3C357C0943": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356725.html",
+      "attachments": []
+    },
+    "AUTO-DD2A5B17EA": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356765.html",
+      "attachments": []
+    },
+    "AUTO-2DFD884A17": {
+      "checkedAt": "2026-12-17",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/453668.html",
+      "attachments": [
+        {
+          "name": "湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表 .xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 14,
+          "note": "Sheet1 识别到 14 行"
+        },
+        {
+          "name": "湖南省事业单位公开招聘人员报名表 .docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/20e989a476604dff9d1b1384fa749a40.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "教育部学科专业目录汇总 .zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/7bfe635753fa41e096ff744bff1130c5.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
     }
   },
   "parsed": {
@@ -2724,6 +2859,30 @@
       "noticeId": "AUTO-93A3E30CCD",
       "attachmentName": "附件1：南华大学附属南华医院公开招聘岗位、计划数及要求一览表.xlsx",
       "ext": "xlsx"
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx": {
+      "count": null,
+      "note": "下载失败：ConnectionError: HTTPConnectionPool(host='rst.hunan.gov.cn', port=80): Read timed out.（下次重试）",
+      "parsedAt": "2026-12-17",
+      "attempts": 1,
+      "noticeId": "AUTO-EC4B0A0F17",
+      "attachmentName": "附件1：湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx"
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/1cf002dbef284024b4097bd0ff09ffd6.xlsx": {
+      "count": 7,
+      "note": "Sheet1 识别到 7 行",
+      "parsedAt": "2026-12-17",
+      "noticeId": "AUTO-74334A9DC4",
+      "attachmentName": "附件1：南华大学第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
+    },
+    "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/92072acb312748c690285fadc665c2de.xlsx": {
+      "count": 46,
+      "note": "Sheet1 识别到 46 行",
+      "parsedAt": "2026-12-17",
+      "noticeId": "AUTO-B658354BF3",
+      "attachmentName": "附件1：南华大学附属南华医院公开招聘岗位、计划数及要求一览表.xlsx",
+      "ext": "xlsx"
     }
   },
   "failures": {
@@ -2768,22 +2927,8 @@
     "AUTO-1974562F03": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-B9856A8D22": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
     "AUTO-F9294C4D7E": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
-    "AUTO-917E0110D0": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-C6AD6BF97D": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-60EEDAE6E4": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-CE8D243FEF": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-DC1A304C8E": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-EB6395CD01": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-57E9FF426D": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-AC9D36FF53": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
     "AUTO-9C5E2C1758": "HTTP 418 (3224 bytes)",
-    "AUTO-09B62255C8": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-B54AB8C414": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-B05C6BCF30": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-74334A9DC4": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-3231DF487A": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-B658354BF3": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-EC4B0A0F17": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-3C357C0943": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:"
+    "AUTO-9862EE5320": "SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded wit",
+    "AUTO-3B45A8D077": "SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded wit"
   }
 }

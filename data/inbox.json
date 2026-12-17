@@ -2055,6 +2055,54 @@
       "mode": "daily",
       "id": "INBOX-0163",
       "published": true
+    },
+    {
+      "title": "湘南学院附属医院公开招聘公告",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261216_34128235.html",
+      "date": "2026-12-16",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公告",
+      "foundAt": "2026-12-17 00:36:43",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0164",
+      "published": true
+    },
+    {
+      "title": "南华大学附属第一医院公开招聘公告",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261216_34128234.html",
+      "date": "2026-12-16",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公告",
+      "foundAt": "2026-12-17 00:36:43",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0165",
+      "published": true
+    },
+    {
+      "title": "2026湖南省省直事业单位第四次公开招聘湖南省地质院直属事业单位进入实际操作能力测试人员名单公告",
+      "url": "https://hn.offcn.com/html/2026/12/356765.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公示",
+      "foundAt": "2026-12-17 00:36:43",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0166",
+      "published": true
+    },
+    {
+      "title": "湖南工程学院2026年12月公开招聘29名专任教师公告（第二批）",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/453668.html",
+      "date": "",
+      "source": "高校人才网",
+      "kind": "公告",
+      "foundAt": "2026-12-17 00:36:43",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0167",
+      "published": true
     }
   ],
   "excludedUrls": [

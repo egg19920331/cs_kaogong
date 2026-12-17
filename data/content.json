@@ -4,10 +4,10 @@
     "siteNameEn": "CSGK RADAR",
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
-    "snapshotDate": "2026-12-16",
-    "snapshotTime": "08:56",
-    "dataWindow": "2025-12-16 ~ 2027-12-16（未来 1 年）",
-    "hotWindow": "近 1 年（2025-12-16 起）",
+    "snapshotDate": "2026-12-17",
+    "snapshotTime": "08:36",
+    "dataWindow": "2025-12-17 ~ 2027-12-17（未来 1 年）",
+    "hotWindow": "近 1 年（2025-12-17 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
     "dailyCron": "每日 08:00（Asia/Shanghai）扫描 36 个信源（含长沙本市 24 个官方栏目），仅自动发布近 12 个月湖南地区面向社会的公务员 / 事业单位招录公告；同时增量更新岗位库与热议考点",
     "weeklyCron": "每周一 09:00（Asia/Shanghai）全量重算热议考点窗口 / 热度 / 归档，重跑职位表统计并重建答疑 Skill",
@@ -15,18 +15,18 @@
     "antiFraudIntro": "本区只收录已人工核对来源的官方声明、监管提示、执法通报与权威媒体调查。发布主体、日期、原文链接均逐条标注；扫描器命中的新线索先进人工核对池，不自动发布。",
     "scopeNote": "信息流仅收录近 12 个月湖南地区（省直 + 长沙本市及省内市州）面向社会招录的公务员、参公与事业单位公告 / 公示；外省信息、职业资格与专业技术考试、编外及非编用人、企业招聘、面向体制内部的遴选 / 在职选调 / 职称评审 / 内部交流、培训备考资料与政策新闻均不收录。考点 / 考务类信息单独收录到「热议考点」板块。",
     "positionsCron": "每日 08:00（Asia/Shanghai）把信源公告与官方岗位表附件增量并入岗位库（按原文 / 附件 URL 幂等）",
-    "hotTopicsUpdatedAt": "2026-12-16",
+    "hotTopicsUpdatedAt": "2026-12-17",
     "hotTopicsNextUpdate": "2026-12-21 09:00",
     "hotTopicsCron": "每日 08:00 增量并入官方考点线索；每周一 09:00 全量重算窗口、热度与归档",
     "hotTopicsAutoTotal": 1,
     "hotTopicsArchivedLastWeek": 0,
-    "positionsUpdatedAt": "2026-12-16",
-    "positionsAutoTotal": 1088,
-    "positionsNewLastRun": 5,
-    "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 198 份官方附件，解析 30 份岗位表、生成 1065 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
+    "positionsUpdatedAt": "2026-12-17",
+    "positionsAutoTotal": 1155,
+    "positionsNewLastRun": 2,
+    "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 210 份官方附件，解析 32 份岗位表、生成 1132 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
     "attachmentsCron": "每日 08:00（Asia/Shanghai）检查公告详情页附件，解析 xlsx / docx 岗位表并按附件 URL 幂等并入岗位库",
-    "attachmentsUpdatedAt": "2026-12-16",
-    "attachmentsNote": "已登记 198 份官方附件，解析 30 份岗位表、生成 1065 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
+    "attachmentsUpdatedAt": "2026-12-17",
+    "attachmentsNote": "已登记 210 份官方附件，解析 32 份岗位表、生成 1132 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
     "skillVersion": "1.0.2",
     "skillUpdatedAt": "2026-12-14",
     "skillSnapshotDate": "2026-12-14",
@@ -3044,7 +3044,7 @@
       "district": "天心区",
       "category": "招录公示",
       "publishDate": "2026-09-17",
-      "status": "closed",
+      "status": "archived",
       "applyStart": "",
       "applyEnd": "",
       "examDate": "",
@@ -6242,7 +6242,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-C6AD6BF97D",
@@ -6276,7 +6276,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-CE8D243FEF",
@@ -6310,7 +6310,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-60EEDAE6E4",
@@ -6344,7 +6344,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-DC1A304C8E",
@@ -6387,7 +6387,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-EB6395CD01",
@@ -6421,7 +6421,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-57E9FF426D",
@@ -6455,7 +6455,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-AC9D36FF53",
@@ -6498,7 +6498,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-09B62255C8",
@@ -6532,7 +6532,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-B05C6BCF30",
@@ -6566,7 +6566,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-B54AB8C414",
@@ -6600,7 +6600,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-09"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-9C5E2C1758",
@@ -6679,7 +6679,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-10 01:15:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-10"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-007D946A45",
@@ -6713,7 +6713,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-10 01:15:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-10"
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-6A83B7DAA1",
@@ -7403,7 +7403,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：南华大学第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/1cf002dbef284024b4097bd0ff09ffd6.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 7,
+          "note": "Sheet1 识别到 7 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/b834d448088d442487abbb80e1fe490c.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126967/files/70e633a071d64cab89f00756fff61b72.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-B658354BF3",
@@ -7436,7 +7462,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：南华大学附属南华医院公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/92072acb312748c690285fadc665c2de.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 46,
+          "note": "Sheet1 识别到 46 行"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/429344ed2bce4601b996c7c31f996985.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126965/files/be76b59538334aad8e932bdd2a527b51.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-3231DF487A",
@@ -7469,7 +7521,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-EC4B0A0F17",
@@ -7502,7 +7555,33 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
-      "attachments": []
+      "attachments": [
+        {
+          "name": "附件1：湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表.xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": "下载失败：ConnectionError: HTTPConnectionPool(host='rst.hunan.gov.cn', port=80): Read timed out.（下次重试）"
+        },
+        {
+          "name": "附件2：湖南省事业单位公开招聘人员报名表.docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/20e989a476604dff9d1b1384fa749a40.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：教育部学科专业目录汇总.zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/7bfe635753fa41e096ff744bff1130c5.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-3C357C0943",
@@ -7535,7 +7614,8 @@
       "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-17"
     },
     {
       "id": "AUTO-96B1E1A519",
@@ -7741,6 +7821,165 @@
       "capturedAt": "2026-12-16 00:56:20",
       "attachments": [],
       "attachmentsCheckedAt": "2026-12-16"
+    },
+    {
+      "id": "AUTO-9862EE5320",
+      "title": "湘南学院附属医院公开招聘公告",
+      "org": "湖南省人社厅 · 事业单位招聘",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公告",
+      "publishDate": "2026-12-16",
+      "status": "open",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南省人社厅 · 事业单位招聘」收录，类型为招考公告。公告发布日期 2026-12-16。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261216_34128235.html",
+      "extraSources": [],
+      "sourceType": "官方",
+      "tags": [
+        "公告",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-17 00:36:43",
+      "attachments": []
+    },
+    {
+      "id": "AUTO-3B45A8D077",
+      "title": "南华大学附属第一医院公开招聘公告",
+      "org": "湖南省人社厅 · 事业单位招聘",
+      "region": "湖南全省（含长沙）",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公告",
+      "publishDate": "2026-12-16",
+      "status": "open",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南省人社厅 · 事业单位招聘」收录，类型为招考公告。公告发布日期 2026-12-16。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261216_34128234.html",
+      "extraSources": [],
+      "sourceType": "官方",
+      "tags": [
+        "公告",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-17 00:36:43",
+      "attachments": []
+    },
+    {
+      "id": "AUTO-DD2A5B17EA",
+      "title": "2026湖南省省直事业单位第四次公开招聘湖南省地质院直属事业单位进入实际操作能力测试人员名单公告",
+      "org": "湖南中公教育网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2026-12-17",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招录公示。页面未标注发布日期，按信源捕获日 2026-12-17 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356765.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-17 00:36:43",
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-17"
+    },
+    {
+      "id": "AUTO-2DFD884A17",
+      "title": "湖南工程学院2026年12月公开招聘29名专任教师公告（第二批）",
+      "org": "高校人才网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公告",
+      "publishDate": "2026-12-17",
+      "status": "open",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「高校人才网」收录，类型为招考公告。页面未标注发布日期，按信源捕获日 2026-12-17 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "高校人才网",
+      "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/453668.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公告",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-17 00:36:43",
+      "attachments": [
+        {
+          "name": "湖南工程学院第二批专任教师公开招聘岗位、计划数及要求一览表 .xlsx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/316276f9384746d7b494d6b77fda03fd.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 14,
+          "note": "Sheet1 识别到 14 行"
+        },
+        {
+          "name": "湖南省事业单位公开招聘人员报名表 .docx",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/20e989a476604dff9d1b1384fa749a40.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "教育部学科专业目录汇总 .zip",
+          "url": "https://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34126367/files/7bfe635753fa41e096ff744bff1130c5.zip",
+          "ext": "zip",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2026-12-17"
     }
   ],
   "hotTopics": [
