@@ -2103,6 +2103,32 @@
       "mode": "daily",
       "id": "INBOX-0167",
       "published": true
+    },
+    {
+      "title": "2026湖南岳阳市市直高校和公立医院、平江县、华容县、君山区集中公开招聘工作人员笔试成绩发布公告",
+      "url": "https://hn.offcn.com/html/2026/12/356766.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-18 00:35:45",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0168",
+      "published": true
+    },
+    {
+      "title": "长沙市开福区2026年面向社会公开招聘事业单位工作人员体检、考察递补人员公示",
+      "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202612/t20261217_12650817.html",
+      "date": "2026-12-17",
+      "source": "开福区 · 招考招录",
+      "kind": "公示",
+      "foundAt": "2026-12-18 00:35:46",
+      "cityLocal": true,
+      "district": "开福区",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0169",
+      "published": true
     }
   ],
   "excludedUrls": [
