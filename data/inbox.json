@@ -2129,6 +2129,44 @@
       "mode": "daily",
       "id": "INBOX-0169",
       "published": true
+    },
+    {
+      "title": "湘潭大学2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261218_34130616.html",
+      "date": "2026-12-18",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2026-12-19 00:37:27",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0170",
+      "published": true
+    },
+    {
+      "title": "湖南工程学院2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261218_34130611.html",
+      "date": "2026-12-18",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2026-12-19 00:37:27",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0171",
+      "published": true
+    },
+    {
+      "title": "浏阳市住房和城乡建设局 关于“为6万栋老旧房屋安全体检”市级重点民生...",
+      "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/qtfdxx/tzgg/202612/t20261218_12652677.html",
+      "date": "2026-12-18",
+      "source": "浏阳市 · 通知公告",
+      "kind": "公告",
+      "foundAt": "2026-12-19 00:37:27",
+      "cityLocal": true,
+      "district": "浏阳市",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0172",
+      "published": true
     }
   ],
   "excludedUrls": [
