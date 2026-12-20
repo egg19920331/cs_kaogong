@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 08:42:05",
+  "updatedAt": "2026-12-20 08:27:44",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-19",
@@ -621,7 +621,7 @@
       "attachments": []
     },
     "AUTO-1DEC9655C9": {
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-20",
       "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936132.html",
       "attachments": [
         {
@@ -672,7 +672,7 @@
       "attachments": []
     },
     "AUTO-35DA9481EB": {
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-20",
       "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936134.html",
       "attachments": [
         {
@@ -868,7 +868,7 @@
       ]
     },
     "AUTO-7E7E1D12B8": {
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-20",
       "sourceUrl": "https://www.hxw.gov.cn/content/2026/01/13/14851200.html",
       "attachments": [
         {
@@ -2983,7 +2983,7 @@
   },
   "failures": {
     "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)",
-    "gk-2027": "HTTP 503 (5774 bytes)",
+    "gk-2027": "HTTP 503 (5786 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -3029,8 +3029,8 @@
     "AUTO-F789A9C514": "HTTP 418 (3224 bytes)",
     "AUTO-3FCF03F135": "HTTP 418 (3223 bytes)",
     "AUTO-A59830FAD7": "HTTP 418 (3224 bytes)",
-    "AUTO-35DA9481EB": "ConnectionError: HTTPConnectionPool(host='www.hxw.gov.cn', port=80): Max retries exceeded with ur",
-    "AUTO-1DEC9655C9": "ConnectionError: HTTPConnectionPool(host='www.hxw.gov.cn', port=80): Max retries exceeded with ur",
-    "AUTO-7E7E1D12B8": "ConnectionError: HTTPConnectionPool(host='www.hxw.gov.cn', port=80): Max retries exceeded with ur"
+    "AUTO-4DD6F50833": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
+    "AUTO-A1177C99C9": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
+    "AUTO-16FB56AF1E": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w"
   }
 }
