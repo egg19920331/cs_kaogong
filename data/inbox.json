@@ -2167,6 +2167,30 @@
       "mode": "daily",
       "id": "INBOX-0172",
       "published": true
+    },
+    {
+      "title": "湖南第一师范学院2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261221_34132107.html",
+      "date": "2026-12-21",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2026-12-22 00:38:59",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0173",
+      "published": true
+    },
+    {
+      "title": "长沙市望城区事业单位2027笔试查分入口",
+      "url": "https://hn.offcn.com/html/2026/11/356529.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-22 00:38:59",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0174",
+      "published": true
     }
   ],
   "excludedUrls": [

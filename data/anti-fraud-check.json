@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-21 10:07",
+  "checkedAt": "2026-12-22 08:39",
   "total": 7,
-  "ok": 6,
+  "ok": 5,
   "items": [
     {
       "id": "AF-01",
@@ -43,8 +43,8 @@
       "id": "AF-06",
       "title": "冒充「公务员 / 警察」人设卖课被罚 30 万元，列入市场监管总局直播电商典型案例",
       "url": "https://tidenews.com.cn/tmh_news.html?id=6a3e577fa8f76100010a592a",
-      "ok": true,
-      "status": 200
+      "ok": false,
+      "status": 405
     },
     {
       "id": "AF-07",
