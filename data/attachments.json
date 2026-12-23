@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 08:41:14",
+  "updatedAt": "2026-12-23 08:35:36",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-19",
@@ -1029,7 +1029,7 @@
       ]
     },
     "AUTO-81A93DF9D9": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/202607/t20260707_12440589.html",
       "attachments": [
         {
@@ -2366,7 +2366,7 @@
       "attachments": []
     },
     "AUTO-DA1DA7F087": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261215_34126967.html",
       "attachments": [
         {
@@ -2396,7 +2396,7 @@
       ]
     },
     "AUTO-93A3E30CCD": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261215_34126965.html",
       "attachments": [
         {
@@ -2431,12 +2431,12 @@
       "attachments": []
     },
     "AUTO-96B1E1A519": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356724.html",
       "attachments": []
     },
     "AUTO-C8C40FD757": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356720.html",
       "attachments": [
         {
@@ -2474,12 +2474,12 @@
       ]
     },
     "AUTO-6C20432508": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356718.html",
       "attachments": []
     },
     "AUTO-7208883B6E": {
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-23",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356715.html",
       "attachments": []
     },
@@ -2993,7 +2993,7 @@
   },
   "failures": {
     "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)",
-    "gk-2027": "ConnectionError: HTTPConnectionPool(host='www.hnloudi.gov.cn', port=80): Max retries exceeded wit",
+    "gk-2027": "HTTP 503 (5781 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -3046,6 +3046,7 @@
     "AUTO-84FB7E110D": "HTTP 418 (3224 bytes)",
     "AUTO-9C4E88A9B0": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
     "AUTO-3098F899B5": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
-    "AUTO-E7D0CE4167": "HTTP 418 (3224 bytes)"
+    "AUTO-E7D0CE4167": "HTTP 418 (3224 bytes)",
+    "AUTO-D3B1FD0606": "HTTP 418 (3224 bytes)"
   }
 }
