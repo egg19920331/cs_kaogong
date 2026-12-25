@@ -2396,6 +2396,18 @@
       "verified": false,
       "mode": "daily",
       "id": "INBOX-0191"
+    },
+    {
+      "title": "2026湖南常德市汉寿县部分单位公开选调（选聘）工作人员23人公告（第四批）",
+      "url": "https://hn.offcn.com/html/2026/12/356909.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-25 00:38:38",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0192",
+      "published": true
     }
   ],
   "excludedUrls": [
