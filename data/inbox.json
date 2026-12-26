@@ -2408,6 +2408,30 @@
       "mode": "daily",
       "id": "INBOX-0192",
       "published": true
+    },
+    {
+      "title": "2027中国地质调查局局属单位第一批公开招聘工作人员公告（湖南10人）",
+      "url": "https://hn.offcn.com/html/2026/12/356920.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-26 00:35:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0193",
+      "published": true
+    },
+    {
+      "title": "长沙理工大学2026年心理健康教育教师公开招聘公告",
+      "url": "https://www.gaoxiaojob.com/announcement/detail/431445.html",
+      "date": "",
+      "source": "高校人才网",
+      "kind": "公告",
+      "foundAt": "2026-12-26 00:35:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0194",
+      "published": true
     }
   ],
   "excludedUrls": [
