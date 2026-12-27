@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 08:38:51",
+  "updatedAt": "2026-12-27 08:35:00",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-26",
@@ -621,7 +621,7 @@
       "attachments": []
     },
     "AUTO-1DEC9655C9": {
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936132.html",
       "attachments": [
         {
@@ -672,7 +672,7 @@
       "attachments": []
     },
     "AUTO-35DA9481EB": {
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://www.hxw.gov.cn/content/2026/09/19/14936134.html",
       "attachments": [
         {
@@ -868,7 +868,7 @@
       ]
     },
     "AUTO-7E7E1D12B8": {
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://www.hxw.gov.cn/content/2026/01/13/14851200.html",
       "attachments": [
         {
@@ -2218,7 +2218,7 @@
       "attachments": []
     },
     "AUTO-68D6556E5E": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356674.html",
       "attachments": [
         {
@@ -2248,12 +2248,12 @@
       ]
     },
     "AUTO-3AB20DB3B4": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356669.html",
       "attachments": []
     },
     "AUTO-DC523A4EE0": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356668.html",
       "attachments": [
         {
@@ -2275,7 +2275,7 @@
       ]
     },
     "AUTO-08CBB62D51": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356670.html",
       "attachments": []
     },
@@ -2302,12 +2302,12 @@
       ]
     },
     "AUTO-929D71A6CD": {
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356693.html",
       "attachments": []
     },
     "AUTO-B1DC4732D8": {
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356686.html",
       "attachments": []
     },
@@ -2679,7 +2679,7 @@
       ]
     },
     "AUTO-7EE7155574": {
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356766.html",
       "attachments": []
     },
@@ -2694,7 +2694,7 @@
       "attachments": []
     },
     "AUTO-31CAECEE84": {
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261218_34130616.html",
       "attachments": []
     },
@@ -2908,6 +2908,30 @@
           "note": ""
         }
       ]
+    },
+    "AUTO-F9294C4D7E": {
+      "checkedAt": "2026-12-27",
+      "sourceUrl": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/202612/t20261211_12645893.html",
+      "attachments": [
+        {
+          "name": "长沙市望城区2025年度事业单位法人公示信息抽查情况公示.doc",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/202612/P020261211415713154691.doc",
+          "ext": "doc",
+          "kind": "名单公示",
+          "parsed": 0,
+          "note": ""
+        }
+      ]
+    },
+    "AUTO-B00C9F0A8B": {
+      "checkedAt": "2026-12-27",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356909.html",
+      "attachments": []
+    },
+    "AUTO-D8A9533B8E": {
+      "checkedAt": "2026-12-27",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356920.html",
+      "attachments": []
     }
   },
   "parsed": {
@@ -3202,7 +3226,7 @@
   },
   "failures": {
     "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)",
-    "gk-2027": "HTTP 503 (5786 bytes)",
+    "gk-2027": "HTTP 503 (5781 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -3239,7 +3263,6 @@
     "AUTO-1A34CD1FCB": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-D9B2A64DD2": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-1974562F03": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
-    "AUTO-F9294C4D7E": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-9C5E2C1758": "HTTP 418 (3224 bytes)",
     "AUTO-9DC0E24545": "HTTP 418 (3224 bytes)",
     "AUTO-BBF26C0F7E": "HTTP 418 (3224 bytes)",
@@ -3256,17 +3279,7 @@
     "AUTO-3098F899B5": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
     "AUTO-E7D0CE4167": "HTTP 418 (3224 bytes)",
     "AUTO-D3B1FD0606": "HTTP 418 (3224 bytes)",
-    "AUTO-68D6556E5E": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-08CBB62D51": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-3AB20DB3B4": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-DC523A4EE0": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-7EE7155574": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-B00C9F0A8B": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
     "AUTO-F8FDA59FC6": "HTTP 418 (3224 bytes)",
-    "AUTO-31CAECEE84": "ReadTimeout: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Read timed out. (read ti",
-    "AUTO-80DC8B9D19": "HTTP 418 (3224 bytes)",
-    "AUTO-929D71A6CD": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-B1DC4732D8": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:",
-    "AUTO-D8A9533B8E": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url:"
+    "AUTO-80DC8B9D19": "HTTP 418 (3224 bytes)"
   }
 }
