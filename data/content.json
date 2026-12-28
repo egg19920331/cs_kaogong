@@ -5,7 +5,7 @@
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
     "snapshotDate": "2026-12-28",
-    "snapshotTime": "08:36",
+    "snapshotTime": "09:57",
     "dataWindow": "2025-12-28 ~ 2027-12-28（未来 1 年）",
     "hotWindow": "近 1 年（2025-12-28 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
@@ -27,11 +27,11 @@
     "attachmentsCron": "每日 08:00（Asia/Shanghai）检查公告详情页附件，解析 xlsx / docx 岗位表并按附件 URL 幂等并入岗位库",
     "attachmentsUpdatedAt": "2026-12-28",
     "attachmentsNote": "已登记 231 份官方附件，解析 36 份岗位表、生成 1159 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
-    "skillVersion": "1.0.3",
-    "skillUpdatedAt": "2026-12-21",
-    "skillSnapshotDate": "2026-12-21",
-    "lastWeeklyRun": "2026-12-21 10:08（Asia/Shanghai）",
-    "skillLastWeek": "2026-W52"
+    "skillVersion": "1.0.4",
+    "skillUpdatedAt": "2026-12-28",
+    "skillSnapshotDate": "2026-12-28",
+    "lastWeeklyRun": "2026-12-28 09:58（Asia/Shanghai）",
+    "skillLastWeek": "2026-W53"
   },
   "statusMap": {
     "open": {
@@ -1073,7 +1073,7 @@
       "autoPublished": true,
       "capturedAt": "2026-11-28 01:01:28",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-C1C14DCCF6",
@@ -1169,7 +1169,7 @@
       "autoPublished": true,
       "capturedAt": "2026-11-28 01:01:28",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-377A0ABEC2",
@@ -1395,7 +1395,7 @@
           "note": "Sheet1 识别到 5 行"
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-FC19296BCA",
@@ -1547,7 +1547,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-C7ADDD8126",
@@ -2541,7 +2541,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-CD3864551C",
@@ -3790,7 +3790,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-04 19:26:15",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-0115B32F95",
@@ -3835,7 +3835,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-A980A8C631",
@@ -3880,7 +3880,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-6DC10BE8F4",
@@ -3925,7 +3925,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-84FB7E110D",
@@ -3970,7 +3970,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-14"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-9FD8B52EB4",
@@ -4015,7 +4015,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-3C93816679",
@@ -4713,7 +4713,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-3C58E867BE",
@@ -4747,7 +4747,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-F9E039D14B",
@@ -4781,7 +4781,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-595CD600E1",
@@ -4815,7 +4815,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-D69C53EF13",
@@ -4849,7 +4849,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-2D020CA8D9",
@@ -4883,7 +4883,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-00BA582A9B",
@@ -4974,7 +4974,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-AB0C9BC585",
@@ -5033,7 +5033,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-18298BA0CD",
@@ -5092,7 +5092,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-A6EDFA269C",
@@ -5126,7 +5126,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-4A36E1BE33",
@@ -5160,7 +5160,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-23DA3B093F",
@@ -5219,7 +5219,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-01CC3381F2",
@@ -5253,7 +5253,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-380CE74696",
@@ -5312,7 +5312,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-7EF29014F6",
@@ -5346,7 +5346,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-CD10AF2083",
@@ -5380,7 +5380,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-07 00:46:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-82D411D03A",
@@ -8110,7 +8110,8 @@
       "tip": "已确认属于长沙本市 · 开福区；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-18 00:35:46",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-28"
     },
     {
       "id": "AUTO-31CAECEE84",
@@ -9045,6 +9046,74 @@
         }
       ],
       "attachmentsCheckedAt": "2026-12-26"
+    },
+    {
+      "id": "AUTO-75DE799F18",
+      "title": "2026年岳阳市市直高校和公立医院、华容县集中公开招聘工作人员综合成绩及入围体检人员名单",
+      "org": "湖南中公教育网",
+      "region": "省外 / 未标注",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2026-12-28",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招录公示。页面未标注发布日期，按信源捕获日 2026-12-28 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356939.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-28 01:56:53",
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-28"
+    },
+    {
+      "id": "AUTO-ECF9CE3377",
+      "title": "2026湖南湘西自治州事业单位第二次公开招聘工作人员资格审查公告",
+      "org": "湖南中公教育网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公告",
+      "publishDate": "2026-12-28",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招考公告。页面未标注发布日期，按信源捕获日 2026-12-28 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356938.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公告",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-28 01:56:53",
+      "attachments": [],
+      "attachmentsCheckedAt": "2026-12-28"
     }
   ],
   "hotTopics": [
@@ -10708,8 +10777,8 @@
   ],
   "skill": {
     "name": "changsha-gongkao-qa",
-    "version": "1.0.3",
-    "updatedAt": "2026-12-21",
+    "version": "1.0.4",
+    "updatedAt": "2026-12-28",
     "title": "长沙 & 湖南公考答疑 Skill",
     "summary": "把本站的信源、岗位要求、知识结构与近 3 年真题考点打包成一个可安装的 Agent Skill。安装到自己的 agent 后，可直接问「我计算机本科能报哪些长沙岗位」「行政执法卷怎么准备」「2026 行测考了什么」等问题。",
     "install": "下载 zip → 解压到 agent 的 skills 目录（如 ~/.codebuddy/skills/ 或项目 .codebuddy/skills/）→ 重启 / 刷新 agent → 用触发词提问",
@@ -10796,6 +10865,11 @@
         "date": "2026-12-21",
         "version": "1.0.3",
         "note": "每周一 09:00 自动周更：重算热议考点窗口与热度、重跑岗位表统计，信源快照刷新至 2026-12-21（62 个信源 / 18 条热议考点 / 179 条公告）；SKILL.md、全部参考文档与 zip 包同步重新打包。"
+      },
+      {
+        "date": "2026-12-28",
+        "version": "1.0.4",
+        "note": "每周一 09:00 自动周更：重算热议考点窗口与热度、重跑岗位表统计，信源快照刷新至 2026-12-28（62 个信源 / 18 条热议考点 / 202 条公告）；SKILL.md、全部参考文档与 zip 包同步重新打包。"
       }
     ],
     "updateRule": "每周一 09:00 扫描真题 / 大纲 / 考情信源，增量更新 references/ 并提升版本号；重大公告（省考公告、大纲修订）发布后 24 小时内追加。"

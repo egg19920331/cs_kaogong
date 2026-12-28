@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-28 00:38:11",
+  "generatedAt": "2026-12-28 01:58:26",
   "snapshotDate": "2026-12-28",
-  "total": 456,
+  "total": 460,
   "byType": {
     "position": 22,
-    "notice": 200,
+    "notice": 202,
     "alert": 5,
     "insight": 5,
     "knowledge": 6,
-    "scan": 192,
     "skill": 1,
+    "scan": 194,
     "safety": 7,
     "topic": 18
   },
   "byDate": {
-    "2026-12-28": 36,
+    "2026-12-28": 41,
     "2026-12-26": 4,
     "2026-12-25": 2,
     "2026-12-24": 30,
     "2026-12-23": 2,
     "2026-12-22": 3,
-    "2026-12-21": 2,
+    "2026-12-21": 1,
     "2026-12-19": 3,
     "2026-12-18": 6,
     "2026-12-17": 7,
@@ -101,15 +101,15 @@
     "2026-01-13": 1
   },
   "lastScan": {
-    "time": "2026-12-28 08:36:09 +0800",
-    "mode": "daily",
-    "targets": 36,
+    "time": "2026-12-28 09:57:06 +0800",
+    "mode": "weekly",
+    "targets": 31,
     "ok": 13,
-    "failed": 23,
-    "newCandidates": 0,
+    "failed": 18,
+    "newCandidates": 2,
     "antiFraudCandidates": 0,
     "cityTargets": 24,
-    "cityOk": 6,
+    "cityOk": 7,
     "cityNew": 0,
     "results": [
       {
@@ -152,9 +152,12 @@
       {
         "name": "湖南中公教育网",
         "url": "https://hn.offcn.com/",
-        "ok": false,
+        "ok": true,
         "city": false,
-        "reason": "ConnectTimeout: HTTPConnectionPool(host='hn.offcn.com', port=80): Max retries exceeded with url: / (Caused"
+        "district": "",
+        "candidates": 40,
+        "new": 2,
+        "alerts": 0
       },
       {
         "name": "易考吧",
@@ -175,44 +178,6 @@
         "candidates": 3,
         "new": 0,
         "alerts": 0
-      },
-      {
-        "name": "中国政府网 · 政策 / 声明",
-        "url": "https://www.gov.cn/zhengce/",
-        "ok": true,
-        "city": false,
-        "district": "",
-        "candidates": 0,
-        "new": 0,
-        "alerts": 0
-      },
-      {
-        "name": "教育部 · 新闻发布 / 提示",
-        "url": "http://www.moe.gov.cn/jyb_xwfb/",
-        "ok": true,
-        "city": false,
-        "district": "",
-        "candidates": 1,
-        "new": 0,
-        "alerts": 0
-      },
-      {
-        "name": "知乎 · 湖南省考讨论",
-        "url": "https://www.zhihu.com/search?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-        "ok": false,
-        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-      },
-      {
-        "name": "小红书 · 湖南省考",
-        "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-        "ok": false,
-        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
-      },
-      {
-        "name": "微博 · 湖南省考话题",
-        "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E7%9C%81%E8%80%83",
-        "ok": false,
-        "reason": "社媒站点需登录 / 反爬，标记为「人工核验」，不自动抓取"
       },
       {
         "name": "长沙市人社局 · 事业单位公开招聘（选调）",
@@ -338,9 +303,12 @@
       {
         "name": "开福区 · 人事信息",
         "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/",
-        "ok": false,
+        "ok": true,
         "city": true,
-        "reason": "HTTP 418 (3224 bytes)"
+        "district": "开福区",
+        "candidates": 4,
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "雨花区 · 通知公告",
@@ -369,19 +337,19 @@
       {
         "name": "望城区 · 通知公告",
         "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/",
-        "ok": false,
+        "ok": true,
         "city": true,
-        "reason": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded with url:"
+        "district": "望城区",
+        "candidates": 1,
+        "new": 0,
+        "alerts": 0
       },
       {
         "name": "浏阳市 · 通知公告",
         "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/qtfdxx/tzgg/",
-        "ok": true,
+        "ok": false,
         "city": true,
-        "district": "浏阳市",
-        "candidates": 0,
-        "new": 0,
-        "alerts": 0
+        "reason": "HTTP 418 (3224 bytes)"
       },
       {
         "name": "浏阳市 · 人事信息",
@@ -407,6 +375,280 @@
     }
   },
   "updateLog": [
+    {
+      "time": "2026-12-28 09:57:06 +0800",
+      "mode": "weekly",
+      "targets": 31,
+      "ok": 13,
+      "failed": 18,
+      "newCandidates": 2,
+      "antiFraudCandidates": 0,
+      "cityTargets": 24,
+      "cityOk": 7,
+      "cityNew": 0,
+      "results": [
+        {
+          "name": "湖南省人社厅 · 事业单位招聘",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
+          "ok": true,
+          "city": false,
+          "district": "",
+          "candidates": 20,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "湖南省人民政府 · 考录招聘信息",
+          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
+          "ok": false,
+          "city": false,
+          "reason": "HTTP 200 (142 bytes)"
+        },
+        {
+          "name": "红星网",
+          "url": "https://www.hxw.gov.cn/",
+          "ok": true,
+          "city": false,
+          "district": "",
+          "candidates": 2,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "国家公务员局",
+          "url": "http://www.scs.gov.cn/",
+          "ok": true,
+          "city": false,
+          "district": "",
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "湖南中公教育网",
+          "url": "https://hn.offcn.com/",
+          "ok": true,
+          "city": false,
+          "district": "",
+          "candidates": 40,
+          "new": 2,
+          "alerts": 0
+        },
+        {
+          "name": "易考吧",
+          "url": "https://www.etest8.com/",
+          "ok": true,
+          "city": false,
+          "district": "",
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "高校人才网",
+          "url": "https://www.gaoxiaojob.com/",
+          "ok": true,
+          "city": false,
+          "district": "",
+          "candidates": 3,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "长沙市人社局 · 事业单位公开招聘（选调）",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        },
+        {
+          "name": "长沙市人社局 · 公务员录用（选调）考试",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        },
+        {
+          "name": "长沙市人社局 · 人事考试（汇总）",
+          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        },
+        {
+          "name": "长沙市人社局 · 通知公告",
+          "url": "http://rsj.changsha.gov.cn/zxzx_0/tzgg_131288/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        },
+        {
+          "name": "长沙市人民政府 · 招考资讯",
+          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
+        },
+        {
+          "name": "长沙市教育局 · 教师招聘",
+          "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        },
+        {
+          "name": "长沙市教育局 · 人事信息",
+          "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/rsxx/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
+        },
+        {
+          "name": "长沙市卫健委 · 人事信息",
+          "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
+        },
+        {
+          "name": "长沙市卫健委 · 通知公告",
+          "url": "http://wsjkw.changsha.gov.cn/zfxxgk/tzgg_1150/",
+          "ok": false,
+          "city": true,
+          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
+        },
+        {
+          "name": "芙蓉区 · 人事信息",
+          "url": "http://www.furong.gov.cn/affairs/fdzdgknr/personnel/",
+          "ok": false,
+          "city": true,
+          "reason": "HTTP 418 (3224 bytes)"
+        },
+        {
+          "name": "芙蓉区 · 通知公告",
+          "url": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/",
+          "ok": true,
+          "city": true,
+          "district": "芙蓉区",
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "天心区 · 考录招聘",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/",
+          "ok": false,
+          "city": true,
+          "reason": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded with url: /"
+        },
+        {
+          "name": "天心区 · 人事信息",
+          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/",
+          "ok": false,
+          "city": true,
+          "reason": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded with url: /"
+        },
+        {
+          "name": "岳麓区 / 湘江新区 · 人事信息",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/",
+          "ok": false,
+          "city": true,
+          "reason": "HTTP 418 (3224 bytes)"
+        },
+        {
+          "name": "岳麓区 · 通知公告",
+          "url": "http://www.yuelu.gov.cn/yl_xxgk/tzgg/",
+          "ok": true,
+          "city": true,
+          "district": "岳麓区",
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "开福区 · 招考招录",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/",
+          "ok": true,
+          "city": true,
+          "district": "开福区",
+          "candidates": 9,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "开福区 · 人事信息",
+          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/",
+          "ok": true,
+          "city": true,
+          "district": "开福区",
+          "candidates": 4,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "雨花区 · 通知公告",
+          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/qtfdxx/tzgg19_1/",
+          "ok": false,
+          "city": true,
+          "reason": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded with url: /zw"
+        },
+        {
+          "name": "雨花区 · 人事信息",
+          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/",
+          "ok": false,
+          "city": true,
+          "reason": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded with url: /zw"
+        },
+        {
+          "name": "望城区 · 招考录用",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/",
+          "ok": true,
+          "city": true,
+          "district": "望城区",
+          "candidates": 1,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "望城区 · 通知公告",
+          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/",
+          "ok": true,
+          "city": true,
+          "district": "望城区",
+          "candidates": 1,
+          "new": 0,
+          "alerts": 0
+        },
+        {
+          "name": "浏阳市 · 通知公告",
+          "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/qtfdxx/tzgg/",
+          "ok": false,
+          "city": true,
+          "reason": "HTTP 418 (3224 bytes)"
+        },
+        {
+          "name": "浏阳市 · 人事信息",
+          "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/rsxx/",
+          "ok": false,
+          "city": true,
+          "reason": "HTTP 418 (3224 bytes)"
+        },
+        {
+          "name": "宁乡市 · 部门通知公告",
+          "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/",
+          "ok": true,
+          "city": true,
+          "district": "宁乡市",
+          "candidates": 0,
+          "new": 0,
+          "alerts": 0
+        }
+      ],
+      "antiFraudLinks": {
+        "total": 7,
+        "ok": 5
+      }
+    },
     {
       "time": "2026-12-28 08:36:09 +0800",
       "mode": "daily",
@@ -2653,292 +2895,9 @@
         "total": 7,
         "ok": 5
       }
-    },
-    {
-      "time": "2026-12-21 10:07:20 +0800",
-      "mode": "weekly",
-      "targets": 31,
-      "ok": 16,
-      "failed": 15,
-      "newCandidates": 0,
-      "antiFraudCandidates": 0,
-      "cityTargets": 24,
-      "cityOk": 10,
-      "cityNew": 0,
-      "results": [
-        {
-          "name": "湖南省人社厅 · 事业单位招聘",
-          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/index.html",
-          "ok": true,
-          "city": false,
-          "district": "",
-          "candidates": 20,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "湖南省人民政府 · 考录招聘信息",
-          "url": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/",
-          "ok": false,
-          "city": false,
-          "reason": "HTTP 200 (142 bytes)"
-        },
-        {
-          "name": "红星网",
-          "url": "https://www.hxw.gov.cn/",
-          "ok": true,
-          "city": false,
-          "district": "",
-          "candidates": 2,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "国家公务员局",
-          "url": "http://www.scs.gov.cn/",
-          "ok": true,
-          "city": false,
-          "district": "",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "湖南中公教育网",
-          "url": "https://hn.offcn.com/",
-          "ok": true,
-          "city": false,
-          "district": "",
-          "candidates": 40,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "易考吧",
-          "url": "https://www.etest8.com/",
-          "ok": true,
-          "city": false,
-          "district": "",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "高校人才网",
-          "url": "https://www.gaoxiaojob.com/",
-          "ok": true,
-          "city": false,
-          "district": "",
-          "candidates": 2,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "长沙市人社局 · 事业单位公开招聘（选调）",
-          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/sydwzk_131381/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "长沙市人社局 · 公务员录用（选调）考试",
-          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/gwyks_131380/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "长沙市人社局 · 人事考试（汇总）",
-          "url": "http://rsj.changsha.gov.cn/rszc/rsrc_131369/gkzk_131379/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "长沙市人社局 · 通知公告",
-          "url": "http://rsj.changsha.gov.cn/zxzx_0/tzgg_131288/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "长沙市人民政府 · 招考资讯",
-          "url": "https://www.changsha.gov.cn/bmrl/bmrlzkzx/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPConnectionPool(host='www.changsha.gov.cn', port=80): Max retries exceeded with url: /b"
-        },
-        {
-          "name": "长沙市教育局 · 教师招聘",
-          "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/jszp/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "长沙市教育局 · 人事信息",
-          "url": "http://jyj.changsha.gov.cn/zfxxgk/fdzdgk/rsxx/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='jyj.changsha.gov.cn', port=443): Max retries exceeded with url: "
-        },
-        {
-          "name": "长沙市卫健委 · 人事信息",
-          "url": "http://wsjkw.changsha.gov.cn/zfxxgk/fdzdgknr/rsxx_1154/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
-        },
-        {
-          "name": "长沙市卫健委 · 通知公告",
-          "url": "http://wsjkw.changsha.gov.cn/zfxxgk/tzgg_1150/",
-          "ok": false,
-          "city": true,
-          "reason": "ConnectionError: HTTPSConnectionPool(host='wsjkw.changsha.gov.cn', port=443): Max retries exceeded with url"
-        },
-        {
-          "name": "芙蓉区 · 人事信息",
-          "url": "http://www.furong.gov.cn/affairs/fdzdgknr/personnel/",
-          "ok": false,
-          "city": true,
-          "reason": "HTTP 418 (3224 bytes)"
-        },
-        {
-          "name": "芙蓉区 · 通知公告",
-          "url": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/",
-          "ok": true,
-          "city": true,
-          "district": "芙蓉区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "天心区 · 考录招聘",
-          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/klzp917/",
-          "ok": false,
-          "city": true,
-          "reason": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded with url: /"
-        },
-        {
-          "name": "天心区 · 人事信息",
-          "url": "http://www.tianxin.gov.cn/zwgk8/xxgkml9/rsxx7831/",
-          "ok": true,
-          "city": true,
-          "district": "天心区",
-          "candidates": 5,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "岳麓区 / 湘江新区 · 人事信息",
-          "url": "http://www.yuelu.gov.cn/yl_xxgk/xxgkml/rsxx/",
-          "ok": false,
-          "city": true,
-          "reason": "HTTP 418 (3224 bytes)"
-        },
-        {
-          "name": "岳麓区 · 通知公告",
-          "url": "http://www.yuelu.gov.cn/yl_xxgk/tzgg/",
-          "ok": true,
-          "city": true,
-          "district": "岳麓区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "开福区 · 招考招录",
-          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/",
-          "ok": true,
-          "city": true,
-          "district": "开福区",
-          "candidates": 9,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "开福区 · 人事信息",
-          "url": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/",
-          "ok": false,
-          "city": true,
-          "reason": "HTTP 418 (3224 bytes)"
-        },
-        {
-          "name": "雨花区 · 通知公告",
-          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/qtfdxx/tzgg19_1/",
-          "ok": true,
-          "city": true,
-          "district": "雨花区",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "雨花区 · 人事信息",
-          "url": "http://www.yuhua.gov.cn/zwgk97/jcxxgk/rsxx/",
-          "ok": true,
-          "city": true,
-          "district": "雨花区",
-          "candidates": 5,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "望城区 · 招考录用",
-          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/gkmlrsxx/gkmlzkxx/",
-          "ok": true,
-          "city": true,
-          "district": "望城区",
-          "candidates": 1,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "望城区 · 通知公告",
-          "url": "http://www.wangcheng.gov.cn/xxgk_343/qzfxxgkml/qtzfxxgk_131516/gkmltzgg/",
-          "ok": false,
-          "city": true,
-          "reason": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded with url:"
-        },
-        {
-          "name": "浏阳市 · 通知公告",
-          "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/qtfdxx/tzgg/",
-          "ok": true,
-          "city": true,
-          "district": "浏阳市",
-          "candidates": 1,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "浏阳市 · 人事信息",
-          "url": "http://www.liuyang.gov.cn/zwgk/zfxxgk/fdzdgknr/rsxx/",
-          "ok": true,
-          "city": true,
-          "district": "浏阳市",
-          "candidates": 1,
-          "new": 0,
-          "alerts": 0
-        },
-        {
-          "name": "宁乡市 · 部门通知公告",
-          "url": "http://www.nxcity.gov.cn/zw229/fdzdgknr/qtfdxx/tzgg63_1/",
-          "ok": true,
-          "city": true,
-          "district": "宁乡市",
-          "candidates": 0,
-          "new": 0,
-          "alerts": 0
-        }
-      ],
-      "antiFraudLinks": {
-        "total": 7,
-        "ok": 6
-      }
     }
   ],
-  "newToday": 20,
+  "newToday": 24,
   "typeLabels": {
     "notice": "招考公告",
     "position": "岗位速递",
@@ -4398,6 +4357,56 @@
       "detailLabel": "查看复习路径"
     },
     {
+      "id": "SK-1",
+      "type": "skill",
+      "typeLabel": "Skill 更新",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "答疑 Skill changsha-gongkao-qa v1.0.4 已更新（11 个触发词 / 8 项能力 / 9 个参考文件）",
+      "summary": "把本站的信源、岗位要求、知识结构与近 3 年真题考点打包成一个可安装的 Agent Skill。安装到自己的 agent 后，可直接问「我计算机本科能报哪些长沙岗位」「行政执法卷怎么准备」「2026 行测考了什么」等问题。",
+      "why": "每周一 09:00 自动周更：重算热议考点窗口与热度、重跑岗位表统计、刷新信源快照，同步更新 SKILL.md 与全部 references/、升 patch 版本号并重新打包。最近一次周更 2026-12-28。",
+      "tip": "安装方式：下载 zip → 解压到 agent 的 skills 目录（如 ~/.codebuddy/skills/ 或项目 .codebuddy/skills/）→ 重启 / 刷新 agent → 用触发词提问",
+      "know": "",
+      "source": "本站整理 · 真题 / 大纲 / 官方职位表",
+      "sourceUrl": "",
+      "sourceType": "本站",
+      "sourceCount": 1,
+      "score": 80,
+      "heatLabel": "更新分",
+      "tags": [
+        "可下载",
+        "每周更新",
+        "Agent Skill"
+      ],
+      "kpis": [
+        {
+          "label": "版本",
+          "value": "v1.0.4"
+        },
+        {
+          "label": "最近周更",
+          "value": "2026-12-28"
+        },
+        {
+          "label": "触发词",
+          "value": "11 个"
+        },
+        {
+          "label": "参考文件",
+          "value": "9 个"
+        }
+      ],
+      "status": "",
+      "isNew": false,
+      "needVerify": false,
+      "verifiedLabel": "",
+      "ref": {
+        "kind": "anchor",
+        "id": "skill"
+      },
+      "detailLabel": "下载 Skill 包"
+    },
+    {
       "id": "I-04",
       "type": "insight",
       "typeLabel": "数据洞察",
@@ -4717,6 +4726,158 @@
       "detailLabel": "查看复习路径"
     },
     {
+      "id": "INBOX-0195",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-12-28",
+      "time": "01:56",
+      "title": "2026年岳阳市市直高校和公立医院、华容县集中公开招聘工作人员综合成绩及入围体检人员名单",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
+      "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356939.html",
+      "sourceType": "机构",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "已自动发布",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-12-28 01:56:53"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "80 条"
+        },
+        {
+          "label": "发布状态",
+          "value": "已发布 · 请核对原文"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": false,
+      "verifiedLabel": "",
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "INBOX-0196",
+      "type": "scan",
+      "typeLabel": "信源捕获",
+      "date": "2026-12-28",
+      "time": "01:56",
+      "title": "2026湖南湘西自治州事业单位第二次公开招聘工作人员资格审查公告",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
+      "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356938.html",
+      "sourceType": "机构",
+      "sourceCount": 1,
+      "score": 72,
+      "heatLabel": "时效分",
+      "tags": [
+        "每日扫描",
+        "已自动发布",
+        "湖南中公教育网"
+      ],
+      "kpis": [
+        {
+          "label": "捕获时间",
+          "value": "2026-12-28 01:56:53"
+        },
+        {
+          "label": "同栏目线索",
+          "value": "80 条"
+        },
+        {
+          "label": "发布状态",
+          "value": "已发布 · 请核对原文"
+        }
+      ],
+      "status": "",
+      "isNew": true,
+      "needVerify": false,
+      "verifiedLabel": "",
+      "ref": null,
+      "detailLabel": "查看原文"
+    },
+    {
+      "id": "N-AUTO-75DE799F18",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "2026年岳阳市市直高校和公立医院、华容县集中公开招聘工作人员综合成绩及入围体检人员名单",
+      "summary": "由「湖南中公教育网」收录，类型为招录公示。页面未标注发布日期，按信源捕获日 2026-12-28 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "why": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356939.html",
+      "sourceType": "机构",
+      "sourceCount": 1,
+      "score": 70,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "已截止",
+        "公示",
+        "原文待核验"
+      ],
+      "kpis": [],
+      "status": "closed",
+      "isNew": true,
+      "needVerify": false,
+      "verifiedLabel": "",
+      "ref": {
+        "kind": "notice",
+        "id": "AUTO-75DE799F18"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
+      "id": "N-AUTO-ECF9CE3377",
+      "type": "notice",
+      "typeLabel": "招考公告",
+      "date": "2026-12-28",
+      "time": "",
+      "title": "2026湖南湘西自治州事业单位第二次公开招聘工作人员资格审查公告",
+      "summary": "由「湖南中公教育网」收录，类型为招考公告。页面未标注发布日期，按信源捕获日 2026-12-28 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "why": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "know": "",
+      "source": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356938.html",
+      "sourceType": "机构",
+      "sourceCount": 1,
+      "score": 70,
+      "heatLabel": "报考优先级",
+      "tags": [
+        "已截止",
+        "公告",
+        "原文待核验"
+      ],
+      "kpis": [],
+      "status": "closed",
+      "isNew": true,
+      "needVerify": false,
+      "verifiedLabel": "",
+      "ref": {
+        "kind": "notice",
+        "id": "AUTO-ECF9CE3377"
+      },
+      "detailLabel": "查看公告详情"
+    },
+    {
       "id": "N-AUTO-D8A9533B8E",
       "type": "notice",
       "typeLabel": "招考公告",
@@ -4795,7 +4956,7 @@
       "date": "2026-12-26",
       "time": "00:35",
       "title": "2027中国地质调查局局属单位第一批公开招聘工作人员公告（湖南10人）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -4817,7 +4978,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -4914,7 +5075,7 @@
       "date": "2026-12-25",
       "time": "00:38",
       "title": "2026湖南常德市汉寿县部分单位公开选调（选聘）工作人员23人公告（第四批）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -4936,7 +5097,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5414,7 +5575,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026湖南岳阳市市直高校和公立医院、华容县集中公开招聘工作人员面试或实际操作能力测试公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5436,7 +5597,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5457,7 +5618,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026年永州市公开招聘大学生乡村医生公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5479,7 +5640,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5500,7 +5661,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026湖南永州市公开招聘大学生乡村医生公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5522,7 +5683,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5543,7 +5704,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026湖南湘西自治州事业单位第二次公开招聘工作人员笔试成绩发布公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5565,7 +5726,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5586,7 +5747,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026湖南株洲市炎陵县公开招聘事业单位工作人员集中面试公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5608,7 +5769,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5629,7 +5790,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026永州市公开招聘大学生乡村医生8人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5651,7 +5812,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5672,7 +5833,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027湖南湘潭事业单位D类教师岗招聘职位表查询",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5694,7 +5855,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5715,7 +5876,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027湖南岳阳事业单位D类教师岗招聘职位表查询",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5737,7 +5898,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5758,7 +5919,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027湖南怀化事业单位D类教师岗招聘职位表查询",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5780,7 +5941,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5801,7 +5962,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027湖南长沙事业单位D类教师岗招聘职位表查询",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5823,7 +5984,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5844,7 +6005,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027湖南事业单位D类招聘职位表下载",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5866,7 +6027,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5887,7 +6048,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027年湖南事业单位联考教师招聘职位表什么时候出？",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5909,7 +6070,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5930,7 +6091,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2027湖南事业编联考D类教师岗位表有哪些",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5952,7 +6113,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -5973,7 +6134,7 @@
       "date": "2026-12-24",
       "time": "00:36",
       "title": "2026湖南益阳市赫山区公开招聘事业单位工作人员笔试考前温馨提示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -5995,7 +6156,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -6294,7 +6455,7 @@
       "date": "2026-12-22",
       "time": "00:38",
       "title": "长沙市望城区事业单位2027笔试查分入口",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -6316,7 +6477,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -6329,56 +6490,6 @@
       "verifiedLabel": "",
       "ref": null,
       "detailLabel": "查看原文"
-    },
-    {
-      "id": "SK-1",
-      "type": "skill",
-      "typeLabel": "Skill 更新",
-      "date": "2026-12-21",
-      "time": "",
-      "title": "答疑 Skill changsha-gongkao-qa v1.0.3 已更新（11 个触发词 / 8 项能力 / 9 个参考文件）",
-      "summary": "把本站的信源、岗位要求、知识结构与近 3 年真题考点打包成一个可安装的 Agent Skill。安装到自己的 agent 后，可直接问「我计算机本科能报哪些长沙岗位」「行政执法卷怎么准备」「2026 行测考了什么」等问题。",
-      "why": "每周一 09:00 自动周更：重算热议考点窗口与热度、重跑岗位表统计、刷新信源快照，同步更新 SKILL.md 与全部 references/、升 patch 版本号并重新打包。最近一次周更 2026-12-21。",
-      "tip": "安装方式：下载 zip → 解压到 agent 的 skills 目录（如 ~/.codebuddy/skills/ 或项目 .codebuddy/skills/）→ 重启 / 刷新 agent → 用触发词提问",
-      "know": "",
-      "source": "本站整理 · 真题 / 大纲 / 官方职位表",
-      "sourceUrl": "",
-      "sourceType": "本站",
-      "sourceCount": 1,
-      "score": 80,
-      "heatLabel": "更新分",
-      "tags": [
-        "可下载",
-        "每周更新",
-        "Agent Skill"
-      ],
-      "kpis": [
-        {
-          "label": "版本",
-          "value": "v1.0.3"
-        },
-        {
-          "label": "最近周更",
-          "value": "2026-12-21"
-        },
-        {
-          "label": "触发词",
-          "value": "11 个"
-        },
-        {
-          "label": "参考文件",
-          "value": "9 个"
-        }
-      ],
-      "status": "",
-      "isNew": false,
-      "needVerify": false,
-      "verifiedLabel": "",
-      "ref": {
-        "kind": "anchor",
-        "id": "skill"
-      },
-      "detailLabel": "下载 Skill 包"
     },
     {
       "id": "N-AUTO-D9B0ECF7D0",
@@ -6563,7 +6674,7 @@
       "date": "2026-12-18",
       "time": "00:35",
       "title": "2026湖南岳阳市市直高校和公立医院、平江县、华容县、君山区集中公开招聘工作人员笔试成绩发布公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -6585,7 +6696,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -6927,7 +7038,7 @@
       "date": "2026-12-17",
       "time": "00:36",
       "title": "2026湖南省省直事业单位第四次公开招聘湖南省地质院直属事业单位进入实际操作能力测试人员名单公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -6949,7 +7060,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7566,7 +7677,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南南华大学第二批专任教师公开招聘20人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7588,7 +7699,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7609,7 +7720,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南南华大学附属南华医院公开招聘54人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7631,7 +7742,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7652,7 +7763,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南永州市祁阳市市直机关事业单位 公开选调（聘）工作人员57人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7674,7 +7785,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7695,7 +7806,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南工程学院第二批专任教师公开招聘29人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7717,7 +7828,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7738,7 +7849,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南株洲市炎陵县公开招聘事业单位工作人员考试笔试成绩发布公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7760,7 +7871,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7781,7 +7892,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南现代物流职业技术学院公开招聘B类岗位笔试通知",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7803,7 +7914,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7824,7 +7935,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南益阳职业技术学院第二批公开招聘事业单位工作人员11人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7846,7 +7957,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7867,7 +7978,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026湖南常德市临澧县部分机关事业单位公开选调工作人员8人公告（第二批）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7889,7 +8000,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -7910,7 +8021,7 @@
       "date": "2026-12-16",
       "time": "00:56",
       "title": "2026张家界市事业单位第二批公开引进高层次人才12人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -7932,7 +8043,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8296,7 +8407,7 @@
       "date": "2026-12-14",
       "time": "02:47",
       "title": "2026年湖南株洲市纪委监委（市委巡察办）所属事业单位公开招聘拟聘用人员公示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8318,7 +8429,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8487,7 +8598,7 @@
       "date": "2026-12-12",
       "time": "01:09",
       "title": "2027湖南省气象部门事业单位公开招聘应届毕业生资格复审公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8509,7 +8620,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8530,7 +8641,7 @@
       "date": "2026-12-12",
       "time": "01:09",
       "title": "2026湖南邵阳市新邵县交通运输局、林业局所属事业单位公开选调工作人员4人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8552,7 +8663,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8804,7 +8915,7 @@
       "date": "2026-12-11",
       "time": "01:06",
       "title": "2026湖南科技职业学院公开招聘6人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8826,7 +8937,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8847,7 +8958,7 @@
       "date": "2026-12-11",
       "time": "01:06",
       "title": "2027年湖南省考报名最容易踩的6个坑",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8869,7 +8980,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8890,7 +9001,7 @@
       "date": "2026-12-11",
       "time": "01:06",
       "title": "2027年湖南省考报名全流程拆解",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8912,7 +9023,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -8933,7 +9044,7 @@
       "date": "2026-12-11",
       "time": "01:06",
       "title": "2026湖南湘潭县医疗卫生事业单位急需紧缺专业人才引进入围人员体检公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -8955,7 +9066,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9187,7 +9298,7 @@
       "date": "2026-12-10",
       "time": "01:15",
       "title": "2026湖南财政经济学院第二批专任教师公开招聘资格审查通过人员公示及直接考核安排通知",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9209,7 +9320,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9411,7 +9522,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南岳阳市市直高校和公立医院、平江县、华容县、君山区集中公开招聘工作人员笔试温馨提示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9433,7 +9544,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9454,7 +9565,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026年湖南邵阳市接待服务中心中心遴选参照公务员管理单位工作人员拟遴选人员名单公示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9476,7 +9587,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9497,7 +9608,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2027年湖南省考职位表查看，如何高效锁定职位",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9519,7 +9630,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9540,7 +9651,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南宁远县总医院人民医院院区公开招聘备案制急需紧缺医师第五次考试综合成绩及试岗公示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9562,7 +9673,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9583,7 +9694,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南湘潭县医疗卫生事业单位急需紧缺专业人才引进综合成绩公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9605,7 +9716,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9626,7 +9737,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南岳阳市华容县统计局公开选调工作人员公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9648,7 +9759,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9669,7 +9780,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2027年湖南省考公告在哪看？红星网、人事考试网、\"红星云\"三渠道全梳理",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9691,7 +9802,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9712,7 +9823,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南邵阳市大学生乡村医生公开招聘拟聘用人员公示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9734,7 +9845,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9755,7 +9866,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026年湖南邵阳市考试录用公务员拟录用人员公示（第六批）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9777,7 +9888,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9798,7 +9909,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南吉首大学公开招聘A类岗位拟聘用人员名单公示（第九批）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9820,7 +9931,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -9841,7 +9952,7 @@
       "date": "2026-12-09",
       "time": "00:58",
       "title": "2026湖南师范大学第一批专任教师公开招聘考核合格人员名单的通知（七）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -9863,7 +9974,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -10503,7 +10614,7 @@
       "date": "2026-12-08",
       "time": "00:53",
       "title": "2026湖南岳阳市市直高校和公立医院、平江县、华容县、君山区集中公开招聘工作人员笔试公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -10525,7 +10636,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -10546,7 +10657,7 @@
       "date": "2026-12-08",
       "time": "00:53",
       "title": "2027长沙市望城区事业单位考试面试考什么",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -10568,7 +10679,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -10589,7 +10700,7 @@
       "date": "2026-12-08",
       "time": "00:53",
       "title": "2027长沙市望城区事业编考试面试时间",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -10611,7 +10722,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11387,7 +11498,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026年度湘潭市人民检察院逐级遴选检察官拟遴选对象公示",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11409,7 +11520,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11430,7 +11541,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘面试公告（吉首大学）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11452,7 +11563,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11473,7 +11584,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘面试公告（张家界航空工业职业技术学院）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11495,7 +11606,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11516,7 +11627,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘面试公告（湖南省市场监督管理局）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11538,7 +11649,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11559,7 +11670,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘面试公告（湖南理工职业技术学院）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11581,7 +11692,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11602,7 +11713,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘面试公告（湖南国防工业职业技术学院）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11624,7 +11735,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11645,7 +11756,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026年湖南益阳市赫山区事业单位招聘77人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11667,7 +11778,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11688,7 +11799,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省林业局所属事业单位下半年公开招聘10人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11710,7 +11821,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11731,7 +11842,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南张家界市公开招聘大学生乡村医生6人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11753,7 +11864,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11774,7 +11885,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘面试公告（湖南省林业局）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11796,7 +11907,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11817,7 +11928,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南湘南学院公开招聘高层次人才拟聘用人员名单公示（四）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11839,7 +11950,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11860,7 +11971,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南衡阳环境生物职业技术学院公开招聘公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11882,7 +11993,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11903,7 +12014,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026年湖南省事业单位面向新疆吐鲁番籍少数民族高校毕业生专项招聘30人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11925,7 +12036,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11946,7 +12057,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南长沙司法警官职业学院公开招聘10人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -11968,7 +12079,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -11989,7 +12100,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南邵阳市事业单位公开招聘入围面试人员名单及面试公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12011,7 +12122,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12032,7 +12143,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南省省直事业单位第四次公开招聘资格复审公告（湖南省药品监督管理局）",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12054,7 +12165,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12075,7 +12186,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南城市学院第二批公开招聘4人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12097,7 +12208,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12118,7 +12229,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南女子学院第三批公开招聘3人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12140,7 +12251,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12161,7 +12272,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南财政经济学院第二批专任教师公开招聘36人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12183,7 +12294,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12204,7 +12315,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026怀化学院公开招聘20人公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12226,7 +12337,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12247,7 +12358,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2026湖南湘潭县医疗卫生事业单位急需紧缺专业人才引进笔试成绩的公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12269,7 +12380,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12290,7 +12401,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2024湖南张家界市桑植县符合政府安排工作条件的退役士兵安置和定向选调公告",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12312,7 +12423,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12333,7 +12444,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2027长沙公务员考试报名资格",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12355,7 +12466,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12376,7 +12487,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "长沙市公务员2027年考试报名资格",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12398,7 +12509,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12419,7 +12530,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2027年长沙市公务员招录考试报考条件",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12441,7 +12552,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12462,7 +12573,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2027年长沙市公务员招录考试报考要求",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12484,7 +12595,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12505,7 +12616,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2027年长沙市公务员招录考试报名资格",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12527,7 +12638,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
@@ -12548,7 +12659,7 @@
       "date": "2026-12-07",
       "time": "00:46",
       "title": "2027常德公务员考试报名资格",
-      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 78 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
+      "summary": "每日自动扫描在「湖南中公教育网」栏目捕获，并已直接发布为招考条目（该栏目本轮共 80 条），公告发布日期 未标注。原文链接已附；岗位表、报名时间与专业要求请以官方原文为准。",
       "why": "信源渠道捕获后按用户授权自动发布，便于第一时间看到新公告；具体报考条件仍需回到原文确认。",
       "tip": "点击「查看原文」核对岗位表附件与招录条件；本页摘要不作为报考依据。",
       "know": "",
@@ -12570,7 +12681,7 @@
         },
         {
           "label": "同栏目线索",
-          "value": "78 条"
+          "value": "80 条"
         },
         {
           "label": "发布状态",
