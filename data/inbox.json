@@ -2456,6 +2456,30 @@
       "mode": "weekly",
       "id": "INBOX-0196",
       "published": true
+    },
+    {
+      "title": "湖南环境生物职业技术学院2026年公开招聘补充公告",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261228_34136669.html",
+      "date": "2026-12-28",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公告",
+      "foundAt": "2026-12-29 01:03:16",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0197",
+      "published": true
+    },
+    {
+      "title": "2027中国地质调查局长沙自然资源综合调查中心公开招聘工作人员10人公告",
+      "url": "https://hn.offcn.com/html/2026/12/356940.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2026-12-29 01:03:16",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0198",
+      "published": true
     }
   ],
   "excludedUrls": [

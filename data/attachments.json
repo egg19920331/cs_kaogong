@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 09:58:24",
+  "updatedAt": "2026-12-29 09:04:16",
   "notices": {
     "sydw-2027-liankao": {
       "checkedAt": "2026-12-26",
@@ -137,7 +137,7 @@
       ]
     },
     "AUTO-0B6B8FE64D": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261127_34113429.html",
       "attachments": [
         {
@@ -212,7 +212,7 @@
       "attachments": []
     },
     "hn-art-2026": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "https://www.hunan.gov.cn/xxgk/rsxx/klzp/202611/t20261103_34093834.html",
       "attachments": [
         {
@@ -360,7 +360,7 @@
       "attachments": []
     },
     "AUTO-F27A19DBA1": {
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202611/t20261109_34098250.html",
       "attachments": []
     },
@@ -2106,17 +2106,17 @@
       ]
     },
     "AUTO-46E9BE0657": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356604.html",
       "attachments": []
     },
     "AUTO-36431EA8FA": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356530.html",
       "attachments": []
     },
     "AUTO-32AFAF9339": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356531.html",
       "attachments": []
     },
@@ -2331,7 +2331,7 @@
       "attachments": []
     },
     "AUTO-1EC3D8B9F7": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126367.html",
       "attachments": [
         {
@@ -2361,7 +2361,7 @@
       ]
     },
     "AUTO-E09CF2E894": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261214_34126363.html",
       "attachments": []
     },
@@ -2704,7 +2704,7 @@
       "attachments": []
     },
     "AUTO-928F832B86": {
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356529.html",
       "attachments": []
     },
@@ -2946,6 +2946,25 @@
     "AUTO-ECF9CE3377": {
       "checkedAt": "2026-12-28",
       "sourceUrl": "https://hn.offcn.com/html/2026/12/356938.html",
+      "attachments": []
+    },
+    "AUTO-DFC0272C30": {
+      "checkedAt": "2026-12-29",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261228_34136669.html",
+      "attachments": [
+        {
+          "name": "附件:湖南环境生物职业技术学院2026公开招聘岗位一览表.xlsx",
+          "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34136669/files/32d452c5178745ac834ea9c4b6ed68a8.xlsx",
+          "ext": "xlsx",
+          "kind": "岗位表",
+          "parsed": 1,
+          "note": "Sheet1 识别到 1 行"
+        }
+      ]
+    },
+    "AUTO-A5DD1F5C59": {
+      "checkedAt": "2026-12-29",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356940.html",
       "attachments": []
     }
   },
@@ -3237,11 +3256,19 @@
       "noticeId": "AUTO-B03B9C3E44",
       "attachmentName": "1.永州市2026年大学生乡村医生公开招聘岗位、计划及要求一览表",
       "ext": "docx"
+    },
+    "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/34136669/files/32d452c5178745ac834ea9c4b6ed68a8.xlsx": {
+      "count": 1,
+      "note": "Sheet1 识别到 1 行",
+      "parsedAt": "2026-12-29",
+      "noticeId": "AUTO-DFC0272C30",
+      "attachmentName": "附件:湖南环境生物职业技术学院2026公开招聘岗位一览表.xlsx",
+      "ext": "xlsx"
     }
   },
   "failures": {
     "AUTO-6A83B7DAA1": "HTTP 418 (3223 bytes)",
-    "gk-2027": "HTTP 503 (5783 bytes)",
+    "gk-2027": "HTTP 503 (5779 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -3289,13 +3316,13 @@
     "AUTO-D3B1FD0606": "HTTP 418 (3224 bytes)",
     "AUTO-F8FDA59FC6": "HTTP 418 (3224 bytes)",
     "AUTO-80DC8B9D19": "HTTP 418 (3224 bytes)",
-    "AUTO-F27A19DBA1": "SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded wit",
-    "AUTO-0B6B8FE64D": "SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded wit",
     "caijing-2026": "ConnectionError: HTTPConnectionPool(host='rst.hunan.gov.cn', port=80): Read timed out.",
-    "hn-art-2026": "ConnectionError: HTTPConnectionPool(host='www.hunan.gov.cn', port=80): Read timed out.",
     "AUTO-680A0610C2": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
     "AUTO-A1DD24ADF1": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
     "AUTO-B9856A8D22": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
-    "AUTO-F7EA661C5D": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit"
+    "AUTO-F7EA661C5D": "SSLError: HTTPSConnectionPool(host='www.yuhua.gov.cn', port=443): Max retries exceeded wit",
+    "AUTO-B67C7DB6BD": "SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded wit",
+    "AUTO-D9B0ECF7D0": "SSLError: HTTPSConnectionPool(host='rst.hunan.gov.cn', port=443): Max retries exceeded wit",
+    "AUTO-7D27390ADF": "ConnectTimeout: HTTPConnectionPool(host='www.gaoxiaojob.com', port=80): Max retries exceeded wit"
   }
 }
