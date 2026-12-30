@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-29 09:03",
+  "checkedAt": "2026-12-30 12:39",
   "total": 7,
-  "ok": 4,
+  "ok": 6,
   "items": [
     {
       "id": "AF-01",
@@ -21,16 +21,15 @@
       "id": "AF-03",
       "title": "监管列出公考培训广告红线：禁止「上岸经验帖」变相广告、虚构通过率与制造焦虑",
       "url": "https://iapp.laishanrongmei.cn/share/YS0yNDUtNDU1OTAyNjU.html",
-      "ok": false,
-      "status": 420
+      "ok": true,
+      "status": 200
     },
     {
       "id": "AF-04",
       "title": "官方考录公告自带防骗提醒：不轻信任何机构或个人发布的招考信息，不委托任何机构办辅导班",
       "url": "http://www.yjgx.gov.cn/zwgk/gwyzk/content/post_993439.html",
-      "ok": false,
-      "status": 0,
-      "error": "ConnectionError"
+      "ok": true,
+      "status": 200
     },
     {
       "id": "AF-05",
