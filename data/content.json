@@ -4,10 +4,10 @@
     "siteNameEn": "CSGK RADAR",
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
-    "snapshotDate": "2026-12-30",
-    "snapshotTime": "12:39",
-    "dataWindow": "2025-12-30 ~ 2027-12-30（未来 1 年）",
-    "hotWindow": "近 1 年（2025-12-30 起）",
+    "snapshotDate": "2026-12-31",
+    "snapshotTime": "12:45",
+    "dataWindow": "2025-12-31 ~ 2027-12-31（未来 1 年）",
+    "hotWindow": "近 1 年（2025-12-31 起）",
     "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
     "dailyCron": "每日 08:00（Asia/Shanghai）扫描 36 个信源（含长沙本市 24 个官方栏目），仅自动发布近 12 个月湖南地区面向社会的公务员 / 事业单位招录公告；同时增量更新岗位库与热议考点",
     "weeklyCron": "每周一 09:00（Asia/Shanghai）全量重算热议考点窗口 / 热度 / 归档，重跑职位表统计并重建答疑 Skill",
@@ -15,17 +15,17 @@
     "antiFraudIntro": "本区只收录已人工核对来源的官方声明、监管提示、执法通报与权威媒体调查。发布主体、日期、原文链接均逐条标注；扫描器命中的新线索先进人工核对池，不自动发布。",
     "scopeNote": "信息流仅收录近 12 个月湖南地区（省直 + 长沙本市及省内市州）面向社会招录的公务员、参公与事业单位公告 / 公示；外省信息、职业资格与专业技术考试、编外及非编用人、企业招聘、面向体制内部的遴选 / 在职选调 / 职称评审 / 内部交流、培训备考资料与政策新闻均不收录。考点 / 考务类信息单独收录到「热议考点」板块。",
     "positionsCron": "每日 08:00（Asia/Shanghai）把信源公告与官方岗位表附件增量并入岗位库（按原文 / 附件 URL 幂等）",
-    "hotTopicsUpdatedAt": "2026-12-30",
+    "hotTopicsUpdatedAt": "2026-12-31",
     "hotTopicsNextUpdate": "2027-01-04 09:00",
     "hotTopicsCron": "每日 08:00 增量并入官方考点线索；每周一 09:00 全量重算窗口、热度与归档",
     "hotTopicsAutoTotal": 1,
     "hotTopicsArchivedLastWeek": 0,
-    "positionsUpdatedAt": "2026-12-30",
+    "positionsUpdatedAt": "2026-12-31",
     "positionsAutoTotal": 1192,
-    "positionsNewLastRun": 1,
+    "positionsNewLastRun": 0,
     "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 233 份官方附件，解析 38 份岗位表、生成 1161 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
     "attachmentsCron": "每日 08:00（Asia/Shanghai）检查公告详情页附件，解析 xlsx / docx 岗位表并按附件 URL 幂等并入岗位库",
-    "attachmentsUpdatedAt": "2026-12-30",
+    "attachmentsUpdatedAt": "2026-12-31",
     "attachmentsNote": "已登记 233 份官方附件，解析 38 份岗位表、生成 1161 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
     "skillVersion": "1.0.4",
     "skillUpdatedAt": "2026-12-28",
@@ -2322,7 +2322,7 @@
       "region": "湖南 / 长沙相关",
       "category": "招录公告",
       "publishDate": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "applyStart": "",
       "applyEnd": "",
       "examDate": "",
@@ -2379,7 +2379,7 @@
       "region": "湖南 / 长沙相关",
       "category": "招录公告",
       "publishDate": "2026-11-30",
-      "status": "open",
+      "status": "closed",
       "applyStart": "",
       "applyEnd": "",
       "examDate": "",
@@ -4382,7 +4382,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-2608D82527",
@@ -6242,7 +6242,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-C6AD6BF97D",
@@ -6276,7 +6276,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-CE8D243FEF",
@@ -6310,7 +6310,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-60EEDAE6E4",
@@ -6344,7 +6344,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-DC1A304C8E",
@@ -6387,7 +6387,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-EB6395CD01",
@@ -6421,7 +6421,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-57E9FF426D",
@@ -6455,7 +6455,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-AC9D36FF53",
@@ -6498,7 +6498,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-09B62255C8",
@@ -6532,7 +6532,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-B05C6BCF30",
@@ -6566,7 +6566,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-B54AB8C414",
@@ -6600,7 +6600,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-09 00:58:59",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-9C5E2C1758",
@@ -6713,7 +6713,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-10 01:15:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-6A83B7DAA1",
@@ -7439,7 +7439,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-B658354BF3",
@@ -7498,7 +7498,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-3231DF487A",
@@ -7532,7 +7532,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-EC4B0A0F17",
@@ -7591,7 +7591,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-3C357C0943",
@@ -7625,7 +7625,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-16 00:56:20",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-96B1E1A519",
@@ -7982,7 +7982,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-17 00:36:43",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-2DFD884A17",
@@ -8041,7 +8041,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-7EE7155574",
@@ -8385,7 +8385,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-8965E37A31",
@@ -8452,7 +8452,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-7C6F49EB1F",
@@ -8519,7 +8519,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-4FD00C100D",
@@ -8553,7 +8553,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-FD00A6FE56",
@@ -8587,7 +8587,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-B03B9C3E44",
@@ -8654,7 +8654,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-0320211D4A",
@@ -8688,7 +8688,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-554278726F",
@@ -8722,7 +8722,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-C764408D4E",
@@ -8756,7 +8756,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-BFA62BBC08",
@@ -8790,7 +8790,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-5EC7F6B40F",
@@ -8824,7 +8824,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-B41C7F8C23",
@@ -8858,7 +8858,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-F37FE95EBC",
@@ -8892,7 +8892,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-FE2B7F4F44",
@@ -8926,7 +8926,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2026-12-31"
     },
     {
       "id": "AUTO-B00C9F0A8B",
@@ -9268,6 +9268,41 @@
         }
       ],
       "attachmentsCheckedAt": "2026-12-30"
+    },
+    {
+      "id": "AUTO-C8BB9E134D",
+      "title": "长沙市开福区2026年面向社会公开招聘事业单位工作人员体检、考察第二轮递补人员公示",
+      "org": "开福区 · 招考招录",
+      "region": "长沙本市 · 开福区",
+      "cityLocal": true,
+      "district": "开福区",
+      "category": "招录公示",
+      "publishDate": "2026-12-29",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「开福区 · 招考招录」收录，类型为招录公示。公告发布日期 2026-12-29。该条目来自长沙本市 · 开福区官方栏目，属于长沙本市招考信息。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "开福区 · 招考招录",
+      "sourceUrl": "http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/rsxx/zkxx/202612/t20261229_12660762.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "长沙本市",
+        "开福区",
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "已确认属于长沙本市 · 开福区；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2026-12-31 04:45:15",
+      "attachments": []
     }
   ],
   "hotTopics": [
