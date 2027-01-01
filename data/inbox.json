@@ -2518,6 +2518,90 @@
       "mode": "daily",
       "id": "INBOX-0201",
       "published": true
+    },
+    {
+      "title": "湖南工艺美术职业大学2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261230_34138865.html",
+      "date": "2026-12-30",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0202",
+      "published": true
+    },
+    {
+      "title": "湖南财政经济学院2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261230_34138855.html",
+      "date": "2026-12-30",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0203",
+      "published": true
+    },
+    {
+      "title": "衡阳师范学院2026年公开招聘拟聘用人员公示",
+      "url": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261230_34138853.html",
+      "date": "2026-12-30",
+      "source": "湖南省人社厅 · 事业单位招聘",
+      "kind": "公示",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0204",
+      "published": true
+    },
+    {
+      "title": "2026年湘西自治州事业单位公开招聘工作人员拟聘用人员公示(五)",
+      "url": "https://hn.offcn.com/html/2026/12/356994.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公示",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0205",
+      "published": true
+    },
+    {
+      "title": "2026年湖南省地质调查所高层次人才公开招聘A01岗入围体检和考察人员名单公示",
+      "url": "https://hn.offcn.com/html/2026/12/356992.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公示",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0206",
+      "published": true
+    },
+    {
+      "title": "2026湖南益阳师范高等专科学校附属学校公开选调教师5人公告",
+      "url": "https://hn.offcn.com/html/2026/12/356986.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0207",
+      "published": true
+    },
+    {
+      "title": "2026湖南益阳市教育局所属事业单位益阳市第一中学公开选调教师4人公告",
+      "url": "https://hn.offcn.com/html/2026/12/356985.html",
+      "date": "",
+      "source": "湖南中公教育网",
+      "kind": "公告",
+      "foundAt": "2027-01-01 05:00:28",
+      "verified": true,
+      "mode": "daily",
+      "id": "INBOX-0208",
+      "published": true
     }
   ],
   "excludedUrls": [

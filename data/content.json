@@ -4,29 +4,29 @@
     "siteNameEn": "CSGK RADAR",
     "tagline": "长沙 & 湖南 公务员 / 事业单位考试资讯聚合",
     "description": "每天扫描权威信源，聚合招考信息、热议考点、知识结构与答疑 Skill。所有条目均标注来源与快照时间，报考请以官方公告原文为准。",
-    "snapshotDate": "2026-12-31",
-    "snapshotTime": "12:45",
-    "dataWindow": "2025-12-31 ~ 2027-12-31（未来 1 年）",
-    "hotWindow": "近 1 年（2025-12-31 起）",
-    "knowledgeWindow": "近 3 年（2024—2026 职位表 / 大纲 / 真题）",
+    "snapshotDate": "2027-01-01",
+    "snapshotTime": "13:00",
+    "dataWindow": "2026-01-01 ~ 2028-01-01（未来 1 年）",
+    "hotWindow": "近 1 年（2026-01-01 起）",
+    "knowledgeWindow": "近 3 年（2025—2027 职位表 / 大纲 / 真题）",
     "dailyCron": "每日 08:00（Asia/Shanghai）扫描 36 个信源（含长沙本市 24 个官方栏目），仅自动发布近 12 个月湖南地区面向社会的公务员 / 事业单位招录公告；同时增量更新岗位库与热议考点",
     "weeklyCron": "每周一 09:00（Asia/Shanghai）全量重算热议考点窗口 / 热度 / 归档，重跑职位表统计并重建答疑 Skill",
     "disclaimer": "本站为资讯聚合与备考参考，不构成报考依据。招录条件、时间、岗位以招录机关官方网站发布的公告及附件为准；第三方站点内容仅作线索，请点击「原文」核验。 凡要求加微信、先付费、承诺「内部名额 / 保过」的岗位信息，本站一律不收录。",
     "antiFraudIntro": "本区只收录已人工核对来源的官方声明、监管提示、执法通报与权威媒体调查。发布主体、日期、原文链接均逐条标注；扫描器命中的新线索先进人工核对池，不自动发布。",
     "scopeNote": "信息流仅收录近 12 个月湖南地区（省直 + 长沙本市及省内市州）面向社会招录的公务员、参公与事业单位公告 / 公示；外省信息、职业资格与专业技术考试、编外及非编用人、企业招聘、面向体制内部的遴选 / 在职选调 / 职称评审 / 内部交流、培训备考资料与政策新闻均不收录。考点 / 考务类信息单独收录到「热议考点」板块。",
     "positionsCron": "每日 08:00（Asia/Shanghai）把信源公告与官方岗位表附件增量并入岗位库（按原文 / 附件 URL 幂等）",
-    "hotTopicsUpdatedAt": "2026-12-31",
+    "hotTopicsUpdatedAt": "2027-01-01",
     "hotTopicsNextUpdate": "2027-01-04 09:00",
     "hotTopicsCron": "每日 08:00 增量并入官方考点线索；每周一 09:00 全量重算窗口、热度与归档",
     "hotTopicsAutoTotal": 1,
     "hotTopicsArchivedLastWeek": 0,
-    "positionsUpdatedAt": "2026-12-31",
+    "positionsUpdatedAt": "2027-01-01",
     "positionsAutoTotal": 1192,
     "positionsNewLastRun": 0,
-    "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 233 份官方附件，解析 38 份岗位表、生成 1161 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
+    "positionsNote": "岗位库岗位信息来自官方职位表、招录公告与已解析的岗位表附件；已登记 245 份官方附件，解析 38 份岗位表、生成 1161 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；字段缺失的一律留白、不编造，报考条件请以官方原文为准。",
     "attachmentsCron": "每日 08:00（Asia/Shanghai）检查公告详情页附件，解析 xlsx / docx 岗位表并按附件 URL 幂等并入岗位库",
-    "attachmentsUpdatedAt": "2026-12-31",
-    "attachmentsNote": "已登记 233 份官方附件，解析 38 份岗位表、生成 1161 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
+    "attachmentsUpdatedAt": "2027-01-01",
+    "attachmentsNote": "已登记 245 份官方附件，解析 38 份岗位表、生成 1161 条岗位明细；xls / et / doc / pdf / zip 等格式只登记链接、不猜测内容；未识别到标准表头的附件也只登记链接。报考条件请以官方原文为准。",
     "skillVersion": "1.0.4",
     "skillUpdatedAt": "2026-12-28",
     "skillSnapshotDate": "2026-12-28",
@@ -144,7 +144,7 @@
       "region": "长沙",
       "category": "事业单位",
       "publishDate": "2026-11-25",
-      "status": "closing",
+      "status": "closed",
       "applyStart": "2026-11-25",
       "applyEnd": "2026-12-31",
       "examDate": "直接考核，时间另行通知",
@@ -207,7 +207,7 @@
       "region": "长沙（湘江新区）",
       "category": "事业单位",
       "publishDate": "2026-11-25",
-      "status": "closing",
+      "status": "closed",
       "applyStart": "2026-11-25",
       "applyEnd": "2026-12-31",
       "examDate": "直接考核（学术评议 + 试讲）",
@@ -261,7 +261,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-21"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "hmlc-2026",
@@ -270,7 +270,7 @@
       "region": "长沙",
       "category": "事业单位",
       "publishDate": "2026-11-03",
-      "status": "closing",
+      "status": "closed",
       "applyStart": "2026-11-03",
       "applyEnd": "2026-12-31",
       "examDate": "A 类直接考核；B 类岗位已结束",
@@ -312,7 +312,7 @@
       "region": "长沙",
       "category": "事业单位",
       "publishDate": "2026-11-27",
-      "status": "closing",
+      "status": "closed",
       "applyStart": "2026-11-27",
       "applyEnd": "2026-12-31",
       "examDate": "直接考核（学术评议 + 试讲）",
@@ -2436,7 +2436,7 @@
       "region": "湖南 / 长沙相关",
       "category": "招录公告",
       "publishDate": "2026-12-01",
-      "status": "open",
+      "status": "closed",
       "applyStart": "",
       "applyEnd": "",
       "examDate": "",
@@ -2493,7 +2493,7 @@
       "region": "湖南 / 长沙相关",
       "category": "招录公告",
       "publishDate": "2026-12-01",
-      "status": "open",
+      "status": "closed",
       "applyStart": "",
       "applyEnd": "",
       "examDate": "",
@@ -4060,7 +4060,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-05"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-E50E0AC198",
@@ -6679,7 +6679,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-10 01:15:32",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-25"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-007D946A45",
@@ -6748,7 +6748,8 @@
       "tip": "已确认属于长沙本市 · 开福区；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
       "autoPublished": true,
       "capturedAt": "2026-12-10 01:15:33",
-      "attachments": []
+      "attachments": [],
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-68D6556E5E",
@@ -6977,7 +6978,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-25"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-929D71A6CD",
@@ -7380,7 +7381,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-23"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-74334A9DC4",
@@ -7889,7 +7890,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-25"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-3B45A8D077",
@@ -7948,7 +7949,7 @@
           "note": ""
         }
       ],
-      "attachmentsCheckedAt": "2026-12-25"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-DD2A5B17EA",
@@ -8317,7 +8318,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-24"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-4C641528E0",
@@ -8351,7 +8352,7 @@
       "autoPublished": true,
       "capturedAt": "2026-12-24 00:36:11",
       "attachments": [],
-      "attachmentsCheckedAt": "2026-12-25"
+      "attachmentsCheckedAt": "2027-01-01"
     },
     {
       "id": "AUTO-7595150F43",
@@ -9303,6 +9304,342 @@
       "autoPublished": true,
       "capturedAt": "2026-12-31 04:45:15",
       "attachments": []
+    },
+    {
+      "id": "AUTO-A204980023",
+      "title": "湖南工艺美术职业大学2026年公开招聘拟聘用人员公示",
+      "org": "湖南省人社厅 · 事业单位招聘",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2026-12-30",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南省人社厅 · 事业单位招聘」收录，类型为招录公示。公告发布日期 2026-12-30。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261230_34138865.html",
+      "extraSources": [],
+      "sourceType": "官方",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [],
+      "attachmentsCheckedAt": "2027-01-01"
+    },
+    {
+      "id": "AUTO-71E7F04E27",
+      "title": "湖南财政经济学院2026年公开招聘拟聘用人员公示",
+      "org": "湖南省人社厅 · 事业单位招聘",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2026-12-30",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南省人社厅 · 事业单位招聘」收录，类型为招录公示。公告发布日期 2026-12-30。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261230_34138855.html",
+      "extraSources": [],
+      "sourceType": "官方",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [],
+      "attachmentsCheckedAt": "2027-01-01"
+    },
+    {
+      "id": "AUTO-F2B9D9D7D9",
+      "title": "衡阳师范学院2026年公开招聘拟聘用人员公示",
+      "org": "湖南省人社厅 · 事业单位招聘",
+      "region": "湖南全省（含长沙）",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2026-12-30",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南省人社厅 · 事业单位招聘」收录，类型为招录公示。公告发布日期 2026-12-30。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南省人社厅 · 事业单位招聘",
+      "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261230_34138853.html",
+      "extraSources": [],
+      "sourceType": "官方",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [],
+      "attachmentsCheckedAt": "2027-01-01"
+    },
+    {
+      "id": "AUTO-6F7B3DF0B6",
+      "title": "2026年湘西自治州事业单位公开招聘工作人员拟聘用人员公示(五)",
+      "org": "湖南中公教育网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2027-01-01",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招录公示。页面未标注发布日期，按信源捕获日 2027-01-01 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356994.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [],
+      "attachmentsCheckedAt": "2027-01-01"
+    },
+    {
+      "id": "AUTO-3EE8B5CAF9",
+      "title": "2026年湖南省地质调查所高层次人才公开招聘A01岗入围体检和考察人员名单公示",
+      "org": "湖南中公教育网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公示",
+      "publishDate": "2027-01-01",
+      "status": "closed",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招录公示。页面未标注发布日期，按信源捕获日 2027-01-01 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356992.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公示",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [],
+      "attachmentsCheckedAt": "2027-01-01"
+    },
+    {
+      "id": "AUTO-139B2D28C0",
+      "title": "2026湖南益阳师范高等专科学校附属学校公开选调教师5人公告",
+      "org": "湖南中公教育网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公告",
+      "publishDate": "2027-01-01",
+      "status": "open",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招考公告。页面未标注发布日期，按信源捕获日 2027-01-01 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356986.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公告",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [
+        {
+          "name": "附件1：益阳师范高等专科学校附属学校2026年公开选调岗位计划表.xls",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111165311731.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：湖南省2026年考试录用公务员专业指导目录.xls",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111170637102.xls",
+          "ext": "xls",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：益阳师范高等专科学校附属学校2026年公开选调专业技术人员报名表.docx",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111172090763.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4：同意报考证明（模板）.doc",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111173249970.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件5：益阳师范高等专科学校附属学校2026年公开选调诚信考试承诺书.docx",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111174593761.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2027-01-01"
+    },
+    {
+      "id": "AUTO-0C0BF50A97",
+      "title": "2026湖南益阳市教育局所属事业单位益阳市第一中学公开选调教师4人公告",
+      "org": "湖南中公教育网",
+      "region": "湖南 / 长沙相关",
+      "cityLocal": false,
+      "district": "",
+      "category": "招录公告",
+      "publishDate": "2027-01-01",
+      "status": "open",
+      "applyStart": "",
+      "applyEnd": "",
+      "examDate": "",
+      "recruits": 0,
+      "positions": 0,
+      "itFriendly": false,
+      "majorHighlight": "未自动解析岗位表附件；请点击原文核对专业要求与岗位条件。",
+      "summary": "由「湖南中公教育网」收录，类型为招考公告。页面未标注发布日期，按信源捕获日 2027-01-01 展示。地域按标题推断，请以官方原文为准。报名时间、招录人数、岗位表与专业要求均以官方原文为准。",
+      "examSubjects": "",
+      "applyMethod": "",
+      "sourceName": "湖南中公教育网",
+      "sourceUrl": "https://hn.offcn.com/html/2026/12/356985.html",
+      "extraSources": [],
+      "sourceType": "机构",
+      "tags": [
+        "公告",
+        "原文待核验"
+      ],
+      "tip": "请先确认是否属于长沙 / 湖南；报考条件请以官方原文为准，核对报名时间、岗位表与专业要求；不要以本页摘要作为报考依据。",
+      "autoPublished": true,
+      "capturedAt": "2027-01-01 05:00:28",
+      "attachments": [
+        {
+          "name": "1.#FormatImgID_0#",
+          "url": "http://edu.yiyang.gov.cn/uploadfiles/202508/2025080412034889119.xls",
+          "ext": "xls",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件1：益阳市教育局所属事业单位益阳市第一中学2026年公开选调岗位计划表.xls",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111223083117.xls",
+          "ext": "xls",
+          "kind": "岗位表",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件2：湖南省2026年考试录用公务员专业指导目录.xls",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111224228293.xls",
+          "ext": "xls",
+          "kind": "目录指南",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "3.#FormatImgID_2#",
+          "url": "http://edu.yiyang.gov.cn/uploadfiles/202508/2025080412045610259.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件3：益阳市第一中学2026年公开选调专业技术人员报名表.docx",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111225424982.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件4：同意报考证明（模板）.doc",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111230464940.doc",
+          "ext": "doc",
+          "kind": "其它附件",
+          "parsed": 0,
+          "note": ""
+        },
+        {
+          "name": "附件5：益阳市第一中学2026年公开选调诚信考试承诺书.docx",
+          "url": "https://www.yiyang.gov.cn/rsj/uploadfiles/202612/2026123111231721029.docx",
+          "ext": "docx",
+          "kind": "报名材料",
+          "parsed": 0,
+          "note": ""
+        }
+      ],
+      "attachmentsCheckedAt": "2027-01-01"
     }
   ],
   "hotTopics": [
