@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2027-01-01 13:00",
+  "checkedAt": "2027-01-02 12:33",
   "total": 7,
-  "ok": 4,
+  "ok": 5,
   "items": [
     {
       "id": "AF-01",
@@ -21,8 +21,8 @@
       "id": "AF-03",
       "title": "监管列出公考培训广告红线：禁止「上岸经验帖」变相广告、虚构通过率与制造焦虑",
       "url": "https://iapp.laishanrongmei.cn/share/YS0yNDUtNDU1OTAyNjU.html",
-      "ok": false,
-      "status": 420
+      "ok": true,
+      "status": 200
     },
     {
       "id": "AF-04",

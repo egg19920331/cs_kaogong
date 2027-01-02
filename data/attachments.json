@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01 13:01:57",
+  "updatedAt": "2027-01-02 12:34:36",
   "notices": {
     "sydw-2027-liankao": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.hunan.gov.cn/hnszf/xxgk/rsxx/klzp/202602/33915310/files/a5e9234936d84118a4acc13ed067dfd6.pdf",
       "attachments": [
         {
@@ -83,12 +83,12 @@
       "attachments": []
     },
     "gwy-2027-hunan": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://hn.offcn.com/html/2026/11/356364.html",
       "attachments": []
     },
     "gwy-2026-hunan": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://img.hxw.gov.cn/2026/01-13/c8bf0670-4ac0-4d1b-acc8-5c2c06849917.xlsx",
       "attachments": [
         {
@@ -207,7 +207,7 @@
       "attachments": []
     },
     "meteo-2027": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.gaoxiaojob.com/job/detail/2390617.html",
       "attachments": []
     },
@@ -479,12 +479,12 @@
       ]
     },
     "AUTO-3F257365D2": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.hncpu.com/info/1037/8378.htm",
       "attachments": []
     },
     "AUTO-307FF76C39": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.csysgz.com/info/1323/18021.htm",
       "attachments": []
     },
@@ -521,7 +521,7 @@
       "attachments": []
     },
     "AUTO-13AB51E621": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.ccsut.edu.cn/html/38/20261113/2424.html",
       "attachments": [
         {
@@ -2179,7 +2179,7 @@
       ]
     },
     "AUTO-9C5E2C1758": {
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "http://www.furong.gov.cn/affairs/fdzdgknr/qtfdxx/notice/202612/t20261208_12642616.html",
       "attachments": [
         {
@@ -2684,7 +2684,7 @@
       "attachments": []
     },
     "AUTO-C66714A512": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "http://rst.hunan.gov.cn/rst/xxgk/zpzl/sydwzp/202612/t20261218_34130611.html",
       "attachments": []
     },
@@ -2888,7 +2888,7 @@
       "attachments": []
     },
     "AUTO-232D334CD5": {
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://www.gaoxiaojob.com/announcement/detail/431445.html",
       "attachments": [
         {
@@ -3432,7 +3432,7 @@
     }
   },
   "failures": {
-    "gk-2027": "HTTP 503 (5781 bytes)",
+    "gk-2027": "HTTP 503 (5783 bytes)",
     "cs-sydw-2026-1": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
     "hmlc-2026": "ConnectionError: HTTPConnectionPool(host='www.hmlc.edu.cn', port=80): Max retries exceeded with u",
     "cs-edu-2026-3": "ConnectionError: HTTPSConnectionPool(host='rsj.changsha.gov.cn', port=443): Max retries exceeded ",
@@ -3462,11 +3462,10 @@
     "AUTO-1A34CD1FCB": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-D9B2A64DD2": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
     "AUTO-1974562F03": "SSLError: HTTPSConnectionPool(host='www.wangcheng.gov.cn', port=443): Max retries exceeded",
-    "AUTO-9C5E2C1758": "HTTP 418 (3224 bytes)",
     "AUTO-BBF26C0F7E": "HTTP 418 (3224 bytes)",
     "AUTO-F789A9C514": "HTTP 418 (3224 bytes)",
     "AUTO-3FCF03F135": "HTTP 418 (3223 bytes)",
-    "AUTO-A59830FAD7": "ReadTimeout: HTTPSConnectionPool(host='www.liuyang.gov.cn', port=443): Read timed out. (read ",
+    "AUTO-A59830FAD7": "HTTP 418 (3224 bytes)",
     "AUTO-4DD6F50833": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
     "AUTO-A1177C99C9": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
     "AUTO-16FB56AF1E": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
@@ -3483,6 +3482,9 @@
     "AUTO-F7EA661C5D": "HTTP 418 (3224 bytes)",
     "AUTO-81A93DF9D9": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
     "AUTO-C8BB9E134D": "HTTP 418 (3224 bytes)",
-    "AUTO-E39B54D20C": "HTTP 418 (3224 bytes)"
+    "AUTO-E39B54D20C": "HTTP 418 (3224 bytes)",
+    "AUTO-95810E2A4D": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
+    "AUTO-CCE5F19048": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w",
+    "AUTO-09F91A5282": "SSLError: HTTPSConnectionPool(host='www.tianxin.gov.cn', port=443): Max retries exceeded w"
   }
 }
